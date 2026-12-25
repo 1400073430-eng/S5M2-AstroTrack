@@ -46,3 +46,5 @@ IBIS-SIM-03: [多点计量与误差分离](docs/IBIS-SIM-03-results.md)。`pytho
 IBIS-SIM-04: [连续轨迹条件上界](docs/IBIS-SIM-04-results.md)。`python -m astrotrack.trajectory_gate`；252组连续真值全落在合法证书范围内，108通过、96失败、48不确定；速度证书缺失不能判通过。
 
 G1-SIM-01: [三项联合误差预算](docs/G1-SIM-01-results.md)。`python -m astrotrack.joint_budget`；288组采样模拟，80严格初筛通过；几何模型和示例执行误差仍限制目标。
+
+PLAN-01: [离线曝光规划器 v0.1](docs/PLAN-01.md)。`python -m astrotrack.exposure_planner --dec 30 --focal 24`；支持预算、构图、候选曝光、天区采样及 JSON；40配置、560候选已验证。
