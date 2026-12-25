@@ -56,3 +56,5 @@ PLAN-03: [14–500mm 曝光与行程需求](docs/PLAN-03.md)。规划器 v0.3 �
 M2-01: [手机—相机安装姿态离线标定](docs/M2-01.md)。`python -m astrotrack.pose_calibration`；200个数据集、1200次对照，500mm对参考姿态误差尤其敏感；实际手机和星图未验。
 
 M2-02: [独立姿态参考和时长误差条件上界](docs/M2-02.md)。`python -m astrotrack.reference_bound`；1350工况，合法证书零错误放行，真实证书未取得。
+
+M2-03: [单调时间与UTC离线桥接](docs/M2-03.md)。`python -m astrotrack.time_bridge --input evidence/M2-03-example.json`；1080案例，时源证书不真实仍可能漏检，未验证真实Android。

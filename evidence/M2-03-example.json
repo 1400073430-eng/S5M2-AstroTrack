@@ -1,0 +1,30 @@
+{
+  "record": {
+    "schema_version": 1,
+    "clock": "elapsedRealtimeNanos",
+    "utc_scale": "UTC_POSIX",
+    "session_id": "synthetic-example",
+    "rate_bound_ppm": 30,
+    "anchors": [
+      {
+        "session_id": "synthetic-example",
+        "mono_before_ns": "999900000",
+        "mono_after_ns": "1000100000",
+        "utc_ns": "1800000001000000000",
+        "utc_uncertainty_ns": "1000000"
+      },
+      {
+        "session_id": "synthetic-example",
+        "mono_before_ns": "60999900000",
+        "mono_after_ns": "61000100000",
+        "utc_ns": "1800000061000000000",
+        "utc_uncertainty_ns": "1000000"
+      }
+    ]
+  },
+  "query": {
+    "session_id": "synthetic-example",
+    "mono_ns": "46000000000",
+    "event_uncertainty_ns": "1000000"
+  }
+}
