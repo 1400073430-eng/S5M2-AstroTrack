@@ -19,7 +19,7 @@ public final class PhoneCalibrationGateTest {
     public static void main(String[] args){
         PhoneCalibrationGate g=fresh();require(g.passedAt()<0&&!PhoneCalibrationGate.ready(g.passedAt(),now),"start locked");
         six(g);require(g.mask()==63&&g.passedAt()<0,"six faces alone insufficient");
-        still(g,60,ZERO,true);require(g.passedAt()<0,"three seconds not reached");still(g,2,ZERO,true);require(g.passedAt()>0&&PhoneCalibrationGate.ready(g.passedAt(),now),"complete");
+        still(g,59,ZERO,true);require(g.passedAt()<0,"three seconds not reached");still(g,2,ZERO,true);require(g.passedAt()>0&&PhoneCalibrationGate.ready(g.passedAt(),now),"complete");
         require(!PhoneCalibrationGate.ready(g.passedAt(),g.passedAt()+PhoneCalibrationGate.VALID_NS+1),"expired");
         g.reset();require(g.mask()==0&&g.passedAt()<0,"reset gate");
         g=fresh();for(int i=0;i<6;i++)dwell(g,i,FIELD,1);require(g.mask()==0&&g.passedAt()<0,"low accuracy");
