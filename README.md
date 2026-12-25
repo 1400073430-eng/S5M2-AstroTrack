@@ -1,2 +1,22 @@
-# S5M2-AstroTrack
-S5M2 astrophotography tracking research: offline star-motion models, measurement and supported camera interfaces.
+# S5M2 AstroTrack 天体追踪研究
+
+以《工程研究计划书 V1.2》为基线。目标：在 24 mm、60 s 固定三脚架条件下，研究单张长曝光星点运动与补偿；第一阶段为离线科学模型，不是机内功能。
+
+## 快速开始
+Python 3.10+、NumPy。运行：
+```sh
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python -m astrotrack --output results
+```
+输出 24 个无噪声几何用例摘要、每个用例的采样轨迹 CSV。实测数据不得提交私人 GPS、序列号或个人信息。
+
+## 当前阶段
+- M0：公开接口证据清单见 docs/M0.md；G2 未证实，不开展硬件执行。
+- M1：首批针孔投影、独立天球公式校验与刚体拟合；不是完整 240 组含噪验证。
+- M2–M5：待实施；实际 Android HAL、RAW、机构参数和原机曝光同步均未验证。
+- G1 尚未通过：本阶段仅测几何；模型、时序、执行联合预算尚无验收证据。
+
+原始任务书见 docs/plan-v1.2.md；勘误见 docs/model.md。无相机固件、密钥、设备操作指令。
+
+首轮实测报告：[M1-01 几何基线](docs/M1-01-results.md)。9/9 单元测试，24 项理想几何工况已执行；G1 仍未通过。
