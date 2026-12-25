@@ -1,0 +1,85 @@
+{
+  "input": {
+    "schema_version": 1,
+    "source_kind": "synthetic_wcs",
+    "pixel_layout": "raw_x_right_y_down",
+    "width_px": 1200,
+    "height_px": 800,
+    "optical_center_xy_zero_based": [
+      599.5,
+      399.5
+    ],
+    "wcs_header": {
+      "WCSAXES": 2,
+      "CRPIX1": 600.5,
+      "CRPIX2": 400.5,
+      "PC1_1": -0.0032836879687208,
+      "PC1_2": 0.00087984273249997,
+      "PC2_1": -0.00087984273249997,
+      "PC2_2": -0.0032836879687208,
+      "CDELT1": 1.0,
+      "CDELT2": 1.0,
+      "CUNIT1": "deg",
+      "CUNIT2": "deg",
+      "CTYPE1": "RA---TAN",
+      "CTYPE2": "DEC--TAN",
+      "CRVAL1": 83.000031959224,
+      "CRVAL2": -4.9999882752037,
+      "LONPOLE": 180.0,
+      "LATPOLE": -4.9999882752037,
+      "MJDREF": 0.0,
+      "RADESYS": "FK5",
+      "EQUINOX": 2000.0
+    },
+    "site": {
+      "latitude_deg": 35.0,
+      "longitude_deg_east": 0.0,
+      "height_m": 50.0
+    },
+    "clock_record": {
+      "schema_version": 1,
+      "session_id": "synthetic-wcs-session",
+      "clock": "elapsedRealtimeNanos",
+      "utc_scale": "UTC_POSIX",
+      "rate_bound_ppm": 30,
+      "anchors": [
+        {
+          "session_id": "synthetic-wcs-session",
+          "mono_before_ns": "999900000",
+          "mono_after_ns": "1000100000",
+          "utc_ns": "1735689600000000000",
+          "utc_uncertainty_ns": "1000000"
+        }
+      ]
+    },
+    "event": {
+      "session_id": "synthetic-wcs-session",
+      "mono_ns": "1000000000",
+      "event_uncertainty_ns": "1000000"
+    }
+  },
+  "result": {
+    "status": "pose_candidate",
+    "reference": {
+      "session_id": "synthetic-wcs-session",
+      "mono_ns": "1000000000",
+      "event_uncertainty_ns": "1000000",
+      "frame": "camera_to_enu_true",
+      "source_kind": "synthetic_independent_reference",
+      "quaternion_wxyz": [
+        -0.08085440221310125,
+        -0.19010302365743234,
+        -0.3159192383644906,
+        0.9260229159530903
+      ],
+      "orientation_uncertainty_deg": null
+    },
+    "center_altitude_deg": 46.728328133667304,
+    "utc_radius_ns": "2100033",
+    "step_difference_deg": 1.5986127754886825e-11,
+    "local_skew_max": 1.7896751530556394e-09,
+    "local_parity_min": 1.0,
+    "certificate_status": "missing",
+    "actual_camera_verified": false
+  }
+}

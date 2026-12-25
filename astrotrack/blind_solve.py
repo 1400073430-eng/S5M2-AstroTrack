@@ -19,13 +19,13 @@ def project_catalog(ra,dec,center_ra,center_dec,roll,focal,width=1200,height=800
     valid=(q[:,2]>0)&np.isfinite(xy).all(axis=1)&(xy[:,0]>5)&(xy[:,0]<width-6)&(xy[:,1]>5)&(xy[:,1]<height-6)
     return xy,valid
 
-def render(xy,mag,seed,kind='normal',width=1200,height=800):
+def render(xy,mag,seed,kind='normal',width=1200,height=800,stellar_mag_reference=6.):
     rng=np.random.default_rng(seed);img=rng.normal(100.,2.,(height,width)).astype(np.float32)
     if kind=='blank':return img
     for j,(x,y) in enumerate(xy):
         if kind=='missing' and rng.random()<.35:continue
         ix,iy=int(x),int(y);xx,yy=np.meshgrid(np.arange(ix-4,ix+5),np.arange(iy-4,iy+5))
-        amp=160*10**(-.4*(mag[j]-6))
+        amp=160*10**(-.4*(mag[j]-stellar_mag_reference))
         img[iy-4:iy+5,ix-4:ix+5]+=min(5000,amp)*np.exp(-((xx-x)**2+(yy-y)**2)/(2*1.05**2))
     if kind=='distractors':
         for i in range(30):
