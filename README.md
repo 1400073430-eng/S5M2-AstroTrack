@@ -1,6 +1,6 @@
 # S5M2 AstroTrack 天体追踪研究
 
-以[《工程研究计划书 V1.3》](docs/plan-v1.3.md)为当前基线（保留[V1.2历史版本](docs/plan-v1.2.md)）。目标：在 24 mm、60 s 固定三脚架条件下，研究单张长曝光星点运动与补偿；第一阶段为离线科学模型，不是机内功能。
+以[《工程研究计划书 V1.4》](docs/plan-v1.4.md)为当前基线（保留[V1.3](docs/plan-v1.3.md)与[V1.2](docs/plan-v1.2.md)）。目标：参考宾得ASTROTRACER曝光能力，尽可能延长清晰单帧曝光，结合多帧配准堆栈获得高信噪比成片；当前为离线研究，未验证机内功能。
 
 ## 快速开始
 Python 3.10+、NumPy。运行：
@@ -17,7 +17,7 @@ python -m astrotrack --output results
 - M2–M5：待实施；实际 Android HAL、RAW、机构参数和原机曝光同步均未验证。
 - G1 尚未通过：本阶段仅测几何；模型、时序、执行联合预算尚无验收证据。
 
-当前任务书见 docs/plan-v1.3.md；历史版本见 docs/plan-v1.2.md；勘误见 docs/model.md。无相机固件、密钥、设备操作指令。
+当前任务书见 docs/plan-v1.4.md；历史版本见 docs/plan-v1.3.md 及 docs/plan-v1.2.md；勘误见 docs/model.md。无相机固件、密钥、设备操作指令。
 
 首轮实测报告：[M1-01 几何基线](docs/M1-01-results.md)。9/9 单元测试，24 项理想几何工况已执行；G1 仍未通过。
 
@@ -110,3 +110,5 @@ M2-26: [优化曝光规划器](docs/M2-26.md)。96计划、576候选、64重点�
 M2-27: [测量证据与条件误差预算](docs/M2-27.md)。36合成同帧、28故障全拒绝、1080投影和108联合真值覆盖、290单测；无实机证书。CLI `python -m astrotrack.certified_planner --input evidence/M2-27-example.json`。
 
 M2-28: [真实巡天星图压力测试](docs/M2-28.md)。48次盲解，梯度修复1/6→5/6，300单测；[真机采集及防抖互斥待验](docs/M2-28-capture.md)。
+
+V1.4: [宾得对标与多帧堆栈路线](docs/plan-v1.4.md)。优先最长清晰单帧、总积分及有效画幅，K-1原厂参考表见 evidence/pentax-exposure-reference.json；不宣称S52达到该时长。

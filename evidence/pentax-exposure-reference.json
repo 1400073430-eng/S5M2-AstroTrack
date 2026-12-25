@@ -1,0 +1,38 @@
+{
+  "scope": "manufacturer tentative K-1 tracking reference, not S5M2 capability",
+  "source": "https://www.ricoh-imaging.co.jp/english/support/qa/k-1/index.html",
+  "unit": "seconds",
+  "columns": [
+    "declination_deg",
+    "focal_le_50_mm",
+    "focal_100_mm",
+    "focal_200_mm"
+  ],
+  "rows": [
+    [
+      0,
+      300,
+      170,
+      80
+    ],
+    [
+      45,
+      300,
+      280,
+      140
+    ],
+    [
+      90,
+      300,
+      300,
+      300
+    ]
+  ],
+  "type3": {
+    "setting_max_s": 600,
+    "source": "https://www.ricoh-imaging.co.jp/english/support/digital/pdf/astrotracer-type3.pdf",
+    "guaranteed_clear_exposure": false
+  },
+  "focal_500_mm": null,
+  "actual_s5m2_verified": false
+}
