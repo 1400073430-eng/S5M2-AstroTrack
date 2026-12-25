@@ -1,0 +1,37 @@
+{
+  "raw_sources": [
+    {
+      "file": "S5M2-12bit.RW2",
+      "catalog_id": 7792,
+      "url": "https://raw.pixls.us/getfile.php/7792/nice/Panasonic%20-%20DC-S5M2%20-%2012bit%20%283%3A2%29.RW2",
+      "sha256": "7480e44ed8557b71b1618e2d91c0f3eea58b60cb5a9196d2a1a552cfa509a1d2",
+      "license": "CC0 catalog"
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "catalog_id": 7790,
+      "url": "https://raw.pixls.us/getfile.php/7790/nice/Panasonic%20-%20DC-S5M2%20-%2014bit%20%283%3A2%29.RW2",
+      "sha256": "53a171521a7f9af6910b4ab61c5a4a42de0cceb24166e15b07eee1e00675028f",
+      "license": "CC0 catalog"
+    },
+    {
+      "file": "S5M2-96MP.RW2",
+      "catalog_id": 7793,
+      "url": "https://raw.pixls.us/getfile.php/7793/nice/Panasonic%20-%20DC-S5M2%20-%2014bit%20%283%3A2%29.RW2",
+      "sha256": "a5e9b84e3471a69cdb025c4b1fb5d51001fd494b411dc05d74dd518ba1adf4e9",
+      "license": "CC0 catalog"
+    }
+  ],
+  "exiftool": {
+    "version": "13.69",
+    "url": "https://codeload.github.com/exiftool/exiftool/tar.gz/refs/tags/13.69",
+    "sha256": "f22f980406a36d4bcdc3ff851d62678d784d2d5406ff12a12c1f675aae926b33"
+  },
+  "sdk": {
+    "source": "user-provided original SDK ZIP (not redistributed)",
+    "version": "Beta1.00",
+    "sha256": "8565a3d9f51e4c2ca218255b841b84a9b2b54bb000dd8660485ac9b1a49755d7",
+    "public_url": "https://av.jpn.support.panasonic.com/support/global/cs/soft/tool/sdk.html",
+    "reviewed": "API specification sections 2.17.3 and 3.11.3; public interface header"
+  }
+}
