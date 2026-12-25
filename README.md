@@ -24,3 +24,5 @@ python -m astrotrack --output results
 M1-02: [中心区域优化与残差报告](docs/M1-02-results.md)。运行 `python -m astrotrack.optimize`（SciPy）。14/24 理想工况满足中心 1/2 px 初筛；联合 G1 仍未通过。
 
 M1-03: [240 组含噪星点试验](docs/M1-03-results.md)。`python -m astrotrack.noisy`。C/D 均 193/240 预测合格；风振误通过仍是阻塞。仅局部 PSF 和候选匹配，并非全图盲检。
+
+M1-04: [三帧预拍一致性](docs/M1-04-results.md)。`python -m astrotrack.three_frame`，480 组对照中两帧73个误通过、三帧0个，同时减少31个原已达标样本。仅合成条件。
