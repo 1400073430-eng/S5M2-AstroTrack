@@ -1,0 +1,2 @@
+-r requirements-wcs.txt
+astrometry==4.3.0

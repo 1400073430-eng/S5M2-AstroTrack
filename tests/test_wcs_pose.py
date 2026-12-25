@@ -28,3 +28,15 @@ class WcsTests(unittest.TestCase):
     def test_certificate_not_inferred(self):
         a,_,_=synthetic_header('normal',1);a['combined_orientation_certificate']={'bound_deg':.1}
         self.assertEqual(adapt(a)['status'],'invalid')
+    def test_explicit_fk5_j2000(self):
+        a,_,_=synthetic_header('normal',0)
+        a['wcs_header']['RADESYS']='FK5'
+        a['wcs_header']['EQUINOX']=2000.
+        self.assertEqual(adapt(a)['status'],'pose_candidate')
+    def test_solved_fk5_fixture(self):
+        import json
+        from pathlib import Path
+        a=json.loads(Path('evidence/M2-08-wcs-to-pose.json').read_text())['input']
+        r=adapt(a)
+        self.assertEqual(r['status'],'pose_candidate')
+        self.assertIsNone(r['reference']['orientation_uncertainty_deg'])

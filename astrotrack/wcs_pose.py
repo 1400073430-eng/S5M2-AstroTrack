@@ -48,8 +48,8 @@ def adapt(data):
         cx,cy=map(float,data['optical_center_xy_zero_based'])
         if not 32<=cx<w-32 or not 32<=cy<h-32:raise ValueError('optical_center_outside_safe_region')
         header=data['wcs_header']
-        if header.get('RADESYS')!='ICRS' or header.get('CTYPE1') not in ('RA---TAN','RA---TAN-SIP') or header.get('CTYPE2') not in ('DEC--TAN','DEC--TAN-SIP'):
-            raise ValueError('explicit_ICRS_TAN_required')
+        if not (header.get('RADESYS')=='ICRS' or (header.get('RADESYS')=='FK5' and header.get('EQUINOX')==2000.0)) or header.get('CTYPE1') not in ('RA---TAN','RA---TAN-SIP') or header.get('CTYPE2') not in ('DEC--TAN','DEC--TAN-SIP'):
+            raise ValueError('explicit_ICRS_or_FK5_J2000_TAN_required')
         if header.get('NAXIS1',w)!=w or header.get('NAXIS2',h)!=h:raise ValueError('dimensions_mismatch')
         site=data['site'];lat=float(site['latitude_deg']);lon=float(site['longitude_deg_east']);height=float(site['height_m'])
         if not all(map(math.isfinite,(lat,lon,height))) or not -90<=lat<=90 or not -180<=lon<=180 or not -500<=height<=10000:
