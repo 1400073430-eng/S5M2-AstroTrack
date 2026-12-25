@@ -16,3 +16,6 @@
 - Android [GitHub Actions #4](https://github.com/1400073430-eng/S5M2-AstroTrack/actions/runs/51795297612) 编译成功，app源提交 `6d04f8f92b4ae5e01f5f2e83f18831b96b7f3643`。ZIP SHA256 `b6834bec0802aff63f4662e251bfab4b0b3e38bc0c08d238cb1294a7c86f8955`，APK SHA256 `9538d0bffa58269f6fca2d6251dff9065c824ba7dafeba8c4d109664277fda6c`；ZIP提取及APK容器完整性通过，未进行真实安装。
 - 6项本地HTTP/模型测试通过：配对及重放、坏四元数、陈旧数据、仪表盘可见性隔离、几何、连续5Hz合成联调。60包/11.803秒，零序号缺口，59次有效回包因果区间，半宽中位1.126ms、最大2.418ms；模拟手机转动时参考赤纬从-6.509°到27.296°范围变化，1.6秒断开后停止有效输出。回环测试不能代表真实Wi-Fi往返时延或手机真机精度。
 - 复现 `cd live-lan && python -m unittest -v test_live`；真实手机与Windows同LAN的验证待执行。先验、实际GNSS授时与姿态标定、真实S52曝光边缘依然单独验收。
+
+## Windows物理机补充
+目标Windows缺少可直接运行的Python，但已存在Node.js。新增无第三方依赖的 `live-lan/host-node.js`，同协议、同局域网/仪表盘隔离、同前台配对与时间区间；可执行 `node host-node.js --bind <电脑实际局域网IPv4>`。物理机本地合成5包全部收到，参考赤纬-21.41°→12.97°，四个回包半宽74.81/2.57/1.58/1.70ms（首次开销较大），断开1.6秒后停止输出有效数据。Node语法检查通过。物理机已启动等待手机，未修改VPN/防火墙；真实手机跨Wi-Fi仍待接入。接收端口只绑定具体局域网地址，配对码仅在私人会话及本机临时启动日志使用，未入仓。
