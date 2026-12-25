@@ -5,7 +5,7 @@ No assumption of camera optics; no pinhole refit and no header-derived sky hint.
 import argparse,hashlib,json
 from pathlib import Path
 import numpy as np
-from .blind_solve import detect,solve_local
+from .blind_solve import detect,solve_local,solver_pixels
 from .multiscale_detection import detect_multiscale
 from .star_preprocess import preprocess
 
@@ -31,13 +31,6 @@ def compare_wcs(cand,ref,width,height):
     return dict(center_arcsec=float(err[12]),angular_p90_arcsec=float(np.percentile(err,90)),
         angular_max_arcsec=float(max(err)),pixel_p90=float(np.percentile(e,90)),pixel_max=float(max(e)))
 
-def solver_pixels(stars,origin):
-    p=np.asarray(stars,float)
-    if p.ndim!=2 or p.shape[1]!=2 or not np.isfinite(p).all():raise ValueError("finite Nx2 star coordinates required")
-    if origin=="fits":return p+1.
-    if origin=="zero":return p.copy()
-    raise ValueError("invalid origin")
-
 def run(a):
     import astrometry
     img,ref,survey=read_fits(a.image);h,w=img.shape
@@ -51,7 +44,7 @@ def run(a):
     # Scale from caller's acquisition setting, never from reference header.
     equivalent_focal=206264.806247*35.6/(w*a.scale)
     with astrometry.Solver([Path(a.index_dir)/f'index-{i}.fits' for i in (4109,4110,4111,4112)]) as solver:
-        match,status=solve_local(solver,solver_pixels(stars,a.origin),equivalent_focal,w)
+        match,status=solve_local(solver,stars,equivalent_focal,w,solver_origin=a.origin)
     row['status']=status
     if match is None:return row
     wc=match.astropy_wcs()

@@ -52,7 +52,19 @@ def detect(img):
     out.sort(reverse=True)
     return np.array([[x,y] for _,x,y in out[:120]],float).reshape(-1,2)
 
-def solve_local(solver,stars,focal=None,width=1200):
+def solver_pixels(stars,origin='fits'):
+    """Convert detector array XY (0-based) to solver FITS XY (1-based).
+    
+    'zero' is a historical regression-only option, not a recommended solve.
+    """
+    p=np.asarray(stars,float)
+    if p.ndim!=2 or p.shape[1]!=2 or not np.isfinite(p).all():raise ValueError('finite Nx2 detections required')
+    if origin=='fits':return p+1.
+    if origin=='zero':return p.copy()
+    raise ValueError('invalid origin')
+
+def solve_local(solver,stars,focal=None,width=1200,*,solver_origin='fits'):
+    """Always accept zero-based array detections; convert exactly once at API boundary."""
     import astrometry
     p=np.asarray(stars,float)
     if p.ndim!=2 or p.shape[1]!=2 or not np.isfinite(p).all():raise ValueError('finite Nx2 detections required')
@@ -61,7 +73,7 @@ def solve_local(solver,stars,focal=None,width=1200):
     if focal is not None:
         arcsec=np.degrees(35.6/(width*focal))*3600
         size=astrometry.SizeHint(arcsec*.8,arcsec*1.2)
-    sol=solver.solve(stars=p.tolist(),size_hint=size,position_hint=None,
+    sol=solver.solve(stars=solver_pixels(p,solver_origin).tolist(),size_hint=size,position_hint=None,
                      solution_parameters=astrometry.SolutionParameters(sip_order=2,positional_noise_pixels=1.,
                          maximum_quads=40000,maximum_matches=4,
                          logodds_callback=lambda odds:astrometry.Action.STOP if odds[0]>100 else astrometry.Action.CONTINUE))
