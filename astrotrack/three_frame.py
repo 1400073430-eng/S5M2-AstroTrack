@@ -43,7 +43,7 @@ def gate(pairs,grid,T,focal,portrait,norm_check=False):
     # actual source IDs and no truth-dependent selection.
     return c["u"],{**details,"reason":"ok"}
 
-def run_case(dec,focal,T,portrait,seed):
+def run_case(dec,focal,T,portrait,seed,*,retry=False,persistent=False):
     # Exact M1-03 RNG schedule for seeds 0-9. Seeds 10-19 use same
     # profile categories but independent random streams.
     profile=seed%10
@@ -69,6 +69,7 @@ def run_case(dec,focal,T,portrait,seed):
     for dt in (20.,40.):
         wind=np.zeros(2)
         if profile in (7,9):wind=rng.normal(0,.55,2)
+        if persistent: wind += dt*np.array([.015,-.012])
         second,_=catalog(true_field(base,dt,dec,actual_f,portrait,k)+wind,flux,rng,w,h,profile,dt)
         frames.append(second);times.append(dt+rng.normal(0,.06 if profile<8 else .18))
     a,b,c=frames;_,t1,t2=times
@@ -90,6 +91,30 @@ def run_case(dec,focal,T,portrait,seed):
         m["pre_seconds"]=40
         if u is not None:m.update(evaluate_estimate(u,T,focal,portrait,hold,hs,he,w,h))
         out[name]=m
+    if retry:
+        # One bounded extra shot, only if at least one candidate gate rejects.
+        # Fixed latest triplet (20,40,60); never cherry-pick using truth.
+        retry_pairs=None
+        if not out["three_frame"]["accepted"] or not out["three_plus_rate"]["accepted"]:
+            dt=60.
+            wind=np.zeros(2)
+            if profile in (7,9):wind=rng.normal(0,.55,2)
+            if persistent: wind += dt*np.array([.015,-.012])
+            fourth,_=catalog(true_field(base,dt,dec,actual_f,portrait,k)+wind,flux,rng,w,h,profile,dt)
+            t3=dt+rng.normal(0,.06 if profile<8 else .18)
+            retry_pairs=[pairs[1],pair(c,fourth,t3-t2,T,focal,portrait),
+                         pair(b,fourth,t3-t1,T,focal,portrait)]
+        for source,target,norm in (("three_frame","retry_three",False),
+                                  ("three_plus_rate","retry_plus_rate",True)):
+            if out[source]["accepted"]:
+                out[target]={**out[source],"retried":False}
+            else:
+                u,m=gate(retry_pairs,grid,T,focal,portrait,norm)
+                m["accepted"]=u is not None
+                m["pre_seconds"]=60
+                m["retried"]=True
+                if u is not None:m.update(evaluate_estimate(u,T,focal,portrait,hold,hs,he,w,h))
+                out[target]=m
     return {"dec":dec,"focal":focal,"duration":T,"portrait":portrait,"seed":seed,
             "rng_seed":code,"wind":profile in (7,9),"results":out}
 

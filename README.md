@@ -26,3 +26,5 @@ M1-02: [中心区域优化与残差报告](docs/M1-02-results.md)。运行 `pyth
 M1-03: [240 组含噪星点试验](docs/M1-03-results.md)。`python -m astrotrack.noisy`。C/D 均 193/240 预测合格；风振误通过仍是阻塞。仅局部 PSF 和候选匹配，并非全图盲检。
 
 M1-04: [三帧预拍一致性](docs/M1-04-results.md)。`python -m astrotrack.three_frame`，480 组对照中两帧73个误通过、三帧0个，同时减少31个原已达标样本。仅合成条件。
+
+M1-05: [有限重拍与持续漂移反例](docs/M1-05-results.md)。`python -m astrotrack.retry`。600普通工况+48压力工况；重拍新增2个误通过，持续漂移会骗过三帧一致性门禁，暂不自动重拍。
