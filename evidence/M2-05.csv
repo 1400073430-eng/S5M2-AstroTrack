@@ -1,0 +1,361 @@
+kind,seed,status,warnings,calibration_ready,reason
+normal,0,valid_raw,,False,
+normal,1,valid_raw,,False,
+normal,2,valid_raw,,False,
+normal,3,valid_raw,,False,
+normal,4,valid_raw,,False,
+normal,5,valid_raw,,False,
+normal,6,valid_raw,,False,
+normal,7,valid_raw,,False,
+normal,8,valid_raw,,False,
+normal,9,valid_raw,,False,
+normal,10,valid_raw,,False,
+normal,11,valid_raw,,False,
+normal,12,valid_raw,,False,
+normal,13,valid_raw,,False,
+normal,14,valid_raw,,False,
+normal,15,valid_raw,,False,
+normal,16,valid_raw,,False,
+normal,17,valid_raw,,False,
+normal,18,valid_raw,,False,
+normal,19,valid_raw,,False,
+normal,20,valid_raw,,False,
+normal,21,valid_raw,,False,
+normal,22,valid_raw,,False,
+normal,23,valid_raw,,False,
+normal,24,valid_raw,,False,
+normal,25,valid_raw,,False,
+normal,26,valid_raw,,False,
+normal,27,valid_raw,,False,
+normal,28,valid_raw,,False,
+normal,29,valid_raw,,False,
+normal,30,valid_raw,,False,
+normal,31,valid_raw,,False,
+normal,32,valid_raw,,False,
+normal,33,valid_raw,,False,
+normal,34,valid_raw,,False,
+normal,35,valid_raw,,False,
+normal,36,valid_raw,,False,
+normal,37,valid_raw,,False,
+normal,38,valid_raw,,False,
+normal,39,valid_raw,,False,
+gap,0,valid_warning,pose_gap_over_200ms,False,
+gap,1,valid_warning,pose_gap_over_200ms,False,
+gap,2,valid_warning,pose_gap_over_200ms,False,
+gap,3,valid_warning,pose_gap_over_200ms,False,
+gap,4,valid_warning,pose_gap_over_200ms,False,
+gap,5,valid_warning,pose_gap_over_200ms,False,
+gap,6,valid_warning,pose_gap_over_200ms,False,
+gap,7,valid_warning,pose_gap_over_200ms,False,
+gap,8,valid_warning,pose_gap_over_200ms,False,
+gap,9,valid_warning,pose_gap_over_200ms,False,
+gap,10,valid_warning,pose_gap_over_200ms,False,
+gap,11,valid_warning,pose_gap_over_200ms,False,
+gap,12,valid_warning,pose_gap_over_200ms,False,
+gap,13,valid_warning,pose_gap_over_200ms,False,
+gap,14,valid_warning,pose_gap_over_200ms,False,
+gap,15,valid_warning,pose_gap_over_200ms,False,
+gap,16,valid_warning,pose_gap_over_200ms,False,
+gap,17,valid_warning,pose_gap_over_200ms,False,
+gap,18,valid_warning,pose_gap_over_200ms,False,
+gap,19,valid_warning,pose_gap_over_200ms,False,
+gap,20,valid_warning,pose_gap_over_200ms,False,
+gap,21,valid_warning,pose_gap_over_200ms,False,
+gap,22,valid_warning,pose_gap_over_200ms,False,
+gap,23,valid_warning,pose_gap_over_200ms,False,
+gap,24,valid_warning,pose_gap_over_200ms,False,
+gap,25,valid_warning,pose_gap_over_200ms,False,
+gap,26,valid_warning,pose_gap_over_200ms,False,
+gap,27,valid_warning,pose_gap_over_200ms,False,
+gap,28,valid_warning,pose_gap_over_200ms,False,
+gap,29,valid_warning,pose_gap_over_200ms,False,
+gap,30,valid_warning,pose_gap_over_200ms,False,
+gap,31,valid_warning,pose_gap_over_200ms,False,
+gap,32,valid_warning,pose_gap_over_200ms,False,
+gap,33,valid_warning,pose_gap_over_200ms,False,
+gap,34,valid_warning,pose_gap_over_200ms,False,
+gap,35,valid_warning,pose_gap_over_200ms,False,
+gap,36,valid_warning,pose_gap_over_200ms,False,
+gap,37,valid_warning,pose_gap_over_200ms,False,
+gap,38,valid_warning,pose_gap_over_200ms,False,
+gap,39,valid_warning,pose_gap_over_200ms,False,
+unreliable,0,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,1,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,2,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,3,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,4,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,5,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,6,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,7,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,8,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,9,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,10,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,11,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,12,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,13,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,14,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,15,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,16,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,17,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,18,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,19,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,20,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,21,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,22,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,23,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,24,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,25,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,26,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,27,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,28,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,29,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,30,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,31,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,32,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,33,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,34,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,35,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,36,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,37,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,38,valid_warning,sensor_accuracy_unreliable,False,
+unreliable,39,valid_warning,sensor_accuracy_unreliable,False,
+wall_jump,0,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,1,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,2,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,3,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,4,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,5,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,6,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,7,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,8,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,9,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,10,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,11,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,12,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,13,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,14,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,15,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,16,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,17,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,18,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,19,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,20,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,21,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,22,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,23,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,24,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,25,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,26,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,27,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,28,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,29,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,30,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,31,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,32,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,33,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,34,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,35,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,36,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,37,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,38,valid_warning,wall_clock_disagreement_unverified,False,
+wall_jump,39,valid_warning,wall_clock_disagreement_unverified,False,
+duplicate,0,invalid,,False,nonincreasing sensor timestamps
+duplicate,1,invalid,,False,nonincreasing sensor timestamps
+duplicate,2,invalid,,False,nonincreasing sensor timestamps
+duplicate,3,invalid,,False,nonincreasing sensor timestamps
+duplicate,4,invalid,,False,nonincreasing sensor timestamps
+duplicate,5,invalid,,False,nonincreasing sensor timestamps
+duplicate,6,invalid,,False,nonincreasing sensor timestamps
+duplicate,7,invalid,,False,nonincreasing sensor timestamps
+duplicate,8,invalid,,False,nonincreasing sensor timestamps
+duplicate,9,invalid,,False,nonincreasing sensor timestamps
+duplicate,10,invalid,,False,nonincreasing sensor timestamps
+duplicate,11,invalid,,False,nonincreasing sensor timestamps
+duplicate,12,invalid,,False,nonincreasing sensor timestamps
+duplicate,13,invalid,,False,nonincreasing sensor timestamps
+duplicate,14,invalid,,False,nonincreasing sensor timestamps
+duplicate,15,invalid,,False,nonincreasing sensor timestamps
+duplicate,16,invalid,,False,nonincreasing sensor timestamps
+duplicate,17,invalid,,False,nonincreasing sensor timestamps
+duplicate,18,invalid,,False,nonincreasing sensor timestamps
+duplicate,19,invalid,,False,nonincreasing sensor timestamps
+duplicate,20,invalid,,False,nonincreasing sensor timestamps
+duplicate,21,invalid,,False,nonincreasing sensor timestamps
+duplicate,22,invalid,,False,nonincreasing sensor timestamps
+duplicate,23,invalid,,False,nonincreasing sensor timestamps
+duplicate,24,invalid,,False,nonincreasing sensor timestamps
+duplicate,25,invalid,,False,nonincreasing sensor timestamps
+duplicate,26,invalid,,False,nonincreasing sensor timestamps
+duplicate,27,invalid,,False,nonincreasing sensor timestamps
+duplicate,28,invalid,,False,nonincreasing sensor timestamps
+duplicate,29,invalid,,False,nonincreasing sensor timestamps
+duplicate,30,invalid,,False,nonincreasing sensor timestamps
+duplicate,31,invalid,,False,nonincreasing sensor timestamps
+duplicate,32,invalid,,False,nonincreasing sensor timestamps
+duplicate,33,invalid,,False,nonincreasing sensor timestamps
+duplicate,34,invalid,,False,nonincreasing sensor timestamps
+duplicate,35,invalid,,False,nonincreasing sensor timestamps
+duplicate,36,invalid,,False,nonincreasing sensor timestamps
+duplicate,37,invalid,,False,nonincreasing sensor timestamps
+duplicate,38,invalid,,False,nonincreasing sensor timestamps
+duplicate,39,invalid,,False,nonincreasing sensor timestamps
+bad_quat,0,invalid,,False,invalid_unit_quaternion
+bad_quat,1,invalid,,False,invalid_unit_quaternion
+bad_quat,2,invalid,,False,invalid_unit_quaternion
+bad_quat,3,invalid,,False,invalid_unit_quaternion
+bad_quat,4,invalid,,False,invalid_unit_quaternion
+bad_quat,5,invalid,,False,invalid_unit_quaternion
+bad_quat,6,invalid,,False,invalid_unit_quaternion
+bad_quat,7,invalid,,False,invalid_unit_quaternion
+bad_quat,8,invalid,,False,invalid_unit_quaternion
+bad_quat,9,invalid,,False,invalid_unit_quaternion
+bad_quat,10,invalid,,False,invalid_unit_quaternion
+bad_quat,11,invalid,,False,invalid_unit_quaternion
+bad_quat,12,invalid,,False,invalid_unit_quaternion
+bad_quat,13,invalid,,False,invalid_unit_quaternion
+bad_quat,14,invalid,,False,invalid_unit_quaternion
+bad_quat,15,invalid,,False,invalid_unit_quaternion
+bad_quat,16,invalid,,False,invalid_unit_quaternion
+bad_quat,17,invalid,,False,invalid_unit_quaternion
+bad_quat,18,invalid,,False,invalid_unit_quaternion
+bad_quat,19,invalid,,False,invalid_unit_quaternion
+bad_quat,20,invalid,,False,invalid_unit_quaternion
+bad_quat,21,invalid,,False,invalid_unit_quaternion
+bad_quat,22,invalid,,False,invalid_unit_quaternion
+bad_quat,23,invalid,,False,invalid_unit_quaternion
+bad_quat,24,invalid,,False,invalid_unit_quaternion
+bad_quat,25,invalid,,False,invalid_unit_quaternion
+bad_quat,26,invalid,,False,invalid_unit_quaternion
+bad_quat,27,invalid,,False,invalid_unit_quaternion
+bad_quat,28,invalid,,False,invalid_unit_quaternion
+bad_quat,29,invalid,,False,invalid_unit_quaternion
+bad_quat,30,invalid,,False,invalid_unit_quaternion
+bad_quat,31,invalid,,False,invalid_unit_quaternion
+bad_quat,32,invalid,,False,invalid_unit_quaternion
+bad_quat,33,invalid,,False,invalid_unit_quaternion
+bad_quat,34,invalid,,False,invalid_unit_quaternion
+bad_quat,35,invalid,,False,invalid_unit_quaternion
+bad_quat,36,invalid,,False,invalid_unit_quaternion
+bad_quat,37,invalid,,False,invalid_unit_quaternion
+bad_quat,38,invalid,,False,invalid_unit_quaternion
+bad_quat,39,invalid,,False,invalid_unit_quaternion
+early_callback,0,invalid,,False,callback precedes sensor event
+early_callback,1,invalid,,False,callback precedes sensor event
+early_callback,2,invalid,,False,callback precedes sensor event
+early_callback,3,invalid,,False,callback precedes sensor event
+early_callback,4,invalid,,False,callback precedes sensor event
+early_callback,5,invalid,,False,callback precedes sensor event
+early_callback,6,invalid,,False,callback precedes sensor event
+early_callback,7,invalid,,False,callback precedes sensor event
+early_callback,8,invalid,,False,callback precedes sensor event
+early_callback,9,invalid,,False,callback precedes sensor event
+early_callback,10,invalid,,False,callback precedes sensor event
+early_callback,11,invalid,,False,callback precedes sensor event
+early_callback,12,invalid,,False,callback precedes sensor event
+early_callback,13,invalid,,False,callback precedes sensor event
+early_callback,14,invalid,,False,callback precedes sensor event
+early_callback,15,invalid,,False,callback precedes sensor event
+early_callback,16,invalid,,False,callback precedes sensor event
+early_callback,17,invalid,,False,callback precedes sensor event
+early_callback,18,invalid,,False,callback precedes sensor event
+early_callback,19,invalid,,False,callback precedes sensor event
+early_callback,20,invalid,,False,callback precedes sensor event
+early_callback,21,invalid,,False,callback precedes sensor event
+early_callback,22,invalid,,False,callback precedes sensor event
+early_callback,23,invalid,,False,callback precedes sensor event
+early_callback,24,invalid,,False,callback precedes sensor event
+early_callback,25,invalid,,False,callback precedes sensor event
+early_callback,26,invalid,,False,callback precedes sensor event
+early_callback,27,invalid,,False,callback precedes sensor event
+early_callback,28,invalid,,False,callback precedes sensor event
+early_callback,29,invalid,,False,callback precedes sensor event
+early_callback,30,invalid,,False,callback precedes sensor event
+early_callback,31,invalid,,False,callback precedes sensor event
+early_callback,32,invalid,,False,callback precedes sensor event
+early_callback,33,invalid,,False,callback precedes sensor event
+early_callback,34,invalid,,False,callback precedes sensor event
+early_callback,35,invalid,,False,callback precedes sensor event
+early_callback,36,invalid,,False,callback precedes sensor event
+early_callback,37,invalid,,False,callback precedes sensor event
+early_callback,38,invalid,,False,callback precedes sensor event
+early_callback,39,invalid,,False,callback precedes sensor event
+wrong_frame,0,invalid,,False,wrong frame or quaternion order
+wrong_frame,1,invalid,,False,wrong frame or quaternion order
+wrong_frame,2,invalid,,False,wrong frame or quaternion order
+wrong_frame,3,invalid,,False,wrong frame or quaternion order
+wrong_frame,4,invalid,,False,wrong frame or quaternion order
+wrong_frame,5,invalid,,False,wrong frame or quaternion order
+wrong_frame,6,invalid,,False,wrong frame or quaternion order
+wrong_frame,7,invalid,,False,wrong frame or quaternion order
+wrong_frame,8,invalid,,False,wrong frame or quaternion order
+wrong_frame,9,invalid,,False,wrong frame or quaternion order
+wrong_frame,10,invalid,,False,wrong frame or quaternion order
+wrong_frame,11,invalid,,False,wrong frame or quaternion order
+wrong_frame,12,invalid,,False,wrong frame or quaternion order
+wrong_frame,13,invalid,,False,wrong frame or quaternion order
+wrong_frame,14,invalid,,False,wrong frame or quaternion order
+wrong_frame,15,invalid,,False,wrong frame or quaternion order
+wrong_frame,16,invalid,,False,wrong frame or quaternion order
+wrong_frame,17,invalid,,False,wrong frame or quaternion order
+wrong_frame,18,invalid,,False,wrong frame or quaternion order
+wrong_frame,19,invalid,,False,wrong frame or quaternion order
+wrong_frame,20,invalid,,False,wrong frame or quaternion order
+wrong_frame,21,invalid,,False,wrong frame or quaternion order
+wrong_frame,22,invalid,,False,wrong frame or quaternion order
+wrong_frame,23,invalid,,False,wrong frame or quaternion order
+wrong_frame,24,invalid,,False,wrong frame or quaternion order
+wrong_frame,25,invalid,,False,wrong frame or quaternion order
+wrong_frame,26,invalid,,False,wrong frame or quaternion order
+wrong_frame,27,invalid,,False,wrong frame or quaternion order
+wrong_frame,28,invalid,,False,wrong frame or quaternion order
+wrong_frame,29,invalid,,False,wrong frame or quaternion order
+wrong_frame,30,invalid,,False,wrong frame or quaternion order
+wrong_frame,31,invalid,,False,wrong frame or quaternion order
+wrong_frame,32,invalid,,False,wrong frame or quaternion order
+wrong_frame,33,invalid,,False,wrong frame or quaternion order
+wrong_frame,34,invalid,,False,wrong frame or quaternion order
+wrong_frame,35,invalid,,False,wrong frame or quaternion order
+wrong_frame,36,invalid,,False,wrong frame or quaternion order
+wrong_frame,37,invalid,,False,wrong frame or quaternion order
+wrong_frame,38,invalid,,False,wrong frame or quaternion order
+wrong_frame,39,invalid,,False,wrong frame or quaternion order
+interrupted,0,invalid,,False,capture did not complete normally
+interrupted,1,invalid,,False,capture did not complete normally
+interrupted,2,invalid,,False,capture did not complete normally
+interrupted,3,invalid,,False,capture did not complete normally
+interrupted,4,invalid,,False,capture did not complete normally
+interrupted,5,invalid,,False,capture did not complete normally
+interrupted,6,invalid,,False,capture did not complete normally
+interrupted,7,invalid,,False,capture did not complete normally
+interrupted,8,invalid,,False,capture did not complete normally
+interrupted,9,invalid,,False,capture did not complete normally
+interrupted,10,invalid,,False,capture did not complete normally
+interrupted,11,invalid,,False,capture did not complete normally
+interrupted,12,invalid,,False,capture did not complete normally
+interrupted,13,invalid,,False,capture did not complete normally
+interrupted,14,invalid,,False,capture did not complete normally
+interrupted,15,invalid,,False,capture did not complete normally
+interrupted,16,invalid,,False,capture did not complete normally
+interrupted,17,invalid,,False,capture did not complete normally
+interrupted,18,invalid,,False,capture did not complete normally
+interrupted,19,invalid,,False,capture did not complete normally
+interrupted,20,invalid,,False,capture did not complete normally
+interrupted,21,invalid,,False,capture did not complete normally
+interrupted,22,invalid,,False,capture did not complete normally
+interrupted,23,invalid,,False,capture did not complete normally
+interrupted,24,invalid,,False,capture did not complete normally
+interrupted,25,invalid,,False,capture did not complete normally
+interrupted,26,invalid,,False,capture did not complete normally
+interrupted,27,invalid,,False,capture did not complete normally
+interrupted,28,invalid,,False,capture did not complete normally
+interrupted,29,invalid,,False,capture did not complete normally
+interrupted,30,invalid,,False,capture did not complete normally
+interrupted,31,invalid,,False,capture did not complete normally
+interrupted,32,invalid,,False,capture did not complete normally
+interrupted,33,invalid,,False,capture did not complete normally
+interrupted,34,invalid,,False,capture did not complete normally
+interrupted,35,invalid,,False,capture did not complete normally
+interrupted,36,invalid,,False,capture did not complete normally
+interrupted,37,invalid,,False,capture did not complete normally
+interrupted,38,invalid,,False,capture did not complete normally
+interrupted,39,invalid,,False,capture did not complete normally

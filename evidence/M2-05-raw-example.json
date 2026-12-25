@@ -1,0 +1,1223 @@
+{
+  "format": "astrotrack_android_raw_v1",
+  "session_id": "synthetic-raw-session",
+  "clock": "elapsedRealtimeNanos",
+  "sensor": "TYPE_ROTATION_VECTOR",
+  "frame": "phone_to_enu_magnetic",
+  "quaternion_order": "wxyz",
+  "stop_reason": "user_stop",
+  "anchors": [
+    {
+      "mono_before_ns": "499900000",
+      "mono_after_ns": "500100000",
+      "utc_ns": "1800000000500000000"
+    },
+    {
+      "mono_before_ns": "3999900000",
+      "mono_after_ns": "4000100000",
+      "utc_ns": "1800000004000000000"
+    }
+  ],
+  "samples": [
+    {
+      "sensor_mono_ns": "1000000000",
+      "callback_mono_ns": "1005253121",
+      "quaternion_wxyz": [
+        1.0,
+        0,
+        0,
+        0.0
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1020000000",
+      "callback_mono_ns": "1024184809",
+      "quaternion_wxyz": [
+        0.9999996192282494,
+        0,
+        0,
+        0.0008726645152351496
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1040000000",
+      "callback_mono_ns": "1043555682",
+      "quaternion_wxyz": [
+        0.9999984769132877,
+        0,
+        0,
+        0.0017453283658983088
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1060000000",
+      "callback_mono_ns": "1062348933",
+      "quaternion_wxyz": [
+        0.9999965730559848,
+        0,
+        0,
+        0.002617990887417994
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1080000000",
+      "callback_mono_ns": "1082539147",
+      "quaternion_wxyz": [
+        0.9999939076577904,
+        0,
+        0,
+        0.003490651415223732
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1100000000",
+      "callback_mono_ns": "1101204867",
+      "quaternion_wxyz": [
+        0.9999904807207345,
+        0,
+        0,
+        0.004363309284746571
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1120000000",
+      "callback_mono_ns": "1121376200",
+      "quaternion_wxyz": [
+        0.9999862922474267,
+        0,
+        0,
+        0.0052359638314195805
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1140000000",
+      "callback_mono_ns": "1141082638",
+      "quaternion_wxyz": [
+        0.9999813422410571,
+        0,
+        0,
+        0.006108614390678362
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1160000000",
+      "callback_mono_ns": "1161876336",
+      "quaternion_wxyz": [
+        0.9999756307053947,
+        0,
+        0,
+        0.0069812602979615525
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1180000000",
+      "callback_mono_ns": "1185066352",
+      "quaternion_wxyz": [
+        0.9999691576447897,
+        0,
+        0,
+        0.007853900888711334
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1200000000",
+      "callback_mono_ns": "1204247079",
+      "quaternion_wxyz": [
+        0.9999619230641713,
+        0,
+        0,
+        0.008726535498373935
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1220000000",
+      "callback_mono_ns": "1225563778",
+      "quaternion_wxyz": [
+        0.999953926969049,
+        0,
+        0,
+        0.009599163462400142
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1240000000",
+      "callback_mono_ns": "1243518135",
+      "quaternion_wxyz": [
+        0.9999451693655121,
+        0,
+        0,
+        0.010471784116245794
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1260000000",
+      "callback_mono_ns": "1264033179",
+      "quaternion_wxyz": [
+        0.9999356502602301,
+        0,
+        0,
+        0.011344396795372308
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1280000000",
+      "callback_mono_ns": "1285853715",
+      "quaternion_wxyz": [
+        0.999925369660452,
+        0,
+        0,
+        0.01221700083524717
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1300000000",
+      "callback_mono_ns": "1304647483",
+      "quaternion_wxyz": [
+        0.999914327574007,
+        0,
+        0,
+        0.013089595571344441
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1320000000",
+      "callback_mono_ns": "1324161354",
+      "quaternion_wxyz": [
+        0.9999025240093042,
+        0,
+        0,
+        0.013962180339145272
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1340000000",
+      "callback_mono_ns": "1343718125",
+      "quaternion_wxyz": [
+        0.9998899589753325,
+        0,
+        0,
+        0.014834754474138406
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1360000000",
+      "callback_mono_ns": "1363799587",
+      "quaternion_wxyz": [
+        0.9998766324816606,
+        0,
+        0,
+        0.015707317311820675
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1380000000",
+      "callback_mono_ns": "1385675363",
+      "quaternion_wxyz": [
+        0.9998625445384374,
+        0,
+        0,
+        0.01657986818769753
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1400000000",
+      "callback_mono_ns": "1402386735",
+      "quaternion_wxyz": [
+        0.9998476951563913,
+        0,
+        0,
+        0.01745240643728351
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1420000000",
+      "callback_mono_ns": "1425079268",
+      "quaternion_wxyz": [
+        0.9998320843468308,
+        0,
+        0,
+        0.018324931396102796
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1440000000",
+      "callback_mono_ns": "1444354383",
+      "quaternion_wxyz": [
+        0.9998157121216442,
+        0,
+        0,
+        0.01919744239968967
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1460000000",
+      "callback_mono_ns": "1461013692",
+      "quaternion_wxyz": [
+        0.9997985784932998,
+        0,
+        0,
+        0.02006993878358904
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1480000000",
+      "callback_mono_ns": "1482970746",
+      "quaternion_wxyz": [
+        0.9997806834748455,
+        0,
+        0,
+        0.02094241988335696
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1500000000",
+      "callback_mono_ns": "1505287022",
+      "quaternion_wxyz": [
+        0.9997620270799091,
+        0,
+        0,
+        0.02181488503456112
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1520000000",
+      "callback_mono_ns": "1523771575",
+      "quaternion_wxyz": [
+        0.9997426093226983,
+        0,
+        0,
+        0.022687333572781358
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1540000000",
+      "callback_mono_ns": "1541167927",
+      "quaternion_wxyz": [
+        0.9997224302180006,
+        0,
+        0,
+        0.023559764833610154
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1560000000",
+      "callback_mono_ns": "1564824450",
+      "quaternion_wxyz": [
+        0.9997014897811831,
+        0,
+        0,
+        0.024432178152653156
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1580000000",
+      "callback_mono_ns": "1584648277",
+      "quaternion_wxyz": [
+        0.9996797880281931,
+        0,
+        0,
+        0.025304572865529663
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1600000000",
+      "callback_mono_ns": "1605232877",
+      "quaternion_wxyz": [
+        0.9996573249755573,
+        0,
+        0,
+        0.026176948307873153
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1620000000",
+      "callback_mono_ns": "1621878278",
+      "quaternion_wxyz": [
+        0.9996341006403823,
+        0,
+        0,
+        0.02704930381533178
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1640000000",
+      "callback_mono_ns": "1641446433",
+      "quaternion_wxyz": [
+        0.9996101150403544,
+        0,
+        0,
+        0.02792163872356888
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1660000000",
+      "callback_mono_ns": "1665315895",
+      "quaternion_wxyz": [
+        0.9995853681937397,
+        0,
+        0,
+        0.02879395236826347
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1680000000",
+      "callback_mono_ns": "1681110509",
+      "quaternion_wxyz": [
+        0.999559860119384,
+        0,
+        0,
+        0.02966624408511076
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1700000000",
+      "callback_mono_ns": "1703707306",
+      "quaternion_wxyz": [
+        0.9995335908367129,
+        0,
+        0,
+        0.03053851320982266
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1720000000",
+      "callback_mono_ns": "1721401998",
+      "quaternion_wxyz": [
+        0.9995065603657316,
+        0,
+        0,
+        0.03141075907812829
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1740000000",
+      "callback_mono_ns": "1742498559",
+      "quaternion_wxyz": [
+        0.9994787687270248,
+        0,
+        0,
+        0.03228298102577449
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1760000000",
+      "callback_mono_ns": "1763405307",
+      "quaternion_wxyz": [
+        0.9994502159417572,
+        0,
+        0,
+        0.03315517838852628
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1780000000",
+      "callback_mono_ns": "1783113436",
+      "quaternion_wxyz": [
+        0.9994209020316729,
+        0,
+        0,
+        0.03402735050216745
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1800000000",
+      "callback_mono_ns": "1803016192",
+      "quaternion_wxyz": [
+        0.9993908270190958,
+        0,
+        0,
+        0.03489949670250097
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1820000000",
+      "callback_mono_ns": "1821141598",
+      "quaternion_wxyz": [
+        0.9993599909269292,
+        0,
+        0,
+        0.035771616325349594
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1840000000",
+      "callback_mono_ns": "1841026763",
+      "quaternion_wxyz": [
+        0.9993283937786562,
+        0,
+        0,
+        0.036643708706556276
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1860000000",
+      "callback_mono_ns": "1861621416",
+      "quaternion_wxyz": [
+        0.9992960355983396,
+        0,
+        0,
+        0.037515773181984735
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1880000000",
+      "callback_mono_ns": "1881041421",
+      "quaternion_wxyz": [
+        0.9992629164106211,
+        0,
+        0,
+        0.038387809087519945
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1900000000",
+      "callback_mono_ns": "1904353122",
+      "quaternion_wxyz": [
+        0.9992290362407229,
+        0,
+        0,
+        0.03925981575906861
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1920000000",
+      "callback_mono_ns": "1923628089",
+      "quaternion_wxyz": [
+        0.999194395114446,
+        0,
+        0,
+        0.04013179253255974
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1940000000",
+      "callback_mono_ns": "1944235948",
+      "quaternion_wxyz": [
+        0.999158993058171,
+        0,
+        0,
+        0.04100373874394506
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1960000000",
+      "callback_mono_ns": "1962286499",
+      "quaternion_wxyz": [
+        0.9991228300988584,
+        0,
+        0,
+        0.04187565372919963
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "1980000000",
+      "callback_mono_ns": "1984076926",
+      "quaternion_wxyz": [
+        0.9990859062640476,
+        0,
+        0,
+        0.042747536824322245
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2000000000",
+      "callback_mono_ns": "2004820275",
+      "quaternion_wxyz": [
+        0.9990482215818578,
+        0,
+        0,
+        0.043619387365336
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2020000000",
+      "callback_mono_ns": "2022918388",
+      "quaternion_wxyz": [
+        0.9990097760809875,
+        0,
+        0,
+        0.04449120468828879
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2040000000",
+      "callback_mono_ns": "2043304608",
+      "quaternion_wxyz": [
+        0.9989705697907147,
+        0,
+        0,
+        0.04536298812925378
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2060000000",
+      "callback_mono_ns": "2065986050",
+      "quaternion_wxyz": [
+        0.9989306027408966,
+        0,
+        0,
+        0.04623473702432998
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2080000000",
+      "callback_mono_ns": "2085024946",
+      "quaternion_wxyz": [
+        0.99888987496197,
+        0,
+        0,
+        0.047106450709642665
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2100000000",
+      "callback_mono_ns": "2105904177",
+      "quaternion_wxyz": [
+        0.9988483864849507,
+        0,
+        0,
+        0.04797812852134394
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2120000000",
+      "callback_mono_ns": "2122897617",
+      "quaternion_wxyz": [
+        0.9988061373414341,
+        0,
+        0,
+        0.048849769795613264
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2140000000",
+      "callback_mono_ns": "2144427710",
+      "quaternion_wxyz": [
+        0.9987631275635946,
+        0,
+        0,
+        0.04972137386865785
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2160000000",
+      "callback_mono_ns": "2165750502",
+      "quaternion_wxyz": [
+        0.9987193571841863,
+        0,
+        0,
+        0.05059294007671332
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2180000000",
+      "callback_mono_ns": "2184252297",
+      "quaternion_wxyz": [
+        0.9986748262365419,
+        0,
+        0,
+        0.051464467756044054
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2200000000",
+      "callback_mono_ns": "2205201557",
+      "quaternion_wxyz": [
+        0.9986295347545738,
+        0,
+        0,
+        0.052335956242943835
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2220000000",
+      "callback_mono_ns": "2224442234",
+      "quaternion_wxyz": [
+        0.9985834827727736,
+        0,
+        0,
+        0.053207404873736264
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2240000000",
+      "callback_mono_ns": "2244520005",
+      "quaternion_wxyz": [
+        0.9985366703262117,
+        0,
+        0,
+        0.05407881298477529
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2260000000",
+      "callback_mono_ns": "2262944607",
+      "quaternion_wxyz": [
+        0.9984890974505379,
+        0,
+        0,
+        0.05495017991244575
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2280000000",
+      "callback_mono_ns": "2285375781",
+      "quaternion_wxyz": [
+        0.998440764181981,
+        0,
+        0,
+        0.0558215049931638
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2300000000",
+      "callback_mono_ns": "2301675482",
+      "quaternion_wxyz": [
+        0.9983916705573488,
+        0,
+        0,
+        0.05669278756337751
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2320000000",
+      "callback_mono_ns": "2323894517",
+      "quaternion_wxyz": [
+        0.9983418166140283,
+        0,
+        0,
+        0.057564026959567284
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2340000000",
+      "callback_mono_ns": "2344607442",
+      "quaternion_wxyz": [
+        0.9982912023899855,
+        0,
+        0,
+        0.05843522251824643
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2360000000",
+      "callback_mono_ns": "2365227403",
+      "quaternion_wxyz": [
+        0.9982398279237653,
+        0,
+        0,
+        0.05930637357596163
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2380000000",
+      "callback_mono_ns": "2383626772",
+      "quaternion_wxyz": [
+        0.9981876932544915,
+        0,
+        0,
+        0.06017747946929345
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2400000000",
+      "callback_mono_ns": "2402877083",
+      "quaternion_wxyz": [
+        0.9981347984218669,
+        0,
+        0,
+        0.06104853953485687
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2420000000",
+      "callback_mono_ns": "2422551209",
+      "quaternion_wxyz": [
+        0.9980811434661735,
+        0,
+        0,
+        0.06191955310930176
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2440000000",
+      "callback_mono_ns": "2443114796",
+      "quaternion_wxyz": [
+        0.9980267284282716,
+        0,
+        0,
+        0.06279051952931337
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2460000000",
+      "callback_mono_ns": "2463429177",
+      "quaternion_wxyz": [
+        0.9979715533496006,
+        0,
+        0,
+        0.06366143813161292
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2480000000",
+      "callback_mono_ns": "2484594109",
+      "quaternion_wxyz": [
+        0.997915618272179,
+        0,
+        0,
+        0.06453230825295798
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2500000000",
+      "callback_mono_ns": "2505447440",
+      "quaternion_wxyz": [
+        0.9978589232386035,
+        0,
+        0,
+        0.06540312923014306
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2520000000",
+      "callback_mono_ns": "2521364734",
+      "quaternion_wxyz": [
+        0.99780146829205,
+        0,
+        0,
+        0.06627390040000015
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2540000000",
+      "callback_mono_ns": "2545670218",
+      "quaternion_wxyz": [
+        0.9977432534762729,
+        0,
+        0,
+        0.06714462109939906
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2560000000",
+      "callback_mono_ns": "2563656718",
+      "quaternion_wxyz": [
+        0.9976842788356053,
+        0,
+        0,
+        0.06801529066524818
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2580000000",
+      "callback_mono_ns": "2582788976",
+      "quaternion_wxyz": [
+        0.997624544414959,
+        0,
+        0,
+        0.06888590843449467
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2600000000",
+      "callback_mono_ns": "2604363697",
+      "quaternion_wxyz": [
+        0.9975640502598242,
+        0,
+        0,
+        0.0697564737441253
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2620000000",
+      "callback_mono_ns": "2623857649",
+      "quaternion_wxyz": [
+        0.99750279641627,
+        0,
+        0,
+        0.07062698593116667
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2640000000",
+      "callback_mono_ns": "2642273031",
+      "quaternion_wxyz": [
+        0.997440782930944,
+        0,
+        0,
+        0.07149744433268593
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2660000000",
+      "callback_mono_ns": "2662609347",
+      "quaternion_wxyz": [
+        0.9973780098510718,
+        0,
+        0,
+        0.07236784828579108
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2680000000",
+      "callback_mono_ns": "2684597553",
+      "quaternion_wxyz": [
+        0.9973144772244581,
+        0,
+        0,
+        0.07323819712763169
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2700000000",
+      "callback_mono_ns": "2703971500",
+      "quaternion_wxyz": [
+        0.9972501850994857,
+        0,
+        0,
+        0.07410849019539924
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2720000000",
+      "callback_mono_ns": "2723522093",
+      "quaternion_wxyz": [
+        0.9971851335251157,
+        0,
+        0,
+        0.0749787268263277
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2740000000",
+      "callback_mono_ns": "2742689556",
+      "quaternion_wxyz": [
+        0.997119322550888,
+        0,
+        0,
+        0.07584890635769403
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2760000000",
+      "callback_mono_ns": "2764803297",
+      "quaternion_wxyz": [
+        0.9970527522269202,
+        0,
+        0,
+        0.07671902812681865
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2780000000",
+      "callback_mono_ns": "2782958095",
+      "quaternion_wxyz": [
+        0.9969854226039088,
+        0,
+        0,
+        0.07758909147106598
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2800000000",
+      "callback_mono_ns": "2802640876",
+      "quaternion_wxyz": [
+        0.996917333733128,
+        0,
+        0,
+        0.07845909572784494
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2820000000",
+      "callback_mono_ns": "2825451372",
+      "quaternion_wxyz": [
+        0.9968484856664305,
+        0,
+        0,
+        0.07932904023460945
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2840000000",
+      "callback_mono_ns": "2842319635",
+      "quaternion_wxyz": [
+        0.9967788784562471,
+        0,
+        0,
+        0.08019892432885893
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2860000000",
+      "callback_mono_ns": "2862135788",
+      "quaternion_wxyz": [
+        0.9967085121555869,
+        0,
+        0,
+        0.08106874734813876
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2880000000",
+      "callback_mono_ns": "2884570863",
+      "quaternion_wxyz": [
+        0.9966373868180366,
+        0,
+        0,
+        0.08193850863004093
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2900000000",
+      "callback_mono_ns": "2904115936",
+      "quaternion_wxyz": [
+        0.9965655024977614,
+        0,
+        0,
+        0.08280820751220434
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2920000000",
+      "callback_mono_ns": "2921242732",
+      "quaternion_wxyz": [
+        0.9964928592495044,
+        0,
+        0,
+        0.0836778433323155
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2940000000",
+      "callback_mono_ns": "2941420076",
+      "quaternion_wxyz": [
+        0.9964194571285864,
+        0,
+        0,
+        0.08454741542810887
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2960000000",
+      "callback_mono_ns": "2962885694",
+      "quaternion_wxyz": [
+        0.9963452961909064,
+        0,
+        0,
+        0.08541692313736747
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    },
+    {
+      "sensor_mono_ns": "2980000000",
+      "callback_mono_ns": "2985163221",
+      "quaternion_wxyz": [
+        0.9962703764929413,
+        0,
+        0,
+        0.08628636579792338
+      ],
+      "sensor_accuracy": 3,
+      "heading_accuracy_rad": 0.1
+    }
+  ]
+}
