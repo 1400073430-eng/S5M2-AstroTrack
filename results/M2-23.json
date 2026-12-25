@@ -1,0 +1,70 @@
+{
+  "scope": "synthetic conditional pose; not hardware",
+  "seeds": [
+    611,
+    947,
+    1403
+  ],
+  "altitudes_deg": [
+    15,
+    30,
+    45,
+    60,
+    75,
+    89.99
+  ],
+  "trials_per_seed_altitude": 16,
+  "focal_mm": [
+    24,
+    500
+  ],
+  "duration_s": 60,
+  "synthetic_latitude_deg": 35,
+  "summary": {
+    "phone": {
+      "n": 288,
+      "covered": 288,
+      "selected": {
+        "phone": 288
+      },
+      "p95_deg": 1.4199585662472054,
+      "p95_px24": 0.4476202727426876,
+      "p95_px500": 7.2921190773068485,
+      "max_bound_deg": 1.5
+    },
+    "phone_gravity": {
+      "n": 288,
+      "covered": 288,
+      "selected": {
+        "phone": 288
+      },
+      "p95_deg": 1.4199585662472054,
+      "p95_px24": 0.4476202727426876,
+      "p95_px500": 7.2921190773068485,
+      "max_bound_deg": 1.5
+    },
+    "heading_gravity": {
+      "n": 288,
+      "covered": 288,
+      "selected": {
+        "gravity_heading": 240,
+        "phone": 48
+      },
+      "p95_deg": 1.182462375192225,
+      "p95_px24": 0.2992524900420465,
+      "p95_px500": 4.8001527421012815,
+      "max_bound_deg": 1.5
+    },
+    "all": {
+      "n": 288,
+      "covered": 288,
+      "selected": {
+        "star": 288
+      },
+      "p95_deg": 0.03708436895396771,
+      "p95_px24": 0.011536540281818173,
+      "p95_px500": 0.19964371328850075,
+      "max_bound_deg": 0.04
+    }
+  }
+}
