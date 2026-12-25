@@ -1,0 +1,37 @@
+[
+  {
+    "name": "dss-0.fits",
+    "source": "NASA SkyView DSS2 Red",
+    "url": "https://skyview.gsfc.nasa.gov/cgi-bin/images?Survey=DSS2+Red&Position=83,-5&Return=FITS&Size=4,2.6666667&Pixels=1200,800&Projection=Tan",
+    "sha256": "31b3964189351b8eafeb5a65de800564c20c9e13a7bcc44e988d26e89910f21c",
+    "bytes": 3853440
+  },
+  {
+    "name": "dss-1.fits",
+    "source": "NASA SkyView DSS2 Red",
+    "url": "https://skyview.gsfc.nasa.gov/cgi-bin/images?Survey=DSS2+Red&Position=150,20&Return=FITS&Size=4,2.6666667&Pixels=1200,800&Projection=Tan",
+    "sha256": "88fa91f958acaf0bc5e7b1dbfefd7d47bfddb6bd68fc605e5602b56fb7fe6fe6",
+    "bytes": 3853440
+  },
+  {
+    "name": "dss-2.fits",
+    "source": "NASA SkyView DSS2 Red",
+    "url": "https://skyview.gsfc.nasa.gov/cgi-bin/images?Survey=DSS2+Red&Position=280,40&Return=FITS&Size=4,2.6666667&Pixels=1200,800&Projection=Tan",
+    "sha256": "cc31fb08849fccfe1ddd159d967b0345d3c5ba1aef05f52204ae3d6f164e4c8a",
+    "bytes": 3853440
+  },
+  {
+    "name": "S5M2-14bit.RW2",
+    "source": "raw.pixls.us CC0 catalog",
+    "url": "https://raw.pixls.us/getfile.php/7790/nice/Panasonic%20-%20DC-S5M2%20-%2014bit%20%283%3A2%29.RW2",
+    "sha256": "53a171521a7f9af6910b4ab61c5a4a42de0cceb24166e15b07eee1e00675028f",
+    "bytes": 37309952
+  },
+  {
+    "name": "S5M2-12bit.RW2",
+    "source": "raw.pixls.us CC0 catalog",
+    "url": "https://raw.pixls.us/getfile.php/7792/nice/Panasonic%20-%20DC-S5M2%20-%2012bit%20%283%3A2%29.RW2",
+    "sha256": "7480e44ed8557b71b1618e2d91c0f3eea58b60cb5a9196d2a1a552cfa509a1d2",
+    "bytes": 37205504
+  }
+]
