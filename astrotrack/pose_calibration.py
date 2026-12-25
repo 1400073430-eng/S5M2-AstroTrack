@@ -44,10 +44,10 @@ def diversity(reference,keep):
     alt=np.degrees(np.arcsin(np.clip(d[:,2],-1,1)))
     return bool(sep>=60 and np.ptp(alt)>=20)
 
-def field_motion(c,p,focal,duration=60):
+def field_motion(c,p,focal,duration=60,latitude_deg=LATITUDE_DEG):
     # Spin of the local celestial sphere about the Earth axis. We compare
     # projected *displacement*, not absolute pointing alignment.
-    a=np.radians(LATITUDE_DEG)
+    a=np.radians(latitude_deg)
     earth=np.array([0.,np.cos(a),np.sin(a)])
     axis=c.T@earth
     _,_,f=geometry(focal)
@@ -55,9 +55,9 @@ def field_motion(c,p,focal,duration=60):
     v=Rotation.from_rotvec(-OMEGA*duration*axis).apply(ray)
     return f*v[:,:2]/v[:,2,None]-p
 
-def error_px(a,b,focal):
+def error_px(a,b,focal,latitude_deg=LATITUDE_DEG):
     p,roi,_=grid(focal,False,17);p=p[roi]
-    return float(np.linalg.norm(field_motion(a,p,focal)-field_motion(b,p,focal),axis=1).max())
+    return float(np.linalg.norm(field_motion(a,p,focal,latitude_deg=latitude_deg)-field_motion(b,p,focal,latitude_deg=latitude_deg),axis=1).max())
 
 def small_noise(rng,n,sigma):
     return Rotation.from_rotvec(np.radians(rng.normal(0,sigma,(n,3)))).as_matrix()

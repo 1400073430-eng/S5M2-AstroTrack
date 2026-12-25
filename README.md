@@ -62,3 +62,5 @@ M2-03: [单调时间与UTC离线桥接](docs/M2-03.md)。`python -m astrotrack.t
 M2-04: [姿态/时间/独立星图配对校验](docs/M2-04.md)。`python -m astrotrack.pose_record --input evidence/M2-04-example.json`；680合成记录，160合法配对真值覆盖，实际采集未验证。
 
 M2-05: [Android姿态记录器与离线导入](docs/M2-05.md)。`python -m astrotrack.android_import --input evidence/M2-05-raw-example.json`；原生记录器源码、360合成导入案例；Android实机未验。
+
+M2-06: [多姿态批量安装角校准](docs/M2-06.md)。`python -m astrotrack.calibration_batch --input evidence/M2-06-example.json`；360批、1080焦段对照，真实参考与安装证书仍待验。

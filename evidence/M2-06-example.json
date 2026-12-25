@@ -1,0 +1,684 @@
+{
+  "schema_version": 1,
+  "mount_session_id": "synthetic-mount",
+  "site_latitude_deg": 35.0,
+  "training": [
+    {
+      "reference_id": "ref-0",
+      "mount_session_id": "synthetic-mount",
+      "bundle": {
+        "schema_version": 1,
+        "clock_record": {
+          "schema_version": 1,
+          "session_id": "synthetic-pair-0",
+          "clock": "elapsedRealtimeNanos",
+          "utc_scale": "UTC_POSIX",
+          "rate_bound_ppm": 30,
+          "anchors": [
+            {
+              "session_id": "synthetic-pair-0",
+              "mono_before_ns": "499900000",
+              "mono_after_ns": "500100000",
+              "utc_ns": "1800000000500000000",
+              "utc_uncertainty_ns": "1000000"
+            },
+            {
+              "session_id": "synthetic-pair-0",
+              "mono_before_ns": "1999900000",
+              "mono_after_ns": "2000100000",
+              "utc_ns": "1800000002000000000",
+              "utc_uncertainty_ns": "1000000"
+            }
+          ]
+        },
+        "pose_samples": [
+          {
+            "session_id": "synthetic-pair-0",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1000000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.5545200234512186,
+              -0.38226858098113536,
+              -0.3707441184198902,
+              -0.6394740606493651
+            ]
+          },
+          {
+            "session_id": "synthetic-pair-0",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1100000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.5547625697701619,
+              -0.3824791935000318,
+              -0.37050976349862363,
+              -0.6392735508948932
+            ]
+          }
+        ],
+        "reference": {
+          "session_id": "synthetic-pair-0",
+          "frame": "camera_to_enu_true",
+          "source_kind": "synthetic_independent_reference",
+          "mono_ns": "1050000000",
+          "event_uncertainty_ns": "1000000",
+          "orientation_uncertainty_deg": 0.01,
+          "quaternion_wxyz": [
+            0.6235606179897369,
+            -0.4129184349189542,
+            -0.35425875456726597,
+            -0.5614011547982319
+          ]
+        },
+        "angular_rate_bound_deg_s": 0.6
+      }
+    },
+    {
+      "reference_id": "ref-1",
+      "mount_session_id": "synthetic-mount",
+      "bundle": {
+        "schema_version": 1,
+        "clock_record": {
+          "schema_version": 1,
+          "session_id": "synthetic-pair-1",
+          "clock": "elapsedRealtimeNanos",
+          "utc_scale": "UTC_POSIX",
+          "rate_bound_ppm": 30,
+          "anchors": [
+            {
+              "session_id": "synthetic-pair-1",
+              "mono_before_ns": "499900000",
+              "mono_after_ns": "500100000",
+              "utc_ns": "1800000000500000000",
+              "utc_uncertainty_ns": "1000000"
+            },
+            {
+              "session_id": "synthetic-pair-1",
+              "mono_before_ns": "1999900000",
+              "mono_after_ns": "2000100000",
+              "utc_ns": "1800000002000000000",
+              "utc_uncertainty_ns": "1000000"
+            }
+          ]
+        },
+        "pose_samples": [
+          {
+            "session_id": "synthetic-pair-1",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1000000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.923236791464715,
+              -0.21288137754439213,
+              0.313357261005911,
+              0.0642072655983244
+            ]
+          },
+          {
+            "session_id": "synthetic-pair-1",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1100000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.9231750930434588,
+              -0.21284214300411292,
+              0.31346044079311863,
+              0.06471879018802601
+            ]
+          }
+        ],
+        "reference": {
+          "session_id": "synthetic-pair-1",
+          "frame": "camera_to_enu_true",
+          "source_kind": "synthetic_independent_reference",
+          "mono_ns": "1050000000",
+          "event_uncertainty_ns": "1000000",
+          "orientation_uncertainty_deg": 0.01,
+          "quaternion_wxyz": [
+            0.9213787738329554,
+            -0.15209755030040678,
+            0.3222107152576472,
+            0.1552666908768598
+          ]
+        },
+        "angular_rate_bound_deg_s": 0.6
+      }
+    },
+    {
+      "reference_id": "ref-2",
+      "mount_session_id": "synthetic-mount",
+      "bundle": {
+        "schema_version": 1,
+        "clock_record": {
+          "schema_version": 1,
+          "session_id": "synthetic-pair-2",
+          "clock": "elapsedRealtimeNanos",
+          "utc_scale": "UTC_POSIX",
+          "rate_bound_ppm": 30,
+          "anchors": [
+            {
+              "session_id": "synthetic-pair-2",
+              "mono_before_ns": "499900000",
+              "mono_after_ns": "500100000",
+              "utc_ns": "1800000000500000000",
+              "utc_uncertainty_ns": "1000000"
+            },
+            {
+              "session_id": "synthetic-pair-2",
+              "mono_before_ns": "1999900000",
+              "mono_after_ns": "2000100000",
+              "utc_ns": "1800000002000000000",
+              "utc_uncertainty_ns": "1000000"
+            }
+          ]
+        },
+        "pose_samples": [
+          {
+            "session_id": "synthetic-pair-2",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1000000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              -0.4477920554909991,
+              0.09440056339499814,
+              -0.17925639613525285,
+              0.8708834325639996
+            ]
+          },
+          {
+            "session_id": "synthetic-pair-2",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1100000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              -0.4482284440824365,
+              0.09427864169855782,
+              -0.1794162226641253,
+              0.870639201207854
+            ]
+          }
+        ],
+        "reference": {
+          "session_id": "synthetic-pair-2",
+          "frame": "camera_to_enu_true",
+          "source_kind": "synthetic_independent_reference",
+          "mono_ns": "1050000000",
+          "event_uncertainty_ns": "1000000",
+          "orientation_uncertainty_deg": 0.01,
+          "quaternion_wxyz": [
+            -0.5419497194305792,
+            0.0751723019994698,
+            -0.1573152294510859,
+            0.822126234348454
+          ]
+        },
+        "angular_rate_bound_deg_s": 0.6
+      }
+    },
+    {
+      "reference_id": "ref-3",
+      "mount_session_id": "synthetic-mount",
+      "bundle": {
+        "schema_version": 1,
+        "clock_record": {
+          "schema_version": 1,
+          "session_id": "synthetic-pair-3",
+          "clock": "elapsedRealtimeNanos",
+          "utc_scale": "UTC_POSIX",
+          "rate_bound_ppm": 30,
+          "anchors": [
+            {
+              "session_id": "synthetic-pair-3",
+              "mono_before_ns": "499900000",
+              "mono_after_ns": "500100000",
+              "utc_ns": "1800000000500000000",
+              "utc_uncertainty_ns": "1000000"
+            },
+            {
+              "session_id": "synthetic-pair-3",
+              "mono_before_ns": "1999900000",
+              "mono_after_ns": "2000100000",
+              "utc_ns": "1800000002000000000",
+              "utc_uncertainty_ns": "1000000"
+            }
+          ]
+        },
+        "pose_samples": [
+          {
+            "session_id": "synthetic-pair-3",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1000000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.6932227439848838,
+              0.37018938977203664,
+              -0.3559622710485774,
+              0.5056608591854966
+            ]
+          },
+          {
+            "session_id": "synthetic-pair-3",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1100000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.6930595621909478,
+              0.3699812029755365,
+              -0.35621961376974093,
+              0.5058556508196812
+            ]
+          }
+        ],
+        "reference": {
+          "session_id": "synthetic-pair-3",
+          "frame": "camera_to_enu_true",
+          "source_kind": "synthetic_independent_reference",
+          "mono_ns": "1050000000",
+          "event_uncertainty_ns": "1000000",
+          "orientation_uncertainty_deg": 0.01,
+          "quaternion_wxyz": [
+            0.6203931148080686,
+            0.3572210698461341,
+            -0.3887721431387907,
+            0.5799669913676102
+          ]
+        },
+        "angular_rate_bound_deg_s": 0.6
+      }
+    },
+    {
+      "reference_id": "ref-4",
+      "mount_session_id": "synthetic-mount",
+      "bundle": {
+        "schema_version": 1,
+        "clock_record": {
+          "schema_version": 1,
+          "session_id": "synthetic-pair-4",
+          "clock": "elapsedRealtimeNanos",
+          "utc_scale": "UTC_POSIX",
+          "rate_bound_ppm": 30,
+          "anchors": [
+            {
+              "session_id": "synthetic-pair-4",
+              "mono_before_ns": "499900000",
+              "mono_after_ns": "500100000",
+              "utc_ns": "1800000000500000000",
+              "utc_uncertainty_ns": "1000000"
+            },
+            {
+              "session_id": "synthetic-pair-4",
+              "mono_before_ns": "1999900000",
+              "mono_after_ns": "2000100000",
+              "utc_ns": "1800000002000000000",
+              "utc_uncertainty_ns": "1000000"
+            }
+          ]
+        },
+        "pose_samples": [
+          {
+            "session_id": "synthetic-pair-4",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1000000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.2674801094799412,
+              -0.29449302369533664,
+              -0.2855362046394955,
+              0.8718929555097052
+            ]
+          },
+          {
+            "session_id": "synthetic-pair-4",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1100000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.2670383087355172,
+              -0.2944932410070628,
+              -0.2855872492422202,
+              0.8720115800487357
+            ]
+          }
+        ],
+        "reference": {
+          "session_id": "synthetic-pair-4",
+          "frame": "camera_to_enu_true",
+          "source_kind": "synthetic_independent_reference",
+          "mono_ns": "1050000000",
+          "event_uncertainty_ns": "1000000",
+          "orientation_uncertainty_deg": 0.01,
+          "quaternion_wxyz": [
+            0.17823879447905877,
+            -0.30256523762495635,
+            -0.2325357540295972,
+            0.9069797860048989
+          ]
+        },
+        "angular_rate_bound_deg_s": 0.6
+      }
+    },
+    {
+      "reference_id": "ref-5",
+      "mount_session_id": "synthetic-mount",
+      "bundle": {
+        "schema_version": 1,
+        "clock_record": {
+          "schema_version": 1,
+          "session_id": "synthetic-pair-5",
+          "clock": "elapsedRealtimeNanos",
+          "utc_scale": "UTC_POSIX",
+          "rate_bound_ppm": 30,
+          "anchors": [
+            {
+              "session_id": "synthetic-pair-5",
+              "mono_before_ns": "499900000",
+              "mono_after_ns": "500100000",
+              "utc_ns": "1800000000500000000",
+              "utc_uncertainty_ns": "1000000"
+            },
+            {
+              "session_id": "synthetic-pair-5",
+              "mono_before_ns": "1999900000",
+              "mono_after_ns": "2000100000",
+              "utc_ns": "1800000002000000000",
+              "utc_uncertainty_ns": "1000000"
+            }
+          ]
+        },
+        "pose_samples": [
+          {
+            "session_id": "synthetic-pair-5",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1000000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.8558161618057194,
+              -0.1714908058381701,
+              -0.09879812011591757,
+              0.4779210522321259
+            ]
+          },
+          {
+            "session_id": "synthetic-pair-5",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1100000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.8556099853985043,
+              -0.17168208622909648,
+              -0.09873883043515258,
+              0.47823368505229175
+            ]
+          }
+        ],
+        "reference": {
+          "session_id": "synthetic-pair-5",
+          "frame": "camera_to_enu_true",
+          "source_kind": "synthetic_independent_reference",
+          "mono_ns": "1050000000",
+          "event_uncertainty_ns": "1000000",
+          "orientation_uncertainty_deg": 0.01,
+          "quaternion_wxyz": [
+            0.8037628229098209,
+            -0.15003822983246745,
+            -0.07940833963671613,
+            0.5702176511586743
+          ]
+        },
+        "angular_rate_bound_deg_s": 0.6
+      }
+    }
+  ],
+  "holdout": [
+    {
+      "reference_id": "ref-6",
+      "mount_session_id": "synthetic-mount",
+      "bundle": {
+        "schema_version": 1,
+        "clock_record": {
+          "schema_version": 1,
+          "session_id": "synthetic-pair-6",
+          "clock": "elapsedRealtimeNanos",
+          "utc_scale": "UTC_POSIX",
+          "rate_bound_ppm": 30,
+          "anchors": [
+            {
+              "session_id": "synthetic-pair-6",
+              "mono_before_ns": "499900000",
+              "mono_after_ns": "500100000",
+              "utc_ns": "1800000000500000000",
+              "utc_uncertainty_ns": "1000000"
+            },
+            {
+              "session_id": "synthetic-pair-6",
+              "mono_before_ns": "1999900000",
+              "mono_after_ns": "2000100000",
+              "utc_ns": "1800000002000000000",
+              "utc_uncertainty_ns": "1000000"
+            }
+          ]
+        },
+        "pose_samples": [
+          {
+            "session_id": "synthetic-pair-6",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1000000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.5632028724707782,
+              -0.3597558851021006,
+              -0.38540170198229107,
+              -0.6362733340980291
+            ]
+          },
+          {
+            "session_id": "synthetic-pair-6",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1100000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.5634574917860818,
+              -0.3599263968565347,
+              -0.38502166105026236,
+              -0.6361815498095704
+            ]
+          }
+        ],
+        "reference": {
+          "session_id": "synthetic-pair-6",
+          "frame": "camera_to_enu_true",
+          "source_kind": "synthetic_independent_reference",
+          "mono_ns": "1050000000",
+          "event_uncertainty_ns": "1000000",
+          "orientation_uncertainty_deg": 0.01,
+          "quaternion_wxyz": [
+            0.6310632040881194,
+            -0.39169963616389536,
+            -0.37109460494069396,
+            -0.557332415761921
+          ]
+        },
+        "angular_rate_bound_deg_s": 0.6
+      }
+    },
+    {
+      "reference_id": "ref-7",
+      "mount_session_id": "synthetic-mount",
+      "bundle": {
+        "schema_version": 1,
+        "clock_record": {
+          "schema_version": 1,
+          "session_id": "synthetic-pair-7",
+          "clock": "elapsedRealtimeNanos",
+          "utc_scale": "UTC_POSIX",
+          "rate_bound_ppm": 30,
+          "anchors": [
+            {
+              "session_id": "synthetic-pair-7",
+              "mono_before_ns": "499900000",
+              "mono_after_ns": "500100000",
+              "utc_ns": "1800000000500000000",
+              "utc_uncertainty_ns": "1000000"
+            },
+            {
+              "session_id": "synthetic-pair-7",
+              "mono_before_ns": "1999900000",
+              "mono_after_ns": "2000100000",
+              "utc_ns": "1800000002000000000",
+              "utc_uncertainty_ns": "1000000"
+            }
+          ]
+        },
+        "pose_samples": [
+          {
+            "session_id": "synthetic-pair-7",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1000000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.8597126158154267,
+              -0.3159231288461543,
+              0.22836797737989703,
+              -0.330052816644954
+            ]
+          },
+          {
+            "session_id": "synthetic-pair-7",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1100000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.8597988285263636,
+              -0.3159775022848013,
+              0.2287042967126558,
+              -0.3295429216046384
+            ]
+          }
+        ],
+        "reference": {
+          "session_id": "synthetic-pair-7",
+          "frame": "camera_to_enu_true",
+          "source_kind": "synthetic_independent_reference",
+          "mono_ns": "1050000000",
+          "event_uncertainty_ns": "1000000",
+          "orientation_uncertainty_deg": 0.01,
+          "quaternion_wxyz": [
+            0.9013339944835613,
+            -0.2708863513794093,
+            0.23855365882256796,
+            -0.23939458408039338
+          ]
+        },
+        "angular_rate_bound_deg_s": 0.6
+      }
+    },
+    {
+      "reference_id": "ref-8",
+      "mount_session_id": "synthetic-mount",
+      "bundle": {
+        "schema_version": 1,
+        "clock_record": {
+          "schema_version": 1,
+          "session_id": "synthetic-pair-8",
+          "clock": "elapsedRealtimeNanos",
+          "utc_scale": "UTC_POSIX",
+          "rate_bound_ppm": 30,
+          "anchors": [
+            {
+              "session_id": "synthetic-pair-8",
+              "mono_before_ns": "499900000",
+              "mono_after_ns": "500100000",
+              "utc_ns": "1800000000500000000",
+              "utc_uncertainty_ns": "1000000"
+            },
+            {
+              "session_id": "synthetic-pair-8",
+              "mono_before_ns": "1999900000",
+              "mono_after_ns": "2000100000",
+              "utc_ns": "1800000002000000000",
+              "utc_uncertainty_ns": "1000000"
+            }
+          ]
+        },
+        "pose_samples": [
+          {
+            "session_id": "synthetic-pair-8",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1000000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.9101356498907216,
+              0.007528529675473487,
+              0.20485377109505606,
+              -0.36004354251542087
+            ]
+          },
+          {
+            "session_id": "synthetic-pair-8",
+            "frame": "phone_to_enu",
+            "north_mode": "true_native",
+            "mono_ns": "1100000000",
+            "event_uncertainty_ns": "1000000",
+            "orientation_uncertainty_deg": 0.02,
+            "quaternion_wxyz": [
+              0.9102610738788918,
+              0.007635809598803084,
+              0.2050159301574486,
+              -0.35963167292981
+            ]
+          }
+        ],
+        "reference": {
+          "session_id": "synthetic-pair-8",
+          "frame": "camera_to_enu_true",
+          "source_kind": "synthetic_independent_reference",
+          "mono_ns": "1050000000",
+          "event_uncertainty_ns": "1000000",
+          "orientation_uncertainty_deg": 0.01,
+          "quaternion_wxyz": [
+            0.9452547782525276,
+            0.04922108031485778,
+            0.17960393098652436,
+            -0.26797969590547516
+          ]
+        },
+        "angular_rate_bound_deg_s": 0.6
+      }
+    }
+  ]
+}
