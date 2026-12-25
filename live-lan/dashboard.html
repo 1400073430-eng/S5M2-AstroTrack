@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AstroTrack 实时仿真</title>
+<style>body{margin:0;background:#0e1729;color:#e4eefc;font:16px system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:26px}h1{font-size:29px;margin:0 0 10px}small{color:#a7b6cb}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:20px 0}.card{border:1px solid #33496b;background:#17253b;border-radius:14px;padding:17px}.val{font-size:29px;font-weight:700;color:#8bdbc4;margin-top:8px}.muted{color:#a7b6cb}canvas{width:100%;height:300px;background:#061021;border:1px solid #33496b;border-radius:14px}#status{font-weight:700;color:#e5b765}.warn{padding:12px;background:#312d23;border-radius:9px;font-size:14px;color:#ffe4b2}</style></head>
+<body><main><h1>AstroTrack · 手机实时联调</h1><small>仅局域网数据 | 手机姿态驱动的近轴星体漂移参考 | 非真实S52执行</small><p id="status">等待手机连接</p><div class="grid">
+<div class="card">手机姿态 · 俯仰 / 方位<div class="val" id="pose">—</div><small>手机背部光轴，未标定相机安装角</small></div>
+<div class="card">估计天区赤纬<div class="val" id="dec">—</div><small>纬度和磁偏角由主机启动参数给定</small></div>
+<div class="card">未跟踪星体漂移<div class="val" id="drift">—</div><small>近轴估计、原始像素/秒</small></div>
+<div class="card">手机/主机相对钟夹窗<div class="val" id="clock">—</div><small>非UTC证书、非相机曝光时刻</small></div>
+<div class="card">传感器回调延迟<div class="val" id="lag">—</div><small>不是时间戳精度</small></div>
+<div class="card">收到包 / 序号缺口<div class="val" id="count">—</div><small>5Hz目标，实际以接收为准</small></div>
+</div><canvas id="sky" width="850" height="300"></canvas><p class="warn">星场画面为示意图。不能作为曝光位移、星图校准或CMOS执行证据。手机离线时立即停止刷新并显示等待状态。</p></main>
+<script>
+const $=id=>document.getElementById(id),c=$('sky'),ctx=c.getContext('2d');
+let state=null, lastPoll=0;const stars=Array.from({length:75},(_,i)=>[Math.sin(i*92.123)*.5+.5,Math.sin(i*36.987+4)*.5+.5,1+(i%4)*.32]);
+function clear(){for(const k of ['pose','dec','drift','clock','lag'])$(k).textContent='—';}
+function val(n,d=2){return Number.isFinite(n)?n.toFixed(d):'—'}
+async function poll(){try{const r=await fetch('/status',{cache:'no-store'});if(!r.ok)throw Error();state=await r.json();lastPoll=performance.now();
+ $('count').textContent=state.count+' / '+state.gaps;
+ if(!state.connected){$('status').textContent='未连接 / 数据已过期';$('status').style.color='#e5b765';clear();return;}
+ $('status').textContent='实时连接 | GNSS时钟 '+(state.gnss_available?'可用':'未获取');$('status').style.color='#8bdbc4';
+ const s=state.simulation;$('pose').textContent=val(s.alt_deg,1)+'° / '+val(s.az_deg,1)+'°';$('dec').textContent=val(s.dec_deg,2)+'°';
+ $('drift').textContent=val(s.untracked_px_s,3);$('clock').textContent=state.clock? '±'+val(state.clock.midpoint_uncertainty_ms)+'ms':'等待回包';
+ $('lag').textContent=val(state.sensor_callback_delay_ms)+'ms';
+ }catch{state=null;$('status').textContent='主机未响应';$('status').style.color='#e5b765';clear();}
+ finally{setTimeout(poll,200)}}
+poll();
+function draw(t){ctx.fillStyle='#061021';ctx.fillRect(0,0,c.width,c.height);if(state&&state.connected&&performance.now()-lastPoll<1500){
+ const r=state.simulation,shift=Math.min(70, Math.max(0,r.untracked_px_s*8));ctx.fillStyle='#c9dcff';
+ for(const [x,y,size] of stars){let xx=(x*c.width+shift*Math.sin(t/800))%c.width,yy=y*c.height;ctx.beginPath();ctx.arc(xx,yy,size,0,Math.PI*2);ctx.fill()}
+ ctx.strokeStyle='#4fdab4';ctx.beginPath();ctx.moveTo(c.width/2-28,c.height/2);ctx.lineTo(c.width/2+28,c.height/2);ctx.moveTo(c.width/2,c.height/2-28);ctx.lineTo(c.width/2,c.height/2+28);ctx.stroke();
+ ctx.fillStyle='#9ac6ef';ctx.font='15px system-ui';ctx.fillText('未追踪位移参考: '+val(r.untracked_displacement_px,1)+' px（选定曝光）',14,24);
+ }else{ctx.fillStyle='#a7b6cb';ctx.font='20px system-ui';ctx.fillText('等待实时姿态',c.width/2-70,c.height/2);}
+ requestAnimationFrame(draw)}requestAnimationFrame(draw);
+</script></body></html>
