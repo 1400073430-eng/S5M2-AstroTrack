@@ -42,3 +42,5 @@ IBIS-SIM-01: [通用抽象执行需求](docs/IBIS-SIM-01-results.md)。`python -
 IBIS-SIM-02: [非理想误差敏感度](docs/IBIS-SIM-02-results.md)。`python -m astrotrack.nonideal`；228主工况，168通过60失败，组合误差不可用单项通过替代。
 
 IBIS-SIM-03: [多点计量与误差分离](docs/IBIS-SIM-03-results.md)。`python -m astrotrack.motion_metrology`；144数据集，288次分析，稳健估计显著降低离群点误差；观测空窗仍可能漏掉短脉冲。
+
+IBIS-SIM-04: [连续轨迹条件上界](docs/IBIS-SIM-04-results.md)。`python -m astrotrack.trajectory_gate`；252组连续真值全落在合法证书范围内，108通过、96失败、48不确定；速度证书缺失不能判通过。
