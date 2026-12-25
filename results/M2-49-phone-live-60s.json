@@ -1,0 +1,42 @@
+{
+  "scope": "Actual Android-to-Windows trusted LAN v0.3 live status polling. Aggregate-only, no device identity, user pose, GPS coordinates, session, absolute timestamps, pairing code or IP. No real camera or exposure witness.",
+  "elapsed_s": 60.1934464,
+  "polls": 283,
+  "poll_errors": 0,
+  "connected_polls": 283,
+  "unique_packets_observed": 280,
+  "first_count": 295,
+  "last_count": 593,
+  "first_gaps": 0,
+  "last_gaps": 0,
+  "gnss_samples": 280,
+  "clock_half_ms": {
+    "n": 280,
+    "min": 3.1719905,
+    "median": 6.1104835,
+    "p95": 14.6099925,
+    "max": 26.4875615
+  },
+  "sensor_callback_ms": {
+    "n": 280,
+    "min": 1.205468,
+    "median": 3.014406,
+    "p95": 4.271094,
+    "max": 6.455147
+  },
+  "age_at_send_ms": {
+    "n": 280,
+    "min": 3.241867,
+    "median": 15.82921,
+    "p95": 25.659407,
+    "max": 28.280155
+  },
+  "dashboard_age_ms": {
+    "n": 283,
+    "min": 0.3662,
+    "median": 104.7789,
+    "p95": 194.6492,
+    "max": 214.8461
+  },
+  "counter_reset": 0
+}
