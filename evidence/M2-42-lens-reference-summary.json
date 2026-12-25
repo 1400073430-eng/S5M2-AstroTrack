@@ -1,0 +1,955 @@
+{
+  "scope": "public Lensfun measurements as synthetic priors, not the user camera or lens; scalar distortion approximation",
+  "profiles": {
+    "pinhole": [
+      0,
+      0,
+      0
+    ],
+    "S50_F1.8": [
+      -0.00801197,
+      0.0117108,
+      0.00000128338
+    ],
+    "S50_F1.4": [
+      -0.00253775,
+      -0.0134736,
+      -0.0101108
+    ],
+    "S20-60_at50": [
+      -0.00208,
+      0.01335,
+      -0.0009
+    ],
+    "S24-105_at50": [
+      0.0040132,
+      -0.0094748,
+      0.0076177
+    ]
+  },
+  "profile_blob_sha": "1965d4c35172351f1b39279322d3b2b7b194c1e6",
+  "rows": [
+    {
+      "profile": "pinhole",
+      "roi": 1,
+      "seconds": 30,
+      "pair_lower": 1.170727149437198,
+      "max_px": 1.2735035746408314,
+      "p90": 1.2707242019840936,
+      "real_focal_reference": 50,
+      "radial_mm": 0.04487666900030414
+    },
+    {
+      "profile": "pinhole",
+      "roi": 1,
+      "seconds": 60,
+      "pair_lower": 2.341458247768742,
+      "max_px": 2.5462759452726296,
+      "p90": 2.546262736981494,
+      "real_focal_reference": 50,
+      "radial_mm": 0.08976761845084213
+    },
+    {
+      "profile": "pinhole",
+      "roi": 1,
+      "seconds": 120,
+      "pair_lower": 4.68294808702467,
+      "max_px": 5.111884521609111,
+      "p90": 5.11177270636533,
+      "real_focal_reference": 50,
+      "radial_mm": 0.17959259461676644
+    },
+    {
+      "profile": "pinhole",
+      "roi": 1,
+      "seconds": 300,
+      "pair_lower": 11.707923105186183,
+      "max_px": 12.925342961968894,
+      "p90": 12.92359568684411,
+      "real_focal_reference": 50,
+      "radial_mm": 0.44941640331252813
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.6666666666666666,
+      "seconds": 30,
+      "pair_lower": 0.5203231527650587,
+      "max_px": 0.5658500922064708,
+      "p90": 0.5651632166018188,
+      "real_focal_reference": 50,
+      "radial_mm": 0.042783568379070346
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.6666666666666666,
+      "seconds": 60,
+      "pair_lower": 1.0406479120201766,
+      "max_px": 1.1332676547100367,
+      "p90": 1.1332591859126269,
+      "real_focal_reference": 50,
+      "radial_mm": 0.08557585567441568
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.6666666666666666,
+      "seconds": 120,
+      "pair_lower": 2.0813086760797432,
+      "max_px": 2.2783140940412236,
+      "p90": 2.278238146078214,
+      "real_focal_reference": 50,
+      "radial_mm": 0.1711868016724518
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.6666666666666666,
+      "seconds": 300,
+      "pair_lower": 5.203496614676396,
+      "max_px": 5.784496565187916,
+      "p90": 5.783309768232114,
+      "real_focal_reference": 50,
+      "radial_mm": 0.428234484550605
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.5,
+      "seconds": 30,
+      "pair_lower": 0.2926817685554397,
+      "max_px": 0.31819951992996465,
+      "p90": 0.3181431279781051,
+      "real_focal_reference": 50,
+      "radial_mm": 0.042050765323835705
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.5,
+      "seconds": 60,
+      "pair_lower": 0.5853644115105681,
+      "max_px": 0.6384195746183551,
+      "p90": 0.638412965618942,
+      "real_focal_reference": 50,
+      "radial_mm": 0.08410786753868324
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.5,
+      "seconds": 120,
+      "pair_lower": 1.170735818284129,
+      "max_px": 1.2853815216930269,
+      "p90": 1.285324038360077,
+      "real_focal_reference": 50,
+      "radial_mm": 0.16824129096342136
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.5,
+      "seconds": 300,
+      "pair_lower": 2.9269619700976364,
+      "max_px": 3.2777869315852852,
+      "p90": 3.2768886712066085,
+      "real_focal_reference": 50,
+      "radial_mm": 0.4207990702680664
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.25,
+      "seconds": 30,
+      "pair_lower": 0.07317044096345171,
+      "max_px": 0.07978469452989993,
+      "p90": 0.07978425737960777,
+      "real_focal_reference": 50,
+      "radial_mm": 0.041343658715160735
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.25,
+      "seconds": 60,
+      "pair_lower": 0.14634109347559843,
+      "max_px": 0.16060034974022497,
+      "p90": 0.16059675647285615,
+      "real_focal_reference": 50,
+      "radial_mm": 0.08269040727522663
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.25,
+      "seconds": 120,
+      "pair_lower": 0.29268387935417195,
+      "max_px": 0.32533069344096316,
+      "p90": 0.32530194692147535,
+      "real_focal_reference": 50,
+      "radial_mm": 0.16539337664849824
+    },
+    {
+      "profile": "pinhole",
+      "roi": 0.25,
+      "seconds": 300,
+      "pair_lower": 0.7317393171464914,
+      "max_px": 0.8444297218778117,
+      "p90": 0.8439745118289578,
+      "real_focal_reference": 50,
+      "radial_mm": 0.41358171545049616
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 1,
+      "seconds": 30,
+      "pair_lower": 0.6970258516480499,
+      "max_px": 0.7196087888131039,
+      "p90": 0.6888262541583761,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.04307944228071606
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 1,
+      "seconds": 60,
+      "pair_lower": 1.3940369623551305,
+      "max_px": 1.4395827194262532,
+      "p90": 1.3778064266352776,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.08616004372419725
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 1,
+      "seconds": 120,
+      "pair_lower": 2.7879559940774925,
+      "max_px": 2.880513763071565,
+      "p90": 2.7561425772776293,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.17232471426397017
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 1,
+      "seconds": 300,
+      "pair_lower": 6.967825851025964,
+      "max_px": 7.209177666562043,
+      "p90": 6.8926265570629734,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.4308463103276744
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.6666666666666666,
+      "seconds": 30,
+      "pair_lower": 0.4701555318845294,
+      "max_px": 0.5245753842670832,
+      "p90": 0.49094867321484614,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.04250363506150367
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.6666666666666666,
+      "seconds": 60,
+      "pair_lower": 0.940304821853033,
+      "max_px": 1.050879723134626,
+      "p90": 0.9827277807712721,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.0850124903368905
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.6666666666666666,
+      "seconds": 120,
+      "pair_lower": 1.8805597072339424,
+      "max_px": 2.1085647136945567,
+      "p90": 1.9710466956316979,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.1700459941438889
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.6666666666666666,
+      "seconds": 300,
+      "pair_lower": 4.700525251350882,
+      "max_px": 5.293275668442377,
+      "p90": 4.993943914135713,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.4252754121067531
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.5,
+      "seconds": 30,
+      "pair_lower": 0.3033122880018482,
+      "max_px": 0.3443378494772106,
+      "p90": 0.3239418718040731,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.0419741414658842
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.5,
+      "seconds": 60,
+      "pair_lower": 0.6066208802400297,
+      "max_px": 0.6881880600336823,
+      "p90": 0.6498707601507674,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.08395417214083174
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.5,
+      "seconds": 120,
+      "pair_lower": 1.2132121938637965,
+      "max_px": 1.3826881399454192,
+      "p90": 1.3076576653710805,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.16793210194552105
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.5,
+      "seconds": 300,
+      "pair_lower": 3.0325130111967837,
+      "max_px": 3.515068773301828,
+      "p90": 3.3278567456398123,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.4200123999258347
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.25,
+      "seconds": 30,
+      "pair_lower": 0.09022181073800084,
+      "max_px": 0.10519502318113755,
+      "p90": 0.09975843903142613,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.04126546368382354
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.25,
+      "seconds": 60,
+      "pair_lower": 0.1804395688072873,
+      "max_px": 0.21109218803618945,
+      "p90": 0.20108352523266693,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.08253493649743615
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.25,
+      "seconds": 120,
+      "pair_lower": 0.3608467166837386,
+      "max_px": 0.4268136817695483,
+      "p90": 0.4068704696620763,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.16508619279922906
+    },
+    {
+      "profile": "S50_F1.8",
+      "roi": 0.25,
+      "seconds": 300,
+      "pair_lower": 0.9015503742259057,
+      "max_px": 1.1064052569049383,
+      "p90": 1.0555693486637685,
+      "real_focal_reference": 49.814994331,
+      "radial_mm": 0.41284333361254427
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 1,
+      "seconds": 30,
+      "pair_lower": 0.5526095750283275,
+      "max_px": 0.6243650807008787,
+      "p90": 0.5375101527440386,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.04032568534272221
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 1,
+      "seconds": 60,
+      "pair_lower": 1.1052436256111378,
+      "max_px": 1.2448326217928212,
+      "p90": 1.079116859926269,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.08063940684476593
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 1,
+      "seconds": 120,
+      "pair_lower": 2.2106830823536257,
+      "max_px": 2.4741974603507253,
+      "p90": 2.1746961978577137,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.16123065271304457
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 1,
+      "seconds": 300,
+      "pair_lower": 5.530137737960786,
+      "max_px": 6.237231067138496,
+      "p90": 5.562134415189544,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.40270816916686575
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.6666666666666666,
+      "seconds": 30,
+      "pair_lower": 0.1392914521052262,
+      "max_px": 0.19784287078539395,
+      "p90": 0.1457832875877662,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.04159523611767389
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.6666666666666666,
+      "seconds": 60,
+      "pair_lower": 0.27858296352656,
+      "max_px": 0.39610566674371056,
+      "p90": 0.292740667048566,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.08318635825670571
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.6666666666666666,
+      "seconds": 120,
+      "pair_lower": 0.5571664714673261,
+      "max_px": 0.7938849682383904,
+      "p90": 0.5928864848553494,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.16635617147299597
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.6666666666666666,
+      "seconds": 300,
+      "pair_lower": 1.392933510478997,
+      "max_px": 1.9847693342799217,
+      "p90": 1.5042569987229484,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.41576464648697325
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.5,
+      "seconds": 30,
+      "pair_lower": 0.07623232888340681,
+      "max_px": 0.1143115275457583,
+      "p90": 0.08013277526698721,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.041841439453872836
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.5,
+      "seconds": 60,
+      "pair_lower": 0.15245244483560327,
+      "max_px": 0.22822020121255487,
+      "p90": 0.1598107855587707,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.08367987508064369
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.5,
+      "seconds": 120,
+      "pair_lower": 0.30480720874379585,
+      "max_px": 0.4548265278631045,
+      "p90": 0.31784544385722546,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.16734771451268401
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.5,
+      "seconds": 300,
+      "pair_lower": 0.7603156729367129,
+      "max_px": 1.124898150269811,
+      "p90": 0.8260278585591765,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.41827858923966627
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.25,
+      "seconds": 30,
+      "pair_lower": 0.03606722985341548,
+      "max_px": 0.04590424178973052,
+      "p90": 0.03431808464403939,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.04204381910243473
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.25,
+      "seconds": 60,
+      "pair_lower": 0.07209967955628827,
+      "max_px": 0.09124686816243736,
+      "p90": 0.06904935648788114,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.0840853361974477
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.25,
+      "seconds": 120,
+      "pair_lower": 0.14392142827489351,
+      "max_px": 0.17973779054347858,
+      "p90": 0.13535078172679607,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.1681614763303221
+    },
+    {
+      "profile": "S50_F1.4",
+      "roi": 0.25,
+      "seconds": 300,
+      "pair_lower": 0.3550784075582669,
+      "max_px": 0.4302905232975463,
+      "p90": 0.327699124622903,
+      "real_focal_reference": 51.306107499999996,
+      "radial_mm": 0.42033491751159324
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 1,
+      "seconds": 30,
+      "pair_lower": 1.5180618801653054,
+      "max_px": 1.7594335456013979,
+      "p90": 1.6708018130980762,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.04587512115799953
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 1,
+      "seconds": 60,
+      "pair_lower": 3.0361320303600223,
+      "max_px": 3.525740170029432,
+      "p90": 3.351153214190911,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.09177051330154094
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 1,
+      "seconds": 120,
+      "pair_lower": 6.072330251668063,
+      "max_px": 7.07844755665213,
+      "p90": 6.726055833401111,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.18362229707749606
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 1,
+      "seconds": 300,
+      "pair_lower": 15.181987544996446,
+      "max_px": 17.833447624744778,
+      "p90": 17.01874171335513,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.45967209910344486
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.6666666666666666,
+      "seconds": 30,
+      "pair_lower": 0.7121729913287709,
+      "max_px": 0.8235637284940592,
+      "p90": 0.7852534225998525,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.04311206814787335
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.6666666666666666,
+      "seconds": 60,
+      "pair_lower": 1.424350601406104,
+      "max_px": 1.6515935493145355,
+      "p90": 1.5764328791914934,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.08623725073885818
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.6666666666666666,
+      "seconds": 120,
+      "pair_lower": 2.848738154267039,
+      "max_px": 3.3098292934379914,
+      "p90": 3.1687965400350793,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.17252728324784758
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.6666666666666666,
+      "seconds": 300,
+      "pair_lower": 7.122492113316639,
+      "max_px": 8.407610260213627,
+      "p90": 8.041660953871503,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.43172101565275234
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.5,
+      "seconds": 30,
+      "pair_lower": 0.41018837146202713,
+      "max_px": 0.4741098894106707,
+      "p90": 0.45364736402283146,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.042080343148092975
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.5,
+      "seconds": 60,
+      "pair_lower": 0.8203801880414403,
+      "max_px": 0.9487625269949167,
+      "p90": 0.9106368257980056,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.08417044107645189
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.5,
+      "seconds": 120,
+      "pair_lower": 1.6407879380997201,
+      "max_px": 1.9107126021400178,
+      "p90": 1.833915209044202,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.16838024951305064
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.5,
+      "seconds": 300,
+      "pair_lower": 4.1024519602202645,
+      "max_px": 4.8756450731520475,
+      "p90": 4.677346684319482,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.4212526703189638
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.25,
+      "seconds": 30,
+      "pair_lower": 0.10475213171196174,
+      "max_px": 0.12122447925802576,
+      "p90": 0.11681732753018727,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.04103899834504906
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.25,
+      "seconds": 60,
+      "pair_lower": 0.20950776749327815,
+      "max_px": 0.2441023009793592,
+      "p90": 0.23530228393987715,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.08208293852965108
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.25,
+      "seconds": 120,
+      "pair_lower": 0.41904354453771475,
+      "max_px": 0.49474325390235924,
+      "p90": 0.4767750946403107,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.16418563429187552
+    },
+    {
+      "profile": "S20-60_at50",
+      "roi": 0.25,
+      "seconds": 300,
+      "pair_lower": 1.0480888960166226,
+      "max_px": 1.2863154905150422,
+      "p90": 1.239292849442769,
+      "real_focal_reference": 49.4815,
+      "radial_mm": 0.41061906609625964
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 1,
+      "seconds": 30,
+      "pair_lower": 1.3262024963471504,
+      "max_px": 1.470460574665956,
+      "p90": 1.433180646676626,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.045360795608643735
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 1,
+      "seconds": 60,
+      "pair_lower": 2.6524180643878026,
+      "max_px": 2.947312370535466,
+      "p90": 2.8676353000136716,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.09074274827838809
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 1,
+      "seconds": 120,
+      "pair_lower": 5.304940704490718,
+      "max_px": 5.920082625696015,
+      "p90": 5.740496657168377,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.18157037436831353
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 1,
+      "seconds": 300,
+      "pair_lower": 13.264182078352178,
+      "max_px": 14.933638147211866,
+      "p90": 14.51375051602105,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.45456821846574835
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.6666666666666666,
+      "seconds": 30,
+      "pair_lower": 0.5374442775630541,
+      "max_px": 0.5958614413065292,
+      "p90": 0.56618862760218,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.04277863520840709
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.6666666666666666,
+      "seconds": 60,
+      "pair_lower": 1.074893202945077,
+      "max_px": 1.1947919579574073,
+      "p90": 1.1332669918962046,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.085568558088455
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.6666666666666666,
+      "seconds": 120,
+      "pair_lower": 2.149823588866866,
+      "max_px": 2.401798666129567,
+      "p90": 2.270128342469941,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.17118240884273225
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.6666666666666666,
+      "seconds": 300,
+      "pair_lower": 5.37520972300922,
+      "max_px": 6.0796623179669265,
+      "p90": 5.807536206174268,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.4282987060957692
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.5,
+      "seconds": 30,
+      "pair_lower": 0.2944419652594661,
+      "max_px": 0.32962203785481353,
+      "p90": 0.30292244406812224,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.041992591755198164
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.5,
+      "seconds": 60,
+      "pair_lower": 0.5888863138387705,
+      "max_px": 0.6612197781946273,
+      "p90": 0.6105132347111595,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.08399322396733329
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.5,
+      "seconds": 120,
+      "pair_lower": 1.1777916940098976,
+      "max_px": 1.3302984436631773,
+      "p90": 1.224073167460108,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.16801872787605382
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.5,
+      "seconds": 300,
+      "pair_lower": 2.9448128703955945,
+      "max_px": 3.3226070461363593,
+      "p90": 3.1496071951083793,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.420292266353402
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.25,
+      "seconds": 30,
+      "pair_lower": 0.07935219377719704,
+      "max_px": 0.09326183982902977,
+      "p90": 0.07831666768750552,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.04129476347928867
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.25,
+      "seconds": 60,
+      "pair_lower": 0.15869632764292874,
+      "max_px": 0.18734335620671486,
+      "p90": 0.1598307773354177,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.08259414090766008
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.25,
+      "seconds": 120,
+      "pair_lower": 0.3173097351316869,
+      "max_px": 0.37690677945531903,
+      "p90": 0.3244409574949726,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.1652068359524662
+    },
+    {
+      "profile": "S24-105_at50",
+      "roi": 0.25,
+      "seconds": 300,
+      "pair_lower": 0.7901212307333481,
+      "max_px": 0.9545109546702384,
+      "p90": 0.8622195756558153,
+      "real_focal_reference": 49.892195,
+      "radial_mm": 0.41315850011368543
+    }
+  ],
+  "psf_summary": [
+    {
+      "profile": "pinhole",
+      "n": 125,
+      "median_major_fwhm": 4.085415383827027,
+      "p90_major_fwhm": 4.665057346674941,
+      "median_nrmse": 0.5008729827151843
+    },
+    {
+      "profile": "S50_F1.8",
+      "n": 125,
+      "median_major_fwhm": 3.805174450127742,
+      "p90_major_fwhm": 4.427406115529606,
+      "median_nrmse": 0.44820698871280645
+    },
+    {
+      "profile": "S50_F1.4",
+      "n": 125,
+      "median_major_fwhm": 2.9507052583456996,
+      "p90_major_fwhm": 3.188425866027223,
+      "median_nrmse": 0.2766091074220064
+    },
+    {
+      "profile": "S20-60_at50",
+      "n": 125,
+      "median_major_fwhm": 4.670962112058981,
+      "p90_major_fwhm": 5.738199112585753,
+      "median_nrmse": 0.5793122363086454
+    },
+    {
+      "profile": "S24-105_at50",
+      "n": 125,
+      "median_major_fwhm": 4.046536959904986,
+      "p90_major_fwhm": 4.804578576419542,
+      "median_nrmse": 0.48191744146264315
+    }
+  ],
+  "psf_rows": 625,
+  "feedback_count": 64,
+  "fit_count": 320,
+  "feedback_metrics": [
+    {
+      "profile": "S50_F1.8",
+      "noise": 0.05,
+      "prior_median": 1.076430914036949,
+      "correct_median": 0.1369217264169797,
+      "pinhole_median": 6.12581584549461,
+      "correct": 7,
+      "wrong": 0,
+      "ambiguous": 1
+    },
+    {
+      "profile": "S50_F1.8",
+      "noise": 0.2,
+      "prior_median": 1.076430914036949,
+      "correct_median": 0.5476388769882248,
+      "pinhole_median": 5.899207226894694,
+      "correct": 5,
+      "wrong": 0,
+      "ambiguous": 3
+    },
+    {
+      "profile": "S50_F1.4",
+      "noise": 0.05,
+      "prior_median": 1.4870647539122683,
+      "correct_median": 0.1360118907244815,
+      "pinhole_median": 19.63122845412091,
+      "correct": 8,
+      "wrong": 0,
+      "ambiguous": 0
+    },
+    {
+      "profile": "S50_F1.4",
+      "noise": 0.2,
+      "prior_median": 1.4870647539122683,
+      "correct_median": 0.5440554820744237,
+      "pinhole_median": 19.022223862253078,
+      "correct": 8,
+      "wrong": 0,
+      "ambiguous": 0
+    },
+    {
+      "profile": "S20-60_at50",
+      "noise": 0.05,
+      "prior_median": 1.2328127995433111,
+      "correct_median": 0.1323361537172238,
+      "pinhole_median": 5.966562603743565,
+      "correct": 8,
+      "wrong": 0,
+      "ambiguous": 0
+    },
+    {
+      "profile": "S20-60_at50",
+      "noise": 0.2,
+      "prior_median": 1.2328127995433111,
+      "correct_median": 0.529363258366939,
+      "pinhole_median": 5.797161409820383,
+      "correct": 8,
+      "wrong": 0,
+      "ambiguous": 0
+    },
+    {
+      "profile": "S24-105_at50",
+      "noise": 0.05,
+      "prior_median": 1.1158391658734734,
+      "correct_median": 0.134818782604133,
+      "pinhole_median": 1.9277913644152627,
+      "correct": 2,
+      "wrong": 0,
+      "ambiguous": 6
+    },
+    {
+      "profile": "S24-105_at50",
+      "noise": 0.2,
+      "prior_median": 1.1158391658734734,
+      "correct_median": 0.539238379913215,
+      "pinhole_median": 1.895912744956362,
+      "correct": 0,
+      "wrong": 0,
+      "ambiguous": 8
+    }
+  ]
+}
