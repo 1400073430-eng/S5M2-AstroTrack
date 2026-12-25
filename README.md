@@ -28,3 +28,5 @@ M1-03: [240 组含噪星点试验](docs/M1-03-results.md)。`python -m astrotrac
 M1-04: [三帧预拍一致性](docs/M1-04-results.md)。`python -m astrotrack.three_frame`，480 组对照中两帧73个误通过、三帧0个，同时减少31个原已达标样本。仅合成条件。
 
 M1-05: [有限重拍与持续漂移反例](docs/M1-05-results.md)。`python -m astrotrack.retry`。600普通工况+48压力工况；重拍新增2个误通过，持续漂移会骗过三帧一致性门禁，暂不自动重拍。
+
+E03-01: [拖影测量合成校准](docs/E03-01-results.md)。`python -m astrotrack.trail`。928次测量，1/1.5px误判率6.25%/16.41%，真实测量门禁未通过。
