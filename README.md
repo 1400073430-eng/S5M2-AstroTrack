@@ -32,3 +32,5 @@ M1-05: [有限重拍与持续漂移反例](docs/M1-05-results.md)。`python -m a
 E03-01: [拖影测量合成校准](docs/E03-01-results.md)。`python -m astrotrack.trail`。928次测量，1/1.5px误判率6.25%/16.41%，真实测量门禁未通过。
 
 E03-02: [多短曝及竞争运动模型](docs/E03-02-results.md)。`python -m astrotrack.trail_compare`；非匀速检出提升，但1.5px组全数不确定，测量门禁仍未通过。
+
+E03-03: [15+星点汇总](docs/E03-03-results.md)。`python -m astrotrack.trail_pool`（先生成E03-02结果）。48组对照、256颗新合成星；混合路径仍有误判，真实计量待验。
