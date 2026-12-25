@@ -54,3 +54,5 @@ PLAN-02: [符号压力与跨极几何](docs/PLAN-02.md)。规划器新增 `--sig
 PLAN-03: [14–500mm 曝光与行程需求](docs/PLAN-03.md)。规划器 v0.3 新增独立像面行程筛查，默认未知；98个去重工况、95单测，真实机构未验证。
 
 M2-01: [手机—相机安装姿态离线标定](docs/M2-01.md)。`python -m astrotrack.pose_calibration`；200个数据集、1200次对照，500mm对参考姿态误差尤其敏感；实际手机和星图未验。
+
+M2-02: [独立姿态参考和时长误差条件上界](docs/M2-02.md)。`python -m astrotrack.reference_bound`；1350工况，合法证书零错误放行，真实证书未取得。
