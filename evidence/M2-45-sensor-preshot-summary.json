@@ -1,0 +1,425 @@
+{
+  "scope": "synthetic integrated prior and preview feedback. no hardware control or certification",
+  "summary": [
+    {
+      "scenario": "normal",
+      "count": 36,
+      "conditional": 36,
+      "blocked": 0,
+      "feedback": 27,
+      "prior_only": 9,
+      "p95_median": 0.15196625980906975,
+      "prior_median": 2.0089534128343725,
+      "feedback_worse": 0,
+      "blocked_reasons": []
+    },
+    {
+      "scenario": "stale_phone",
+      "count": 36,
+      "conditional": 36,
+      "blocked": 0,
+      "feedback": 27,
+      "prior_only": 9,
+      "p95_median": 0.15196625980906975,
+      "prior_median": 2.0089534128343725,
+      "feedback_worse": 0,
+      "blocked_reasons": []
+    },
+    {
+      "scenario": "no_phone_attitude",
+      "count": 36,
+      "conditional": 36,
+      "blocked": 0,
+      "feedback": 27,
+      "prior_only": 9,
+      "p95_median": 0.15196625980906975,
+      "prior_median": 2.0089534128343725,
+      "feedback_worse": 0,
+      "blocked_reasons": []
+    },
+    {
+      "scenario": "phone_unavailable",
+      "count": 36,
+      "conditional": 36,
+      "blocked": 0,
+      "feedback": 27,
+      "prior_only": 9,
+      "p95_median": 0.15196625980906975,
+      "prior_median": 2.0089534128343725,
+      "feedback_worse": 0,
+      "blocked_reasons": []
+    },
+    {
+      "scenario": "no_gravity",
+      "count": 36,
+      "conditional": 36,
+      "blocked": 0,
+      "feedback": 27,
+      "prior_only": 9,
+      "p95_median": 0.15196625980906975,
+      "prior_median": 2.0089534128343725,
+      "feedback_worse": 0,
+      "blocked_reasons": []
+    },
+    {
+      "scenario": "no_wcs",
+      "count": 36,
+      "conditional": 36,
+      "blocked": 0,
+      "feedback": 31,
+      "prior_only": 5,
+      "p95_median": 0.15062938258118597,
+      "prior_median": 2.1949591092093366,
+      "feedback_worse": 0,
+      "blocked_reasons": []
+    },
+    {
+      "scenario": "gravity_only",
+      "count": 36,
+      "conditional": 0,
+      "blocked": 36,
+      "feedback": 0,
+      "prior_only": 0,
+      "p95_median": null,
+      "prior_median": null,
+      "feedback_worse": 0,
+      "blocked_reasons": [
+        "no_observable_celestial_axis"
+      ]
+    },
+    {
+      "scenario": "no_gps",
+      "count": 36,
+      "conditional": 36,
+      "blocked": 0,
+      "feedback": 27,
+      "prior_only": 9,
+      "p95_median": 0.15196625980906975,
+      "prior_median": 2.0089534128343725,
+      "feedback_worse": 0,
+      "blocked_reasons": []
+    },
+    {
+      "scenario": "gps_and_wcs_missing",
+      "count": 36,
+      "conditional": 0,
+      "blocked": 36,
+      "feedback": 0,
+      "prior_only": 0,
+      "p95_median": null,
+      "prior_median": null,
+      "feedback_worse": 0,
+      "blocked_reasons": [
+        "no_observable_celestial_axis"
+      ]
+    },
+    {
+      "scenario": "phone_conflict",
+      "count": 36,
+      "conditional": 0,
+      "blocked": 36,
+      "feedback": 0,
+      "prior_only": 0,
+      "p95_median": null,
+      "prior_median": null,
+      "feedback_worse": 0,
+      "blocked_reasons": [
+        "pose_source_conflict"
+      ]
+    },
+    {
+      "scenario": "gravity_conflict",
+      "count": 36,
+      "conditional": 0,
+      "blocked": 36,
+      "feedback": 0,
+      "prior_only": 0,
+      "p95_median": null,
+      "prior_median": null,
+      "feedback_worse": 0,
+      "blocked_reasons": [
+        "pose_source_conflict"
+      ]
+    },
+    {
+      "scenario": "clock_missing",
+      "count": 36,
+      "conditional": 0,
+      "blocked": 36,
+      "feedback": 0,
+      "prior_only": 0,
+      "p95_median": null,
+      "prior_median": null,
+      "feedback_worse": 0,
+      "blocked_reasons": [
+        "missing_independent_relative_time"
+      ]
+    },
+    {
+      "scenario": "wcs_axis_conflict",
+      "count": 36,
+      "conditional": 0,
+      "blocked": 36,
+      "feedback": 0,
+      "prior_only": 0,
+      "p95_median": null,
+      "prior_median": null,
+      "feedback_worse": 0,
+      "blocked_reasons": [
+        "wcs_axis_conflict"
+      ]
+    },
+    {
+      "scenario": "stale_wcs",
+      "count": 36,
+      "conditional": 36,
+      "blocked": 0,
+      "feedback": 31,
+      "prior_only": 5,
+      "p95_median": 0.15062938258118597,
+      "prior_median": 2.1949591092093366,
+      "feedback_worse": 0,
+      "blocked_reasons": []
+    },
+    {
+      "scenario": "lens_unknown",
+      "count": 36,
+      "conditional": 0,
+      "blocked": 36,
+      "feedback": 0,
+      "prior_only": 0,
+      "p95_median": null,
+      "prior_median": null,
+      "feedback_worse": 0,
+      "blocked_reasons": [
+        "lens_profile_unverified"
+      ]
+    },
+    {
+      "scenario": "preshot_missing",
+      "count": 36,
+      "conditional": 36,
+      "blocked": 0,
+      "feedback": 0,
+      "prior_only": 36,
+      "p95_median": 2.0089534128343725,
+      "prior_median": 2.0089534128343725,
+      "feedback_worse": 0,
+      "blocked_reasons": []
+    },
+    {
+      "scenario": "preshot_noisy",
+      "count": 36,
+      "conditional": 36,
+      "blocked": 0,
+      "feedback": 0,
+      "prior_only": 36,
+      "p95_median": 2.0089534128343725,
+      "prior_median": 2.0089534128343725,
+      "feedback_worse": 0,
+      "blocked_reasons": []
+    },
+    {
+      "scenario": "preshot_outliers",
+      "count": 36,
+      "conditional": 36,
+      "blocked": 0,
+      "feedback": 26,
+      "prior_only": 10,
+      "p95_median": 0.1723285291804719,
+      "prior_median": 2.0089534128343725,
+      "feedback_worse": 0,
+      "blocked_reasons": []
+    },
+    {
+      "scenario": "preview_time_conflict",
+      "count": 36,
+      "conditional": 0,
+      "blocked": 36,
+      "feedback": 0,
+      "prior_only": 0,
+      "p95_median": null,
+      "prior_median": null,
+      "feedback_worse": 0,
+      "blocked_reasons": [
+        "preview_time_witness_conflict"
+      ]
+    }
+  ],
+  "row_count": 684,
+  "scoped_counts": {
+    "feedback": 250,
+    "prior_only": 146,
+    "blocked": 72
+  },
+  "trajectory_cases": [
+    {
+      "model": "Lumix S 35/F1.8",
+      "scenario": "normal",
+      "full": {
+        "max_px": 6.737486793342673,
+        "p90_px": 6.214662964679712,
+        "pair_lower": 5.678555021258035
+      },
+      "apsc": {
+        "max_px": 3.6121436596337895,
+        "p90_px": 3.069428716140118,
+        "pair_lower": 3.5683521886603558
+      }
+    },
+    {
+      "model": "Lumix S 35/F1.8",
+      "scenario": "no_wcs",
+      "full": {
+        "max_px": 6.719868536255605,
+        "p90_px": 6.196275149908507,
+        "pair_lower": 5.678555021258035
+      },
+      "apsc": {
+        "max_px": 3.6481130139015585,
+        "p90_px": 3.2708502056492965,
+        "pair_lower": 3.5683521886603558
+      }
+    },
+    {
+      "model": "Lumix S 35/F1.8",
+      "scenario": "no_gps",
+      "full": {
+        "max_px": 6.737486793342673,
+        "p90_px": 6.214662964679712,
+        "pair_lower": 5.678555021258035
+      },
+      "apsc": {
+        "max_px": 3.6121436596337895,
+        "p90_px": 3.069428716140118,
+        "pair_lower": 3.5683521886603558
+      }
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "scenario": "normal",
+      "full": {
+        "max_px": 7.787204804057072,
+        "p90_px": 6.976788733532456,
+        "pair_lower": 7.107629442456755
+      },
+      "apsc": {
+        "max_px": 2.457955093902674,
+        "p90_px": 1.8231191337483013,
+        "pair_lower": 1.9075709530870881
+      }
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "scenario": "no_wcs",
+      "full": {
+        "max_px": 7.779224740227376,
+        "p90_px": 6.968808724515978,
+        "pair_lower": 7.107629442456755
+      },
+      "apsc": {
+        "max_px": 2.4851233440664404,
+        "p90_px": 1.8139867652343866,
+        "pair_lower": 1.9075709530870881
+      }
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "scenario": "no_gps",
+      "full": {
+        "max_px": 7.787204804057072,
+        "p90_px": 6.976788733532456,
+        "pair_lower": 7.107629442456755
+      },
+      "apsc": {
+        "max_px": 2.457955093902674,
+        "p90_px": 1.8231191337483013,
+        "pair_lower": 1.9075709530870881
+      }
+    },
+    {
+      "model": "LUMIX S 100mm F2.8 MACRO",
+      "scenario": "normal",
+      "full": {
+        "max_px": 19.955893692130076,
+        "p90_px": 18.824036731585544,
+        "pair_lower": 17.31953958561803
+      },
+      "apsc": {
+        "max_px": 9.22985984404631,
+        "p90_px": 8.702125402403109,
+        "pair_lower": 7.854233465768402
+      }
+    },
+    {
+      "model": "LUMIX S 100mm F2.8 MACRO",
+      "scenario": "no_wcs",
+      "full": {
+        "max_px": 19.953548165031684,
+        "p90_px": 18.82445397261972,
+        "pair_lower": 17.31953958561803
+      },
+      "apsc": {
+        "max_px": 9.228331622695276,
+        "p90_px": 8.708222182952495,
+        "pair_lower": 7.854233465768402
+      }
+    },
+    {
+      "model": "LUMIX S 100mm F2.8 MACRO",
+      "scenario": "no_gps",
+      "full": {
+        "max_px": 19.955893692130076,
+        "p90_px": 18.824036731585544,
+        "pair_lower": 17.31953958561803
+      },
+      "apsc": {
+        "max_px": 9.22985984404631,
+        "p90_px": 8.702125402403109,
+        "pair_lower": 7.854233465768402
+      }
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "scenario": "normal",
+      "full": {
+        "max_px": 30.943325379470075,
+        "p90_px": 30.150451855690804,
+        "pair_lower": 25.755009562551777
+      },
+      "apsc": {
+        "max_px": 13.29773000781001,
+        "p90_px": 12.850414102373827,
+        "pair_lower": 10.642724197876305
+      }
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "scenario": "no_wcs",
+      "full": {
+        "max_px": 30.946226518866798,
+        "p90_px": 30.157479018090967,
+        "pair_lower": 25.755009562551777
+      },
+      "apsc": {
+        "max_px": 13.29684715906275,
+        "p90_px": 12.857578772909365,
+        "pair_lower": 10.642724197876305
+      }
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "scenario": "no_gps",
+      "full": {
+        "max_px": 30.943325379470075,
+        "p90_px": 30.150451855690804,
+        "pair_lower": 25.755009562551777
+      },
+      "apsc": {
+        "max_px": 13.29773000781001,
+        "p90_px": 12.850414102373827,
+        "pair_lower": 10.642724197876305
+      }
+    }
+  ]
+}
