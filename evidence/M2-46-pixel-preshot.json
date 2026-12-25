@@ -1,0 +1,1855 @@
+{
+  "scope": "synthetic random star field, native pixel simulation plus box-sum preview; no real S52 image or catalog",
+  "rows": [
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": false,
+      "fault": false,
+      "binning": 1,
+      "prior_error": 1.929663104300282,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        150,
+        150,
+        150,
+        150,
+        150
+      ],
+      "status": "feedback",
+      "selected": [
+        41.20930699554131,
+        -0.021395249895751027,
+        0.0009136556353059836,
+        1.0859679930738035
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 0.1123545165545176,
+      "held_feedback": 0.05274568807153361,
+      "axis_consistent": true,
+      "selected_error": 0.1671139280392175
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": false,
+      "fault": false,
+      "binning": 5,
+      "prior_error": 1.929663104300282,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        152,
+        150,
+        152,
+        150,
+        150
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 1.17622023469204,
+      "held_feedback": 1.115134749200811,
+      "axis_consistent": false,
+      "selected_error": 1.929663104300282
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": false,
+      "fault": false,
+      "binning": 10,
+      "prior_error": 1.929663104300282,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        150,
+        150,
+        150,
+        150,
+        152
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 3.6452050107594496,
+      "held_feedback": 3.8624730311816933,
+      "axis_consistent": false,
+      "selected_error": 1.929663104300282
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": false,
+      "fault": true,
+      "binning": 1,
+      "prior_error": 1.929663104300282,
+      "matched": 76,
+      "correct_matches": 76,
+      "detected": [
+        135,
+        133,
+        135,
+        127,
+        132
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 0.10806264641082537,
+      "held_feedback": 0.06680202470190272,
+      "axis_consistent": false,
+      "selected_error": 1.929663104300282
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": false,
+      "fault": true,
+      "binning": 5,
+      "prior_error": 1.929663104300282,
+      "matched": 76,
+      "correct_matches": 76,
+      "detected": [
+        182,
+        177,
+        182,
+        172,
+        177
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 1.0576829852938436,
+      "held_feedback": 0.9416365779973288,
+      "axis_consistent": false,
+      "selected_error": 1.929663104300282
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": false,
+      "fault": true,
+      "binning": 10,
+      "prior_error": 1.929663104300282,
+      "matched": 76,
+      "correct_matches": 76,
+      "detected": [
+        177,
+        176,
+        177,
+        167,
+        174
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 3.450569801376747,
+      "held_feedback": 3.412077821730196,
+      "axis_consistent": false,
+      "selected_error": 1.929663104300282
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": true,
+      "fault": false,
+      "binning": 1,
+      "prior_error": 1.929663104300282,
+      "matched": 100,
+      "correct_matches": 100,
+      "detected": [
+        107,
+        108,
+        111,
+        114,
+        109
+      ],
+      "status": "feedback",
+      "selected": [
+        41.26110361380582,
+        0.062309012512718344,
+        0.002427440093156414,
+        1.0972583016362223
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 0.25166953407212556,
+      "held_feedback": 0.1652288915428981,
+      "axis_consistent": true,
+      "selected_error": 0.43691174818463385
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": true,
+      "fault": false,
+      "binning": 5,
+      "prior_error": 1.929663104300282,
+      "matched": 108,
+      "correct_matches": 108,
+      "detected": [
+        131,
+        122,
+        129,
+        126,
+        130
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 1.7532084234467997,
+      "held_feedback": 1.6403682190249214,
+      "axis_consistent": false,
+      "selected_error": 1.929663104300282
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": true,
+      "fault": false,
+      "binning": 10,
+      "prior_error": 1.929663104300282,
+      "matched": 78,
+      "correct_matches": 78,
+      "detected": [
+        105,
+        103,
+        96,
+        101,
+        102
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 4.602287253769801,
+      "held_feedback": 4.835257294127993,
+      "axis_consistent": false,
+      "selected_error": 1.929663104300282
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": true,
+      "fault": true,
+      "binning": 1,
+      "prior_error": 1.929663104300282,
+      "matched": 57,
+      "correct_matches": 57,
+      "detected": [
+        97,
+        100,
+        103,
+        97,
+        100
+      ],
+      "status": "feedback",
+      "selected": [
+        41.33283730649327,
+        -0.016127630280575057,
+        0.003239103666007501,
+        1.0850328269136031
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 0.2347989193801452,
+      "held_feedback": 0.1795195694888402,
+      "axis_consistent": true,
+      "selected_error": 0.16688967778566746
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": true,
+      "fault": true,
+      "binning": 5,
+      "prior_error": 1.929663104300282,
+      "matched": 62,
+      "correct_matches": 62,
+      "detected": [
+        159,
+        155,
+        151,
+        154,
+        156
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 1.6242380737477395,
+      "held_feedback": 1.4248407615826064,
+      "axis_consistent": false,
+      "selected_error": 1.929663104300282
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 0,
+      "weak": true,
+      "fault": true,
+      "binning": 10,
+      "prior_error": 1.929663104300282,
+      "matched": 50,
+      "correct_matches": 50,
+      "detected": [
+        130,
+        127,
+        114,
+        120,
+        128
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        0,
+        1
+      ],
+      "held_prior": 5.222591907055174,
+      "held_feedback": 5.584391992895046,
+      "axis_consistent": false,
+      "selected_error": 1.929663104300282
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": false,
+      "fault": false,
+      "binning": 1,
+      "prior_error": 1.9179105845573716,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        150,
+        150,
+        150,
+        150,
+        150
+      ],
+      "status": "feedback",
+      "selected": [
+        41.27801616002361,
+        -0.0003093843695491492,
+        0.0024802089857136615,
+        1.0816531578391884
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 0.11215874933396175,
+      "held_feedback": 0.04736108091693957,
+      "axis_consistent": true,
+      "selected_error": 0.05347271175000024
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": false,
+      "fault": false,
+      "binning": 5,
+      "prior_error": 1.9179105845573716,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        150,
+        151,
+        150,
+        150,
+        151
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 0.9689498318668355,
+      "held_feedback": 0.910960834404414,
+      "axis_consistent": false,
+      "selected_error": 1.9179105845573716
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": false,
+      "fault": false,
+      "binning": 10,
+      "prior_error": 1.9179105845573716,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        150,
+        150,
+        150,
+        150,
+        150
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 3.54233986344321,
+      "held_feedback": 3.6182389920392986,
+      "axis_consistent": false,
+      "selected_error": 1.9179105845573716
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": false,
+      "fault": true,
+      "binning": 1,
+      "prior_error": 1.9179105845573716,
+      "matched": 75,
+      "correct_matches": 75,
+      "detected": [
+        130,
+        127,
+        136,
+        135,
+        128
+      ],
+      "status": "feedback",
+      "selected": [
+        41.24441816745062,
+        -0.005813462415715311,
+        0.0023291866034079764,
+        1.079845499042887
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 0.1446987258396937,
+      "held_feedback": 0.07551494008133935,
+      "axis_consistent": true,
+      "selected_error": 0.11014104031689209
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": false,
+      "fault": true,
+      "binning": 5,
+      "prior_error": 1.9179105845573716,
+      "matched": 75,
+      "correct_matches": 75,
+      "detected": [
+        175,
+        173,
+        181,
+        180,
+        174
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 0.9497680534373716,
+      "held_feedback": 0.9365929401588569,
+      "axis_consistent": false,
+      "selected_error": 1.9179105845573716
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": false,
+      "fault": true,
+      "binning": 10,
+      "prior_error": 1.9179105845573716,
+      "matched": 76,
+      "correct_matches": 76,
+      "detected": [
+        172,
+        164,
+        180,
+        176,
+        170
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 2.6915101674456885,
+      "held_feedback": 2.7705084695840245,
+      "axis_consistent": false,
+      "selected_error": 1.9179105845573716
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": true,
+      "fault": false,
+      "binning": 1,
+      "prior_error": 1.9179105845573716,
+      "matched": 99,
+      "correct_matches": 99,
+      "detected": [
+        106,
+        106,
+        108,
+        110,
+        108
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 0.17518649236808528,
+      "held_feedback": 0.1446500925920316,
+      "axis_consistent": false,
+      "selected_error": 1.9179105845573716
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": true,
+      "fault": false,
+      "binning": 5,
+      "prior_error": 1.9179105845573716,
+      "matched": 107,
+      "correct_matches": 107,
+      "detected": [
+        127,
+        129,
+        127,
+        128,
+        129
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 1.5287781972293595,
+      "held_feedback": 1.6623310612385005,
+      "axis_consistent": false,
+      "selected_error": 1.9179105845573716
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": true,
+      "fault": false,
+      "binning": 10,
+      "prior_error": 1.9179105845573716,
+      "matched": 76,
+      "correct_matches": 76,
+      "detected": [
+        102,
+        95,
+        99,
+        101,
+        95
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 4.541108639634186,
+      "held_feedback": 4.310602337426106,
+      "axis_consistent": false,
+      "selected_error": 1.9179105845573716
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": true,
+      "fault": true,
+      "binning": 1,
+      "prior_error": 1.9179105845573716,
+      "matched": 47,
+      "correct_matches": 47,
+      "detected": [
+        91,
+        95,
+        88,
+        101,
+        90
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 0.24463090099446794,
+      "held_feedback": 0.1944419571898754,
+      "axis_consistent": false,
+      "selected_error": 1.9179105845573716
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": true,
+      "fault": true,
+      "binning": 5,
+      "prior_error": 1.9179105845573716,
+      "matched": 51,
+      "correct_matches": 51,
+      "detected": [
+        152,
+        155,
+        145,
+        157,
+        147
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 1.4292479470951007,
+      "held_feedback": 1.7872414643709242,
+      "axis_consistent": false,
+      "selected_error": 1.9179105845573716
+    },
+    {
+      "model": "Lumix S 50/F1.4",
+      "focal": 50,
+      "seed": 1,
+      "weak": true,
+      "fault": true,
+      "binning": 10,
+      "prior_error": 1.9179105845573716,
+      "matched": 40,
+      "correct_matches": 40,
+      "detected": [
+        117,
+        118,
+        113,
+        123,
+        112
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        0,
+        1
+      ],
+      "held_prior": 4.183517556071155,
+      "held_feedback": 4.869459918652819,
+      "axis_consistent": false,
+      "selected_error": 1.9179105845573716
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": false,
+      "fault": false,
+      "binning": 1,
+      "prior_error": 4.184756117700299,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        150,
+        150,
+        150,
+        150,
+        150
+      ],
+      "status": "feedback",
+      "selected": [
+        41.22218296515221,
+        -0.0032377141212962483,
+        1.3875573151076583,
+        1.0797958654488882
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 0.29859595805092787,
+      "held_feedback": 0.04988550130752834,
+      "axis_consistent": true,
+      "selected_error": 0.06849030276516013
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": false,
+      "fault": false,
+      "binning": 5,
+      "prior_error": 4.184756117700299,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        152,
+        150,
+        152,
+        150,
+        150
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 1.0361729527775623,
+      "held_feedback": 0.9543133516992617,
+      "axis_consistent": false,
+      "selected_error": 4.184756117700299
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": false,
+      "fault": false,
+      "binning": 10,
+      "prior_error": 4.184756117700299,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        150,
+        150,
+        150,
+        150,
+        151
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 3.512119305888843,
+      "held_feedback": 3.4666351339901444,
+      "axis_consistent": false,
+      "selected_error": 4.184756117700299
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": false,
+      "fault": true,
+      "binning": 1,
+      "prior_error": 4.184756117700299,
+      "matched": 79,
+      "correct_matches": 79,
+      "detected": [
+        135,
+        131,
+        136,
+        130,
+        129
+      ],
+      "status": "feedback",
+      "selected": [
+        41.22514752933837,
+        0.0007733868755093561,
+        1.3875757563838322,
+        1.0802220301735592
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 0.33311278680046796,
+      "held_feedback": 0.04587692539458644,
+      "axis_consistent": true,
+      "selected_error": 0.05791287946054314
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": false,
+      "fault": true,
+      "binning": 5,
+      "prior_error": 4.184756117700299,
+      "matched": 79,
+      "correct_matches": 79,
+      "detected": [
+        182,
+        176,
+        183,
+        175,
+        174
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 0.9843575828831481,
+      "held_feedback": 0.9794682491673266,
+      "axis_consistent": false,
+      "selected_error": 4.184756117700299
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": false,
+      "fault": true,
+      "binning": 10,
+      "prior_error": 4.184756117700299,
+      "matched": 79,
+      "correct_matches": 79,
+      "detected": [
+        177,
+        173,
+        177,
+        172,
+        171
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 3.1244305891346986,
+      "held_feedback": 3.0928605125117326,
+      "axis_consistent": false,
+      "selected_error": 4.184756117700299
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": true,
+      "fault": false,
+      "binning": 1,
+      "prior_error": 4.184756117700299,
+      "matched": 98,
+      "correct_matches": 98,
+      "detected": [
+        107,
+        112,
+        110,
+        108,
+        107
+      ],
+      "status": "feedback",
+      "selected": [
+        41.22350900661657,
+        0.01656516048030746,
+        1.3877798755033404,
+        1.0746306138519357
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 0.4100403782419624,
+      "held_feedback": 0.1388714852609332,
+      "axis_consistent": true,
+      "selected_error": 0.24723117409986564
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": true,
+      "fault": false,
+      "binning": 5,
+      "prior_error": 4.184756117700299,
+      "matched": 110,
+      "correct_matches": 110,
+      "detected": [
+        131,
+        127,
+        130,
+        132,
+        128
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 1.809979438968219,
+      "held_feedback": 1.7281659891501304,
+      "axis_consistent": false,
+      "selected_error": 4.184756117700299
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": true,
+      "fault": false,
+      "binning": 10,
+      "prior_error": 4.184756117700299,
+      "matched": 79,
+      "correct_matches": 79,
+      "detected": [
+        105,
+        104,
+        101,
+        102,
+        100
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 4.438684508656641,
+      "held_feedback": 4.750107027927605,
+      "axis_consistent": false,
+      "selected_error": 4.184756117700299
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": true,
+      "fault": true,
+      "binning": 1,
+      "prior_error": 4.184756117700299,
+      "matched": 55,
+      "correct_matches": 55,
+      "detected": [
+        97,
+        94,
+        96,
+        94,
+        93
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 0.41389109608529495,
+      "held_feedback": 0.15732365215982996,
+      "axis_consistent": false,
+      "selected_error": 4.184756117700299
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": true,
+      "fault": true,
+      "binning": 5,
+      "prior_error": 4.184756117700299,
+      "matched": 58,
+      "correct_matches": 58,
+      "detected": [
+        159,
+        154,
+        156,
+        154,
+        151
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 1.6844882289246064,
+      "held_feedback": 1.6324150568770184,
+      "axis_consistent": false,
+      "selected_error": 4.184756117700299
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 0,
+      "weak": true,
+      "fault": true,
+      "binning": 10,
+      "prior_error": 4.184756117700299,
+      "matched": 46,
+      "correct_matches": 46,
+      "detected": [
+        130,
+        116,
+        117,
+        118,
+        120
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.25885783444936,
+        0.01812790797751857,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 6.4111258432162215,
+      "held_feedback": 5.5812948488377145,
+      "axis_consistent": false,
+      "selected_error": 4.184756117700299
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": false,
+      "fault": false,
+      "binning": 1,
+      "prior_error": 4.191502714819115,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        150,
+        150,
+        150,
+        150,
+        150
+      ],
+      "status": "feedback",
+      "selected": [
+        41.33470918266575,
+        0.0014761787580621598,
+        1.3893469034491361,
+        1.0808828016823686
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 0.2900568425657669,
+      "held_feedback": 0.053262711991716116,
+      "axis_consistent": true,
+      "selected_error": 0.08192671312443585
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": false,
+      "fault": false,
+      "binning": 5,
+      "prior_error": 4.191502714819115,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        150,
+        151,
+        150,
+        150,
+        151
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 1.0930723264481719,
+      "held_feedback": 0.9679355174172777,
+      "axis_consistent": false,
+      "selected_error": 4.191502714819115
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": false,
+      "fault": false,
+      "binning": 10,
+      "prior_error": 4.191502714819115,
+      "matched": 150,
+      "correct_matches": 150,
+      "detected": [
+        150,
+        150,
+        150,
+        150,
+        150
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 3.884225174748419,
+      "held_feedback": 4.038114162304153,
+      "axis_consistent": false,
+      "selected_error": 4.191502714819115
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": false,
+      "fault": true,
+      "binning": 1,
+      "prior_error": 4.191502714819115,
+      "matched": 77,
+      "correct_matches": 77,
+      "detected": [
+        130,
+        128,
+        130,
+        127,
+        131
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 0.42878197138673224,
+      "held_feedback": 0.07437333486248578,
+      "axis_consistent": false,
+      "selected_error": 4.191502714819115
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": false,
+      "fault": true,
+      "binning": 5,
+      "prior_error": 4.191502714819115,
+      "matched": 77,
+      "correct_matches": 77,
+      "detected": [
+        175,
+        174,
+        175,
+        172,
+        177
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 0.9981325476716939,
+      "held_feedback": 0.98386855846828,
+      "axis_consistent": true,
+      "selected_error": 4.191502714819115
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": false,
+      "fault": true,
+      "binning": 10,
+      "prior_error": 4.191502714819115,
+      "matched": 77,
+      "correct_matches": 77,
+      "detected": [
+        172,
+        170,
+        171,
+        170,
+        171
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 4.436732687313962,
+      "held_feedback": 4.421669083136877,
+      "axis_consistent": false,
+      "selected_error": 4.191502714819115
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": true,
+      "fault": false,
+      "binning": 1,
+      "prior_error": 4.191502714819115,
+      "matched": 96,
+      "correct_matches": 96,
+      "detected": [
+        106,
+        103,
+        109,
+        112,
+        108
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 0.42332314720463593,
+      "held_feedback": 0.19583649622388027,
+      "axis_consistent": false,
+      "selected_error": 4.191502714819115
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": true,
+      "fault": false,
+      "binning": 5,
+      "prior_error": 4.191502714819115,
+      "matched": 103,
+      "correct_matches": 103,
+      "detected": [
+        127,
+        128,
+        125,
+        131,
+        131
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 1.4423782123423499,
+      "held_feedback": 1.2817090963478162,
+      "axis_consistent": false,
+      "selected_error": 4.191502714819115
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": true,
+      "fault": false,
+      "binning": 10,
+      "prior_error": 4.191502714819115,
+      "matched": 75,
+      "correct_matches": 75,
+      "detected": [
+        102,
+        95,
+        95,
+        96,
+        103
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 4.524711240630413,
+      "held_feedback": 4.659186888611094,
+      "axis_consistent": false,
+      "selected_error": 4.191502714819115
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": true,
+      "fault": true,
+      "binning": 1,
+      "prior_error": 4.191502714819115,
+      "matched": 46,
+      "correct_matches": 46,
+      "detected": [
+        91,
+        89,
+        97,
+        93,
+        96
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 0.3534541883417399,
+      "held_feedback": 0.2863145282544025,
+      "axis_consistent": false,
+      "selected_error": 4.191502714819115
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": true,
+      "fault": true,
+      "binning": 5,
+      "prior_error": 4.191502714819115,
+      "matched": 50,
+      "correct_matches": 50,
+      "detected": [
+        152,
+        153,
+        155,
+        155,
+        157
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 1.4796533515237447,
+      "held_feedback": 1.4937726326843417,
+      "axis_consistent": false,
+      "selected_error": 4.191502714819115
+    },
+    {
+      "model": "LUMIX S 28-200/F4-7.1",
+      "focal": 200,
+      "seed": 1,
+      "weak": true,
+      "fault": true,
+      "binning": 10,
+      "prior_error": 4.191502714819115,
+      "matched": 35,
+      "correct_matches": 35,
+      "detected": [
+        117,
+        112,
+        118,
+        113,
+        123
+      ],
+      "status": "prior_only",
+      "selected": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "prior": [
+        41.260039302245346,
+        -0.015135743043866928,
+        1.3862943611198906,
+        1
+      ],
+      "held_prior": 3.4359098715923895,
+      "held_feedback": 3.0791437746557726,
+      "axis_consistent": false,
+      "selected_error": 4.191502714819115
+    }
+  ],
+  "summary": [
+    {
+      "binning": 1,
+      "weak": false,
+      "fault": false,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 4,
+      "matches_median": 150,
+      "match_correct": 600,
+      "matches_total": 600,
+      "selected_p95_median": 0.075208507944798,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    },
+    {
+      "binning": 1,
+      "weak": false,
+      "fault": true,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 2,
+      "matches_median": 76.5,
+      "match_correct": 307,
+      "matches_total": 307,
+      "selected_p95_median": 1.0199020723085872,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    },
+    {
+      "binning": 1,
+      "weak": true,
+      "fault": false,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 2,
+      "matches_median": 98.5,
+      "match_correct": 393,
+      "matches_total": 393,
+      "selected_p95_median": 1.1774111663710027,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    },
+    {
+      "binning": 1,
+      "weak": true,
+      "fault": true,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 1,
+      "matches_median": 51,
+      "match_correct": 205,
+      "matches_total": 205,
+      "selected_p95_median": 3.0513333511288354,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    },
+    {
+      "binning": 5,
+      "weak": false,
+      "fault": false,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 0,
+      "matches_median": 150,
+      "match_correct": 600,
+      "matches_total": 600,
+      "selected_p95_median": 3.0572096110002906,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    },
+    {
+      "binning": 5,
+      "weak": false,
+      "fault": true,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 0,
+      "matches_median": 76.5,
+      "match_correct": 307,
+      "matches_total": 307,
+      "selected_p95_median": 3.0572096110002906,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    },
+    {
+      "binning": 5,
+      "weak": true,
+      "fault": false,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 0,
+      "matches_median": 107.5,
+      "match_correct": 428,
+      "matches_total": 428,
+      "selected_p95_median": 3.0572096110002906,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    },
+    {
+      "binning": 5,
+      "weak": true,
+      "fault": true,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 0,
+      "matches_median": 54.5,
+      "match_correct": 221,
+      "matches_total": 221,
+      "selected_p95_median": 3.0572096110002906,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    },
+    {
+      "binning": 10,
+      "weak": false,
+      "fault": false,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 0,
+      "matches_median": 150,
+      "match_correct": 600,
+      "matches_total": 600,
+      "selected_p95_median": 3.0572096110002906,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    },
+    {
+      "binning": 10,
+      "weak": false,
+      "fault": true,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 0,
+      "matches_median": 76.5,
+      "match_correct": 308,
+      "matches_total": 308,
+      "selected_p95_median": 3.0572096110002906,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    },
+    {
+      "binning": 10,
+      "weak": true,
+      "fault": false,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 0,
+      "matches_median": 77,
+      "match_correct": 308,
+      "matches_total": 308,
+      "selected_p95_median": 3.0572096110002906,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    },
+    {
+      "binning": 10,
+      "weak": true,
+      "fault": true,
+      "count": 4,
+      "accepted": 4,
+      "feedback": 0,
+      "matches_median": 43,
+      "match_correct": 171,
+      "matches_total": 171,
+      "selected_p95_median": 3.0572096110002906,
+      "prior_p95_median": 3.0572096110002906,
+      "worse": 0
+    }
+  ]
+}
