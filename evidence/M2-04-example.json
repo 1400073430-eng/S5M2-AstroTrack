@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "clock_record": {
+    "schema_version": 1,
+    "session_id": "synthetic-pose-session",
+    "clock": "elapsedRealtimeNanos",
+    "utc_scale": "UTC_POSIX",
+    "rate_bound_ppm": 30,
+    "anchors": [
+      {
+        "session_id": "synthetic-pose-session",
+        "mono_before_ns": "499900000",
+        "mono_after_ns": "500100000",
+        "utc_ns": "1800000000500000000",
+        "utc_uncertainty_ns": "1000000"
+      },
+      {
+        "session_id": "synthetic-pose-session",
+        "mono_before_ns": "1999900000",
+        "mono_after_ns": "2000100000",
+        "utc_ns": "1800000002000000000",
+        "utc_uncertainty_ns": "1000000"
+      }
+    ]
+  },
+  "pose_samples": [
+    {
+      "session_id": "synthetic-pose-session",
+      "frame": "phone_to_enu",
+      "north_mode": "magnetic_uncorrected",
+      "mono_ns": "1000000000",
+      "event_uncertainty_ns": "1000000",
+      "orientation_uncertainty_deg": 0.02,
+      "declination_deg_east": 7.02,
+      "declination_uncertainty_deg": 0.03,
+      "quaternion_wxyz": [
+        0.9351317814159068,
+        0.026442957665362466,
+        0.19140225712574888,
+        0.29697558374888217
+      ]
+    },
+    {
+      "session_id": "synthetic-pose-session",
+      "frame": "phone_to_enu",
+      "north_mode": "magnetic_uncorrected",
+      "mono_ns": "1100000000",
+      "event_uncertainty_ns": "1000000",
+      "orientation_uncertainty_deg": 0.02,
+      "declination_deg_east": 7.02,
+      "declination_uncertainty_deg": 0.03,
+      "quaternion_wxyz": [
+        0.9350038112447383,
+        0.026430340950265793,
+        0.1913691779374061,
+        0.29740065193376425
+      ]
+    }
+  ],
+  "reference": {
+    "session_id": "synthetic-pose-session",
+    "frame": "camera_to_enu_true",
+    "source_kind": "synthetic_independent_reference",
+    "mono_ns": "1050000000",
+    "event_uncertainty_ns": "1000000",
+    "orientation_uncertainty_deg": 0.01,
+    "quaternion_wxyz": [
+      0.9223451694812139,
+      0.08773050029082487,
+      0.17694463801802054,
+      0.33207430302579005
+    ]
+  },
+  "angular_rate_bound_deg_s": 0.6
+}

@@ -58,3 +58,5 @@ M2-01: [手机—相机安装姿态离线标定](docs/M2-01.md)。`python -m ast
 M2-02: [独立姿态参考和时长误差条件上界](docs/M2-02.md)。`python -m astrotrack.reference_bound`；1350工况，合法证书零错误放行，真实证书未取得。
 
 M2-03: [单调时间与UTC离线桥接](docs/M2-03.md)。`python -m astrotrack.time_bridge --input evidence/M2-03-example.json`；1080案例，时源证书不真实仍可能漏检，未验证真实Android。
+
+M2-04: [姿态/时间/独立星图配对校验](docs/M2-04.md)。`python -m astrotrack.pose_record --input evidence/M2-04-example.json`；680合成记录，160合法配对真值覆盖，实际采集未验证。
