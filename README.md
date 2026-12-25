@@ -22,3 +22,5 @@ python -m astrotrack --output results
 首轮实测报告：[M1-01 几何基线](docs/M1-01-results.md)。9/9 单元测试，24 项理想几何工况已执行；G1 仍未通过。
 
 M1-02: [中心区域优化与残差报告](docs/M1-02-results.md)。运行 `python -m astrotrack.optimize`（SciPy）。14/24 理想工况满足中心 1/2 px 初筛；联合 G1 仍未通过。
+
+M1-03: [240 组含噪星点试验](docs/M1-03-results.md)。`python -m astrotrack.noisy`。C/D 均 193/240 预测合格；风振误通过仍是阻塞。仅局部 PSF 和候选匹配，并非全图盲检。
