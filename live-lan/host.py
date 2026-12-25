@@ -45,11 +45,29 @@ class State:
         q=[v/norm for v in q]
         accuracy=p['accuracy']
         if isinstance(accuracy,bool) or not isinstance(accuracy,int) or not -1<=accuracy<=3:raise ValueError('accuracy')
-        gnss=None
-        if isinstance(p.get('gnss_clock'),dict):
-            g=p['gnss_clock'];ga,gb,gu=[timestamp(g[k]) for k in ('before_ns','after_ns','utc_ms')]
-            if not b<=ga<=gb<=send or not 1_500_000_000_000<=gu<=4_000_000_000_000:raise ValueError('bad GNSS clock')
-            gnss=gu
+        def optional_clock(key,earliest):
+            if key not in p:return None,earliest
+            g=p[key];ga,gb,gu=[timestamp(g[k]) for k in ('before_ns','after_ns','utc_ms')]
+            if not earliest<=ga<=gb<=send or not 1_500_000_000_000<=gu<=4_000_000_000_000:raise ValueError('bad optional clock')
+            mid=(ga+gb)//2
+            return dict(utc_ms=gu,bracket_ms=(gb-ga)/1e6,mono_mid_ns=str(mid),wall_difference_ms=gu-utc-(mid-(a+b)//2)/1e6),gb
+        gnss,gb=optional_clock('gnss_clock',b)
+        network,_=optional_clock('network_clock',gb)
+        clocks=dict(wall=dict(utc_ms=utc,bracket_ms=(b-a)/1e6,mono_mid_ns=str((a+b)//2)),gnss=gnss,network=network,phone_send_mono_ns=str(send),host_receive_mono_ns=str(recv))
+        app_version='0.5' if p.get('app_version')=='0.5' else None
+        location=None
+        if 'location' in p:
+            f=p['location']
+            if app_version is None or f['provider']!='gps':raise ValueError('location version/provider')
+            la,lon,acc=[nfloat(f[k]) for k in ('lat_deg','lon_deg','horizontal_accuracy_m')]
+            if not (-90<=la<=90 and -180<=lon<=180 and 0<acc<=100):raise ValueError('location invalid')
+            ft,fu=[timestamp(f[k]) for k in ('fix_mono_ns','fix_utc_ms')]
+            if not (0<ft<=send and send-ft<=5*NS and 1_500_000_000_000<=fu<=4_000_000_000_000):raise ValueError('location time')
+            location=dict(provider='gps',lat_deg=la,lon_deg=lon,horizontal_accuracy_m=acc,fix_utc_ms=fu,fix_mono_ns=str(ft),age_at_send_ms=(send-ft)/1e6)
+            for key,lo,hi in [('altitude_m',-12000,100000),('vertical_accuracy_m',0,100000)]:
+                value=nfloat(f[key]) if key in f else None
+                if value is not None and not lo<=value<=hi:raise ValueError('location optional')
+                location[key]=value
         with self.lock:
             if self.session!=session:
                 if self.last and recv-self.last['received_ns']<3*NS:raise PermissionError('another phone connected')
@@ -66,12 +84,12 @@ class State:
                     lo=ts2-ts3;hi=ts1-ts0
                     if ts0<=ts3<=send and 0<=hi-lo<=2*NS:
                         self.clock=dict(rtt_network_bound_ms=(hi-lo)/1e6,offset_interval_width_ms=(hi-lo)/1e6,
-                                        midpoint_uncertainty_ms=(hi-lo)/2e6,offset_mid_ns=str((lo+hi)//2),ack_seq=last_seq)
+                                        midpoint_uncertainty_ms=(hi-lo)/2e6,offset_mid_ns=str((lo+hi)//2),offset_lower_ns=str(lo),offset_upper_ns=str(hi),ack_seq=last_seq)
                     else:self.clock=None
             self.gaps+=max(0,seq-self.seq-1);self.seq=seq;self.count+=1
             self.last=dict(event_ns=event,send_ns=send,received_ns=recv,q_wxyz=q,accuracy=accuracy,
                            sensor_callback_delay_ms=(callback-event)/1e6,age_at_send_ms=(send-event)/1e6,
-                           gnss_available=gnss is not None,wall_clock_bracket_ms=(b-a)/1e6)
+                           gnss_available=gnss is not None,wall_clock_bracket_ms=(b-a)/1e6,location=location,clocks=clocks,app_version=app_version)
             transmit=time.monotonic_ns();self.ack=(seq,send,recv,transmit)
             return dict(seq=seq,server_receive_ns=str(recv),server_send_ns=str(transmit))
     def snapshot(self,lat,focal,mag,exposure):
@@ -82,9 +100,14 @@ class State:
             s=self.last.copy()
             for k in ('event_ns','send_ns','received_ns'):s.pop(k)
             clock=self.clock.copy() if self.clock else None
-            if clock:clock.pop('offset_mid_ns')
+            location=s['location']
+            if location and location['age_at_send_ms']+age<=5000:
+                location=dict(location,age_ms=location['age_at_send_ms']+age)
+            else:location=None
+            s['location']=location
             return dict(connected=True,age_ms=age,count=self.count,gaps=self.gaps,clock=clock,
-                        simulation=project(s['q_wxyz'],lat,mag,focal,exposure),**s)
+                        latitude_source='phone_gps' if location else 'configured_reference',
+                        simulation=project(s['q_wxyz'],location['lat_deg'] if location else lat,mag,focal,exposure),**s)
 def handler(state,dashboard,params):
     class Handler(BaseHTTPRequestHandler):
         def setup(self):
@@ -96,7 +119,7 @@ def handler(state,dashboard,params):
             try:self.wfile.write(body)
             except (OSError,ConnectionError):pass
         def do_GET(self):
-            if not dashboard:return self.reply(404,dict(error='not found'))
+            if not dashboard or self.headers.get('Host') not in (f'127.0.0.1:{self.server.server_port}',f'localhost:{self.server.server_port}'):return self.reply(404,dict(error='not found'))
             if self.path=='/':return self.reply(200,Path(__file__).with_name('dashboard.html').read_bytes(),'text/html; charset=utf-8')
             if self.path=='/status':return self.reply(200,state.snapshot(*params))
             return self.reply(404,dict(error='not found'))

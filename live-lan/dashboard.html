@@ -1,17 +1,21 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AstroTrack 实时仿真</title>
-<style>body{margin:0;background:#0e1729;color:#e4eefc;font:16px system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:26px}h1{font-size:29px;margin:0 0 10px}small{color:#a7b6cb}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:20px 0}.card{border:1px solid #33496b;background:#17253b;border-radius:14px;padding:17px}.val{font-size:29px;font-weight:700;color:#8bdbc4;margin-top:8px}.muted{color:#a7b6cb}canvas{width:100%;height:300px;background:#061021;border:1px solid #33496b;border-radius:14px}#status{font-weight:700;color:#e5b765}.warn{padding:12px;background:#312d23;border-radius:9px;font-size:14px;color:#ffe4b2}</style></head>
+<style>body{margin:0;background:#0e1729;color:#e4eefc;font:16px system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:26px}h1{font-size:29px;margin:0 0 10px}small{color:#a7b6cb}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:20px 0}.card{border:1px solid #33496b;background:#17253b;border-radius:14px;padding:17px}.val{font-size:29px;font-weight:700;color:#8bdbc4;margin-top:8px}.muted{color:#a7b6cb}canvas{width:100%;height:300px;background:#061021;border:1px solid #33496b;border-radius:14px}#status{font-weight:700;color:#e5b765}.warn{padding:12px;background:#312d23;border-radius:9px;font-size:14px;color:#ffe4b2}.detail{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.6;margin-top:10px;color:#c6f3e6}</style></head>
 <body><main><h1>AstroTrack · 手机实时联调</h1><small>仅局域网数据 | 手机姿态驱动的近轴星体漂移参考 | 非真实S52执行</small><p id="status">等待手机连接</p><div class="grid">
 <div class="card">手机姿态 · 俯仰 / 方位<div class="val" id="pose">—</div><small>手机背部光轴，未标定相机安装角</small></div>
-<div class="card">估计天区赤纬<div class="val" id="dec">—</div><small>纬度和磁偏角由主机启动参数给定</small></div>
+<div class="card">估计天区赤纬<div class="val" id="dec">—</div><small><span id='latitude-source'>纬度来源待确认，磁偏角仍由主机参数给定</span></small></div>
 <div class="card">未跟踪星体漂移<div class="val" id="drift">—</div><small>近轴估计、原始像素/秒</small></div>
 <div class="card">手机/主机相对钟夹窗<div class="val" id="clock">—</div><small>非UTC证书、非相机曝光时刻</small></div>
 <div class="card">传感器回调延迟<div class="val" id="lag">—</div><small>不是时间戳精度</small></div>
 <div class="card">收到包 / 序号缺口<div class="val" id="count">—</div><small>5Hz目标，实际以接收为准</small></div>
+<div class="card">手机GPS定位<div id="loc" class="detail">—</div><small>仅此台电脑；无新鲜定位时不显示坐标</small></div>
+<div class="card">系统 / GNSS / 网络 UTC<div id="utc" class="detail">—</div><small>系统读数不是绝对时间标定</small></div>
+<div class="card">时钟锚点 · 单调时间<div id="anchor" class="detail">—</div><small>手机与电脑的单调时钟起点不同</small></div>
+<div class="card">手机 / 主机时钟相对偏移<div id="offset" class="detail">—</div><small>相对单调钟偏移和区间，非相机曝光时刻</small></div>
 </div><canvas id="sky" width="850" height="300"></canvas><p class="warn">星场画面为示意图。不能作为曝光位移、星图校准或CMOS执行证据。手机离线时立即停止刷新并显示等待状态。</p></main>
 <script>
 const $=id=>document.getElementById(id),c=$('sky'),ctx=c.getContext('2d');
 let state=null, lastPoll=0;const stars=Array.from({length:75},(_,i)=>[Math.sin(i*92.123)*.5+.5,Math.sin(i*36.987+4)*.5+.5,1+(i%4)*.32]);
-function clear(){for(const k of ['pose','dec','drift','clock','lag'])$(k).textContent='—';}
+function clear(){for(const k of ['pose','dec','drift','clock','lag','loc','utc','anchor','offset','latitude-source'])$(k).textContent='—';}
 function val(n,d=2){return Number.isFinite(n)?n.toFixed(d):'—'}
 async function poll(){try{const r=await fetch('/status',{cache:'no-store'});if(!r.ok)throw Error();state=await r.json();lastPoll=performance.now();
  $('count').textContent=state.count+' / '+state.gaps;
@@ -20,6 +24,12 @@ async function poll(){try{const r=await fetch('/status',{cache:'no-store'});if(!
  const s=state.simulation;$('pose').textContent=val(s.alt_deg,1)+'° / '+val(s.az_deg,1)+'°';$('dec').textContent=val(s.dec_deg,2)+'°';
  $('drift').textContent=val(s.untracked_px_s,3);$('clock').textContent=state.clock? '±'+val(state.clock.midpoint_uncertainty_ms)+'ms':'等待回包';
  $('lag').textContent=val(state.sensor_callback_delay_ms)+'ms';
+ $('latitude-source').textContent=state.latitude_source==='phone_gps'?'使用授权手机GPS纬度；磁偏角仍为主机参数':'未定位，使用设定纬度（仅参考）';
+ const f=state.location;$('loc').textContent=f?val(f.lat_deg,6)+'°, '+val(f.lon_deg,6)+'°\n水平精度 ±'+val(f.horizontal_accuracy_m,1)+'m\nWGS84椭球高 '+val(f.altitude_m,1)+'m；垂直精度 ±'+val(f.vertical_accuracy_m,1)+'m\n定位UTC '+new Date(f.fix_utc_ms).toISOString()+'\n新鲜度估计 ≥'+val(f.age_ms,0)+'ms':'等待授权的新鲜 GPS 定位';
+ const clocks=state.clocks;const show=(x)=>x?new Date(x.utc_ms).toISOString()+'（读取夹窗 '+val(x.bracket_ms,3)+'ms）':'未获取';
+ $('utc').textContent=clocks?'系统 '+show(clocks.wall)+'\nGNSS '+show(clocks.gnss)+'\n网络 '+show(clocks.network)+'\nGNSS−系统 '+val(clocks.gnss?.wall_difference_ms,3)+'ms\n网络−系统 '+val(clocks.network?.wall_difference_ms,3)+'ms':'旧版接收端';
+ $('anchor').textContent=clocks?'手机发送 '+clocks.phone_send_mono_ns+' ns\n主机接收 '+clocks.host_receive_mono_ns+' ns\n系统锚点 '+clocks.wall.mono_mid_ns+' ns':'—';
+ const o=state.clock;$('offset').textContent=o?.offset_mid_ns?'中点 '+o.offset_mid_ns+' ns\n区间 ['+o.offset_lower_ns+', '+o.offset_upper_ns+'] ns\n半宽 '+val(o.midpoint_uncertainty_ms,3)+' ms':'等待回包';
  }catch{state=null;$('status').textContent='主机未响应';$('status').style.color='#e5b765';clear();}
  finally{setTimeout(poll,200)}}
 poll();

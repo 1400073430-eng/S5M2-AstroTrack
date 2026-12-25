@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'android-recorder/**'
+      - 'live-lan/**'
       - '.github/workflows/android-recorder.yml'
   workflow_dispatch:
 permissions:
@@ -28,6 +29,10 @@ jobs:
           mkdir -p /tmp/astrotrack-calibration-test
           javac -d /tmp/astrotrack-calibration-test android-recorder/app/src/main/java/org/astrotrack/recorder/PhoneCalibrationGate.java android-recorder/tests/PhoneCalibrationGateTest.java
           java -cp /tmp/astrotrack-calibration-test org.astrotrack.recorder.PhoneCalibrationGateTest
+      - name: Synthetic local receiver integration (Python and Node)
+        run: |
+          python3 live-lan/test_live.py
+          node live-lan/test-node-v05.js
       - name: Bootstrap Android SDK
         uses: android-actions/setup-android@v4.0.4
         with:

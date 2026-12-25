@@ -46,7 +46,7 @@ public final class MainActivity extends Activity implements SensorEventListener 
         root.setOrientation(LinearLayout.VERTICAL);
         root.setPadding(24,24,24,24);
         TextView intro=new TextView(this);
-        intro.setText("AstroTrack 姿态记录 v0.4\n仅前台记录旋转向量与时间戳。无定位、网络及相机控制。\n原始磁北数据，未经独立校准。停止后手动保存 JSON。");
+        intro.setText("AstroTrack 姿态记录 v0.5\n此离线记录功能仅前台记录旋转向量与时间戳，不使用定位或网络。实时联调另有授权 GPS 与后台前台服务；不控制相机。\n原始磁北数据，未经独立校准。停止后手动保存 JSON。");
         root.addView(intro);
         status=new TextView(this);root.addView(status);
         start=new Button(this);start.setText("开始记录");root.addView(start);

@@ -36,6 +36,17 @@ class Test(unittest.TestCase):
     def test_geometry(self):
         self.assertFalse(private_ip('0.0.0.0'));self.assertFalse(private_ip('8.8.8.8'));self.assertTrue(private_ip('192.168.1.4'))
         r=project([1,0,0,0],30,0,50,60);self.assertAlmostEqual(r['alt_deg'],-90);self.assertAlmostEqual(r['dec_deg'],-30)
+    def test_v05_location_clock(self):
+        def fixture(seq,age=1000000):
+            p=packet(self.session,seq);t=int(p['send_ns']);utc=p['wall_utc_ms'];p.update(app_version='0.5',gnss_clock=dict(before_ns=str(t-90000),after_ns=str(t-80000),utc_ms=utc),network_clock=dict(before_ns=str(t-70000),after_ns=str(t-60000),utc_ms=utc),location=dict(provider='gps',lat_deg=12.5,lon_deg=23.5,horizontal_accuracy_m=4,fix_mono_ns=str(t-age),fix_utc_ms=utc,altitude_m=30,vertical_accuracy_m=5));return p
+        self.assertEqual(self.send(fixture(1))[0],200)
+        q=self.state.snapshot(*self.params)
+        self.assertEqual(q['app_version'],'0.5');self.assertEqual(q['location']['lat_deg'],12.5);self.assertEqual(q['latitude_source'],'phone_gps');self.assertAlmostEqual(q['simulation']['dec_deg'],-12.5);self.assertEqual(q['clocks']['gnss']['utc_ms'],q['clocks']['wall']['utc_ms']);self.assertIsNotNone(q['clocks']['network'])
+        for key,value in [('lat_deg',91),('lon_deg',181),('horizontal_accuracy_m',101),('fix_mono_ns','1')]:
+            p=fixture(2);p['location'][key]=value;self.assertEqual(self.send(p)[0],400)
+        p=fixture(2);del p['location'];self.assertEqual(self.send(p)[0],200);self.assertIsNone(self.state.snapshot(*self.params)['location']);self.assertEqual(self.state.snapshot(*self.params)['latitude_source'],'configured_reference')
+        self.assertEqual(self.send(fixture(3,4_990_000_000))[0],200);time.sleep(.03);self.assertIsNone(self.state.snapshot(*self.params)['location'])
+        time.sleep(1.6);self.assertNotIn('clocks',self.state.snapshot(*self.params))
     def test_live_5hz(self):
         prior=None;view=[];timing=[];start=time.monotonic()
         for i in range(1,61):
