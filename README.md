@@ -52,3 +52,5 @@ PLAN-01: [离线曝光规划器 v0.1](docs/PLAN-01.md)。`python -m astrotrack.e
 PLAN-02: [符号压力与跨极几何](docs/PLAN-02.md)。规划器新增 `--signed-uncertainty`；109个候选对照，9个临界候选被符号压力拒绝，仍仅离线初筛。
 
 PLAN-03: [14–500mm 曝光与行程需求](docs/PLAN-03.md)。规划器 v0.3 新增独立像面行程筛查，默认未知；98个去重工况、95单测，真实机构未验证。
+
+M2-01: [手机—相机安装姿态离线标定](docs/M2-01.md)。`python -m astrotrack.pose_calibration`；200个数据集、1200次对照，500mm对参考姿态误差尤其敏感；实际手机和星图未验。
