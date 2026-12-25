@@ -48,3 +48,5 @@ IBIS-SIM-04: [连续轨迹条件上界](docs/IBIS-SIM-04-results.md)。`python -
 G1-SIM-01: [三项联合误差预算](docs/G1-SIM-01-results.md)。`python -m astrotrack.joint_budget`；288组采样模拟，80严格初筛通过；几何模型和示例执行误差仍限制目标。
 
 PLAN-01: [离线曝光规划器 v0.1](docs/PLAN-01.md)。`python -m astrotrack.exposure_planner --dec 30 --focal 24`；支持预算、构图、候选曝光、天区采样及 JSON；40配置、560候选已验证。
+
+PLAN-02: [符号压力与跨极几何](docs/PLAN-02.md)。规划器新增 `--signed-uncertainty`；109个候选对照，9个临界候选被符号压力拒绝，仍仅离线初筛。

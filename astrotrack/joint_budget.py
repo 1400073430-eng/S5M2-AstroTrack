@@ -19,9 +19,18 @@ def rotate(p,a):
     c,s=np.cos(a),np.sin(a)
     return np.stack((p[...,0]*c-p[...,1]*s,p[...,0]*s+p[...,1]*c),axis=-1)
 
-def motion(p,t,dec,focal,portrait,roll=0.):
+def motion(p,t,dec,focal,portrait,roll=0.,pole_crossing=False):
     # Vectorized exact spin in the celestial frame, independent check below.
-    b=basis(dec,portrait); _,_,f=geometry(focal,portrait)
+    if pole_crossing:
+        # Continue the local pointing meridian through the pole rather than
+        # clipping a hypothetical pointing tilt; axes remain continuous.
+        d=np.radians(dec)
+        x=np.array([0.,-1.,0.]);y=np.array([np.sin(d),0.,-np.cos(d)])
+        z=np.array([np.cos(d),0.,np.sin(d)])
+        if portrait:x,y=y,-x
+        b=np.column_stack((x,y,z))
+    else:b=basis(dec,portrait)
+    _,_,f=geometry(focal,portrait)
     a=np.radians(roll)
     pp=rotate(p,-a)
     rays=np.column_stack((pp/f,np.ones(len(p))))@b.T
@@ -48,18 +57,23 @@ def support(hist):
     lo=np.max(widths,axis=0)
     return lo,lo/np.cos(np.pi/(2*DIRECTIONS))
 
-def evaluate(dec,focal,duration,portrait,profile,dt=.1):
-    v=PROFILES[profile]; p,c,corner=grid(focal,portrait,17)
+def evaluate(dec,focal,duration,portrait,profile,dt=.1,geometry_signs=None):
+    v=dict(PROFILES[profile])
+    if geometry_signs is not None:
+        if len(geometry_signs)!=3 or any(s not in (-1,1) for s in geometry_signs):
+            raise ValueError('three signs must be -1 or +1')
+        for k,s in zip(('dec_error','focal_error','roll_error'),geometry_signs):v[k]*=s
+    p,c,corner=grid(focal,portrait,17)
     pc=p[c];points=np.concatenate((pc,p[corner]))
     t=np.linspace(0,duration,round(duration/dt)+1)
     true=motion(points,t,dec,focal,portrait)
-    pred_dec=np.clip(dec+v['dec_error'],-90,90)
+    pred_dec=dec+v['dec_error'] if geometry_signs is not None else np.clip(dec+v['dec_error'],-90,90)
     pred_focal=focal*(1+v['focal_error'])
-    pred=motion(pc,t,pred_dec,pred_focal,portrait,v['roll_error'])
+    pred=motion(pc,t,pred_dec,pred_focal,portrait,v['roll_error'],pole_crossing=geometry_signs is not None)
     tr,a=pose(pc,pred)
     ideal=image(points,tr,a)
     td=np.clip(t-v['delay']+v['clock_rate']*t+v['jitter']*np.sin(2*np.pi*.7*t),0,duration)
-    trd,ad=pose(pc,motion(pc,td,pred_dec,pred_focal,portrait,v['roll_error']))
+    trd,ad=pose(pc,motion(pc,td,pred_dec,pred_focal,portrait,v['roll_error'],pole_crossing=geometry_signs is not None))
     timed=image(points,trd,ad)
     # Independent illustrative smooth execution error in image-plane units.
     radius=np.max(np.linalg.norm(pc,axis=1))
