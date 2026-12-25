@@ -46,7 +46,7 @@ public final class MainActivity extends Activity implements SensorEventListener 
         root.setOrientation(LinearLayout.VERTICAL);
         root.setPadding(24,24,24,24);
         TextView intro=new TextView(this);
-        intro.setText("AstroTrack 姿态记录 v0.2\n仅前台记录旋转向量与时间戳。无定位、网络及相机控制。\n原始磁北数据，未经独立校准。停止后手动保存 JSON。");
+        intro.setText("AstroTrack 姿态记录 v0.3\n仅前台记录旋转向量与时间戳。无定位、网络及相机控制。\n原始磁北数据，未经独立校准。停止后手动保存 JSON。");
         root.addView(intro);
         status=new TextView(this);root.addView(status);
         start=new Button(this);start.setText("开始记录");root.addView(start);
@@ -54,6 +54,8 @@ public final class MainActivity extends Activity implements SensorEventListener 
         save=new Button(this);save.setText("保存 JSON");root.addView(save);
         Button clock=new Button(this);clock.setText("手机时钟与GNSS测试");root.addView(clock);
         clock.setOnClickListener(v->{if(!collecting)startActivity(new Intent(this,ClockActivity.class));});
+        Button live=new Button(this);live.setText("实时局域网联调");root.addView(live);
+        live.setOnClickListener(v->{if(!collecting)startActivity(new Intent(this,LiveActivity.class));});
         setContentView(root);
         start.setOnClickListener(v->{
             if(session!=null&&samples!=null&&samples.length()>0&&!saved)
