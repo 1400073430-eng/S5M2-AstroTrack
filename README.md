@@ -106,3 +106,5 @@ M2-24: [天顶自适应与完整曝光预算](docs/M2-24.md)。54姿态条件覆
 M2-25: [广角刚体下界与ROI优化](docs/M2-25.md)。216组、12组加密复核、265单测；24mm/60s赤纬0°原中心ROI下界1.623px，minimax1.766px；实机未验证。
 
 M2-26: [优化曝光规划器](docs/M2-26.md)。96计划、576候选、64重点符号组合、278单测；区分100/50/25%画幅与真实机构未验。CLI `python -m astrotrack.optimized_planner --dec 30 --focal 24 --roi .25 --durations 15 30 60 --geometry-corners`。
+
+M2-27: [测量证据与条件误差预算](docs/M2-27.md)。36合成同帧、28故障全拒绝、1080投影和108联合真值覆盖、290单测；无实机证书。CLI `python -m astrotrack.certified_planner --input evidence/M2-27-example.json`。
