@@ -18,3 +18,6 @@
 若未来存在经授权且原厂支持的执行接口，单独验证模式互斥、原厂控制恢复、取消及异常停止；在未确认互斥或真实反馈之前不进行自定义硬件执行。高分辨率及视频电子防抖不纳入当前单RAW追踪基线。此项为待实机验收，不是已发现的V3.7真实冲突。
 
 最小记录：session_id、frame_sha256、capture_mode、stabilization_mode（IBIS/OIS/EIS/高分辨率各自状态）、lens_focal_mm、wcs_reference、timing_witness、pose_sources、independent_bounds、known_limitations、actual_camera_verified=false。未知一律null。任何上传前移除私人字段。
+
+## D. 强制门禁（V1.4用户补充）
+三脚架固定已确认、普通IBIS/OIS停用、Dual I.S./电子防抖/高分辨率互斥、原厂支持的独立追踪路径与取消/恢复已验证，才能进入实机追踪测试；任何未知状态为不允许。普通防抖关闭不代表机械机构可访问，也不代表实机具备追踪能力。该门禁是研究规范，尚未由S52验证。
