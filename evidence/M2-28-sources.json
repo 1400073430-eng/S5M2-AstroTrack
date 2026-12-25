@@ -1,0 +1,54 @@
+[
+  {
+    "name": "dss-0.fits",
+    "source": "NASA SkyView DSS2 Red",
+    "url": "https://skyview.gsfc.nasa.gov/cgi-bin/images?Survey=DSS2+Red&Position=83,-5&Return=FITS&Size=4,2.6666667&Pixels=1200,800&Projection=Tan",
+    "sha256": "1b9b768d20d1bfa35745020790e8755c1b130803be8c622b4c9285feb0b3f16e",
+    "bytes": 3853440,
+    "prior_file_sha256": "31b3964189351b8eafeb5a65de800564c20c9e13a7bcc44e988d26e89910f21c"
+  },
+  {
+    "name": "dss-1.fits",
+    "source": "NASA SkyView DSS2 Red",
+    "url": "https://skyview.gsfc.nasa.gov/cgi-bin/images?Survey=DSS2+Red&Position=150,20&Return=FITS&Size=4,2.6666667&Pixels=1200,800&Projection=Tan",
+    "sha256": "a3a0ab6cc63931fa5c98252737d62946c1ec55b775696bf54a0760e2370d297f",
+    "bytes": 3853440,
+    "prior_file_sha256": "88fa91f958acaf0bc5e7b1dbfefd7d47bfddb6bd68fc605e5602b56fb7fe6fe6"
+  },
+  {
+    "name": "dss-2.fits",
+    "source": "NASA SkyView DSS2 Red",
+    "url": "https://skyview.gsfc.nasa.gov/cgi-bin/images?Survey=DSS2+Red&Position=280,40&Return=FITS&Size=4,2.6666667&Pixels=1200,800&Projection=Tan",
+    "sha256": "6b117919a76b715b8a4170fef1c4ec81caa6892bf285da84cc3ad268b5253960",
+    "bytes": 3853440,
+    "prior_file_sha256": "cc31fb08849fccfe1ddd159d967b0345d3c5ba1aef05f52204ae3d6f164e4c8a"
+  },
+  {
+    "name": "index-4109.fits",
+    "source": "Astrometry.net 4100",
+    "url": "https://data.astrometry.net/4100/index-4109.fits",
+    "sha256": "855bc69ae651d7e83fc0e817faa4db9a9df4a389fc12ffd9d2881c22b5f91916",
+    "bytes": 49772160
+  },
+  {
+    "name": "index-4110.fits",
+    "source": "Astrometry.net 4100",
+    "url": "https://data.astrometry.net/4100/index-4110.fits",
+    "sha256": "ca5f9470d259c95d1c9ad73facf999de8aa0c97b2c94b700fcbfbf7d350c0169",
+    "bytes": 24871680
+  },
+  {
+    "name": "index-4111.fits",
+    "source": "Astrometry.net 4100",
+    "url": "https://data.astrometry.net/4100/index-4111.fits",
+    "sha256": "b0d76303ff1aa4cee1894a4d5bb5209f2a16f683882200cd5bd428e82c213120",
+    "bytes": 10206720
+  },
+  {
+    "name": "index-4112.fits",
+    "source": "Astrometry.net 4100",
+    "url": "https://data.astrometry.net/4100/index-4112.fits",
+    "sha256": "59745b09bb8197acf8d3736ef58716017926837a1ae45021af85591bfd30dd33",
+    "bytes": 5296320
+  }
+]

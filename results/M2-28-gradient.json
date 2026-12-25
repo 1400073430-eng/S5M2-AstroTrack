@@ -1,0 +1,30 @@
+{
+  "cases": 6,
+  "status": {
+    "reference_consistent": 5,
+    "timeout": 1
+  },
+  "pairs": [
+    {
+      "file": "dss-0.fits",
+      "variant": "gradient_corrected",
+      "gate": "unavailable",
+      "agreement_p90_px": null,
+      "external_both_consistent": false
+    },
+    {
+      "file": "dss-1.fits",
+      "variant": "gradient_corrected",
+      "gate": "agree_candidate",
+      "agreement_p90_px": 0.0768045498038034,
+      "external_both_consistent": true
+    },
+    {
+      "file": "dss-2.fits",
+      "variant": "gradient_corrected",
+      "gate": "agree_candidate",
+      "agreement_p90_px": 0.2771723075813626,
+      "external_both_consistent": true
+    }
+  ]
+}
