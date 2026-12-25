@@ -64,3 +64,5 @@ M2-04: [姿态/时间/独立星图配对校验](docs/M2-04.md)。`python -m astr
 M2-05: [Android姿态记录器与离线导入](docs/M2-05.md)。`python -m astrotrack.android_import --input evidence/M2-05-raw-example.json`；原生记录器源码、360合成导入案例；Android实机未验。
 
 M2-06: [多姿态批量安装角校准](docs/M2-06.md)。`python -m astrotrack.calibration_batch --input evidence/M2-06-example.json`；360批、1080焦段对照，真实参考与安装证书仍待验。
+
+M2-07: [独立WCS到相机姿态](docs/M2-07.md)。安装 `requirements-wcs.txt` 后运行 `python -m astrotrack.wcs_pose --input evidence/M2-07-example.json`；168合成WCS对照、137单测，真实板解未验证。

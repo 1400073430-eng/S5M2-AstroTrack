@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_kind": "synthetic_wcs",
+  "pixel_layout": "raw_x_right_y_down",
+  "width_px": 6000,
+  "height_px": 4000,
+  "optical_center_xy_zero_based": [
+    2999.5,
+    1999.5
+  ],
+  "wcs_header": {
+    "NAXIS": 2,
+    "NAXIS1": 6000,
+    "NAXIS2": 4000,
+    "CTYPE1": "RA---TAN",
+    "CTYPE2": "DEC--TAN",
+    "RADESYS": "ICRS",
+    "CUNIT1": "deg",
+    "CUNIT2": "deg",
+    "CRVAL1": 67.20016123355889,
+    "CRVAL2": 0.36043557686080696,
+    "CRPIX1": 3000.5,
+    "CRPIX2": 2000.5,
+    "CD1_1": 0.013697973084872642,
+    "CD1_2": -0.0036064951478270604,
+    "CD2_1": 0.0036064951478270604,
+    "CD2_2": 0.013697973084872642
+  },
+  "site": {
+    "latitude_deg": 35.0,
+    "longitude_deg_east": 0.0,
+    "height_m": 50.0
+  },
+  "clock_record": {
+    "schema_version": 1,
+    "session_id": "synthetic-wcs-session",
+    "clock": "elapsedRealtimeNanos",
+    "utc_scale": "UTC_POSIX",
+    "rate_bound_ppm": 30,
+    "anchors": [
+      {
+        "session_id": "synthetic-wcs-session",
+        "mono_before_ns": "999900000",
+        "mono_after_ns": "1000100000",
+        "utc_ns": "1735689600000000000",
+        "utc_uncertainty_ns": "1000000"
+      }
+    ]
+  },
+  "event": {
+    "session_id": "synthetic-wcs-session",
+    "mono_ns": "1000000000",
+    "event_uncertainty_ns": "1000000"
+  }
+}
