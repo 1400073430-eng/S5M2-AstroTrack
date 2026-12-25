@@ -40,3 +40,5 @@ E03-04: [分时观测与轨迹直径](docs/E03-04-results.md)。`python -m astro
 IBIS-SIM-01: [通用抽象执行需求](docs/IBIS-SIM-01-results.md)。`python -m astrotrack.actuator_demand`；54工况及24个像面行程需求，非真实机构参数。
 
 IBIS-SIM-02: [非理想误差敏感度](docs/IBIS-SIM-02-results.md)。`python -m astrotrack.nonideal`；228主工况，168通过60失败，组合误差不可用单项通过替代。
+
+IBIS-SIM-03: [多点计量与误差分离](docs/IBIS-SIM-03-results.md)。`python -m astrotrack.motion_metrology`；144数据集，288次分析，稳健估计显著降低离群点误差；观测空窗仍可能漏掉短脉冲。
