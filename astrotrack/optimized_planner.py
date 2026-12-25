@@ -20,10 +20,12 @@ def path(p,t,dec,focal,roll,seconds,method):
         return pose(p,motion(p,np.clip(t,-seconds/2,seconds/2),dec,focal,False,roll,pole_crossing=True))
     raise ValueError('unknown fit method')
 
-def evaluate(dec,focal,seconds,roi,*,method='midpoint_minimax',profile='low',sign=1,scan_ms=30,dt=.5,ntrain=7,ncheck=12,geometry_signs=None):
-    if not -90<=dec<=90 or not 14<=focal<=500 or not 1<=seconds<=120 or not 0<roi<=1 or not 0<=scan_ms<=100 or not 0<dt<=.5:raise ValueError('invalid domain')
+def evaluate(dec,focal,seconds,roi,*,method='midpoint_minimax',profile='low',sign=1,scan_ms=30,dt=.5,ntrain=7,ncheck=12,geometry_signs=None,error_profile=None):
+    if not -90<=dec<=90 or not 14<=focal<=500 or not 1<=seconds<=300 or not 0<roi<=1 or not 0<=scan_ms<=100 or not 0<dt<=.5:raise ValueError('invalid domain')
     if profile not in PROFILES or sign not in (-1,1):raise ValueError('invalid error scenario')
-    v=PROFILES[profile];p=roi_grid(focal,roi,ntrain);check=roi_grid(focal,roi,ncheck);n=len(check)
+    v=PROFILES[profile] if error_profile is None else dict(error_profile)
+    if set(v)!=set(PROFILES[profile]) or any(isinstance(x,bool) or not isinstance(x,(int,float)) or not math.isfinite(x) or x<0 for x in v.values()):raise ValueError('invalid error profile')
+    p=roi_grid(focal,roi,ntrain);check=roi_grid(focal,roi,ncheck);n=len(check)
     w,h,_=geometry(focal); corners=np.array([[-w/2,-h/2],[w/2,-h/2],[-w/2,h/2],[w/2,h/2]])
     points=np.concatenate((check,corners));half=seconds/2;scan=scan_ms/1000
     t=np.linspace(-half,half,2*int(np.ceil(half/dt))+1)
@@ -63,6 +65,8 @@ def evaluate(dec,focal,seconds,roi,*,method='midpoint_minimax',profile='low',sig
     # are in the nominal midpoint ROI; final sensor-edge retention is unknown.
     return dict(geometry_lower_px=lower,geometry_px=float(max(widths[0][:n])),pose_optics_px=float(max(widths[1][:n])),
       model_px=optical,timing_px=timing,execution_px=execution,joint_px=joint,direct_px=float(max(direct[:n])),corner_px=float(max(direct[n:])),
+      direct_median_px=float(np.median(direct[:n])),direct_p90_px=float(np.percentile(direct[:n],90)),
+      summed_median_px=float(np.median(total[:n])),summed_p90_px=float(np.percentile(total[:n],90)),
       radial_mm=float(max(np.linalg.norm(tr3,axis=1))*PIXEL_UM/1000),roll_deg=float(max(abs(np.degrees(a3)))),
       strict_pass=bool(optical<=BUDGET[0] and timing<=BUDGET[1] and execution<=BUDGET[2] and joint<=1),
       actual_camera_verified=False)
