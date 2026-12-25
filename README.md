@@ -36,3 +36,5 @@ E03-02: [多短曝及竞争运动模型](docs/E03-02-results.md)。`python -m as
 E03-03: [15+星点汇总](docs/E03-03-results.md)。`python -m astrotrack.trail_pool`（先生成E03-02结果）。48组对照、256颗新合成星；混合路径仍有误判，真实计量待验。
 
 E03-04: [分时观测与轨迹直径](docs/E03-04-results.md)。`python -m astrotrack.timed_metrology`；210组，200Hz仍有缺采样漏检，未验证真实台架。
+
+IBIS-SIM-01: [通用抽象执行需求](docs/IBIS-SIM-01-results.md)。`python -m astrotrack.actuator_demand`；54工况及24个像面行程需求，非真实机构参数。
