@@ -30,7 +30,8 @@ import java.util.concurrent.Executors;
 /** User-initiated local, foreground-only, no location coordinates or camera control. */
 public final class LiveActivity extends Activity implements SensorEventListener {
     private SensorManager sm; private Sensor rotation;
-    private TextView status; private EditText address,key; private Button connect,stop;
+    private TextView status; private EditText address,key; private Button connect,stop,calibrate;
+    private static final int CALIBRATION_REQUEST=301; private long calibratedAt=-1;
     private final Handler handler=new Handler(Looper.getMainLooper());
     private ExecutorService executor; private volatile boolean running=false;
     private volatile HttpURLConnection connection; private volatile int generation=0;
@@ -51,18 +52,25 @@ public final class LiveActivity extends Activity implements SensorEventListener 
         super.onCreate(b);
         sm=(SensorManager)getSystemService(SENSOR_SERVICE);rotation=sm.getDefaultSensor(Sensor.TYPE_ROTATION_VECTOR);
         LinearLayout root=new LinearLayout(this);root.setOrientation(LinearLayout.VERTICAL);root.setPadding(24,24,24,24);
-        TextView intro=new TextView(this);intro.setText("AstroTrack 实时联调 v0.3\n手机与电脑连同一个可信Wi-Fi，仅将姿态、时间发送给你输入的内网地址。局域网HTTP不加密，不使用公网，不传坐标，不控制相机。");
+        TextView intro=new TextView(this);intro.setText("AstroTrack 实时联调 v0.4\n手机与电脑连同一个可信Wi-Fi，仅将姿态、时间发送给你输入的内网地址。局域网HTTP不加密，不使用公网，不传坐标，不控制相机。");
         root.addView(intro);
         address=new EditText(this);address.setSingleLine();address.setHint("电脑IPv4，例如192.168.1.20");root.addView(address);
         key=new EditText(this);key.setSingleLine();key.setHint("电脑显示的16位配对码");root.addView(key);
-        connect=new Button(this);connect.setText("开始实时发送");root.addView(connect);
+        calibrate=new Button(this);calibrate.setText("1. 强制手机校准");root.addView(calibrate);
+        connect=new Button(this);connect.setText("2. 启动仿真跟踪");root.addView(connect);
         stop=new Button(this);stop.setText("断开");root.addView(stop);
         status=new TextView(this);root.addView(status);setContentView(root);
+        calibrate.setOnClickListener(v->{calibratedAt=-1;startActivityForResult(new android.content.Intent(this,CalibrationActivity.class),CALIBRATION_REQUEST);});
         connect.setOnClickListener(v->begin());stop.setOnClickListener(v->finishLink("手动断开"));
-        refresh(rotation==null?"没有姿态传感器":"未连接");
+        refresh(rotation==null?"没有姿态传感器":"未连接，请先校准");
     }
-    private void refresh(String s){status.setText(s);connect.setEnabled(!running&&rotation!=null);stop.setEnabled(running);address.setEnabled(!running);key.setEnabled(!running);}
+    private void refresh(String s){status.setText(s);connect.setEnabled(!running&&rotation!=null&&PhoneCalibrationGate.ready(calibratedAt,SystemClock.elapsedRealtimeNanos()));calibrate.setEnabled(!running);stop.setEnabled(running);address.setEnabled(!running);key.setEnabled(!running);}
+    @Override protected void onActivityResult(int request,int result,android.content.Intent data){
+        super.onActivityResult(request,result,data);
+        if(request==CALIBRATION_REQUEST){calibratedAt=result==RESULT_OK&&data!=null?data.getLongExtra("passed_mono_ns",-1):-1;refresh(PhoneCalibrationGate.ready(calibratedAt,SystemClock.elapsedRealtimeNanos())?"手机校准通过（仅仿真），请启动发送":"校准未通过，必须重新校准");}
+    }
     private void begin(){
+        if(!PhoneCalibrationGate.ready(calibratedAt,SystemClock.elapsedRealtimeNanos())){calibratedAt=-1;refresh("请先完成校准");return;}
         String host=address.getText().toString().trim(),token=key.getText().toString().trim();
         if(!localIp(host)||!token.matches("[0-9a-fA-F]{16}")){refresh("请输入电脑的私有IPv4地址及16位配对码");return;}
         synchronized(sampleLock){latest=null;}
@@ -120,6 +128,7 @@ public final class LiveActivity extends Activity implements SensorEventListener 
     }
     @Override public void onAccuracyChanged(Sensor s,int a){}
     private void finishLink(String message){
+        calibratedAt=-1;
         if(running){running=false;++generation;sm.unregisterListener(this);HttpURLConnection c=connection;if(c!=null)c.disconnect();
             if(executor!=null)executor.shutdownNow();getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);}
         refresh(message);

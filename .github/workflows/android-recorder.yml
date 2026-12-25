@@ -14,8 +14,6 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -23,10 +21,13 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: Bootstrap Android SDK
-        uses: android-actions/setup-android@v4.0.4
-        with:
-          packages: 'platforms;android-35 build-tools;35.0.0'
+      - name: Install Android SDK packages
+        run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - name: Exercise pure Java phone calibration gate
+        run: |
+          mkdir -p /tmp/astrotrack-calibration-test
+          javac -d /tmp/astrotrack-calibration-test android-recorder/app/src/main/java/org/astrotrack/recorder/PhoneCalibrationGate.java android-recorder/tests/PhoneCalibrationGateTest.java
+          java -cp /tmp/astrotrack-calibration-test org.astrotrack.recorder.PhoneCalibrationGateTest
       - name: Assemble debug APK
         working-directory: android-recorder
         run: gradle :app:assembleDebug --no-daemon
