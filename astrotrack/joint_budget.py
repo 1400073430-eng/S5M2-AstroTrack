@@ -4,7 +4,7 @@ Offline image coordinates only. No camera control or hardware model.
 import argparse,itertools,json
 from pathlib import Path
 import numpy as np
-from .model import OMEGA,basis,geometry
+from .model import OMEGA,PIXEL_UM,basis,geometry
 from .optimize import grid
 
 PROFILES={
@@ -90,7 +90,20 @@ def evaluate(dec,focal,duration,portrait,profile,dt=.1,geometry_signs=None):
     sums=np.sum([x[1] for x in b],axis=0)
     if np.any(joint_u>sums+1e-8):raise AssertionError('sample-bound triangle violated')
     maxes=np.array([max(x[1][:n]) for x in b])
-    return dict(dec=dec,focal=focal,duration_s=duration,portrait=portrait,profile=profile,dt_s=dt,
+    # Demand is the predicted timed image transform, not a device command.
+    # Peak values are measured from neutral image geometry (not prebias).
+    tr_mm=trd*PIXEL_UM/1000
+    roll_deg=np.degrees(ad)
+    demand=dict(demand_x_mm=float(np.max(abs(tr_mm[:,0]))),
+                demand_y_mm=float(np.max(abs(tr_mm[:,1]))),
+                demand_radial_mm=float(np.max(np.linalg.norm(tr_mm,axis=1))),
+                demand_roll_deg=float(np.max(abs(roll_deg))),
+                demand_x_span_mm=float(np.ptp(tr_mm[:,0])),
+                demand_y_span_mm=float(np.ptp(tr_mm[:,1])),
+                demand_roll_span_deg=float(np.ptp(roll_deg)),
+                demand_peak_speed_mm_s=float(np.max(np.linalg.norm(np.diff(tr_mm,axis=0)/np.diff(t)[:,None],axis=1))),
+                demand_peak_roll_speed_deg_s=float(np.max(abs(np.diff(roll_deg)/np.diff(t)))))
+    return dict(dec=dec,focal=focal,duration_s=duration,portrait=portrait,profile=profile,dt_s=dt,**demand,
         model_max_px=float(maxes[0]),timing_max_px=float(maxes[1]),execution_max_px=float(maxes[2]),
         joint_center_max_lower_px=float(max(joint_l[:n])),joint_center_max_upper_px=float(max(joint_u[:n])),
         sum_center_max_upper_px=float(max(sums[:n])),

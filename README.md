@@ -50,3 +50,5 @@ G1-SIM-01: [三项联合误差预算](docs/G1-SIM-01-results.md)。`python -m as
 PLAN-01: [离线曝光规划器 v0.1](docs/PLAN-01.md)。`python -m astrotrack.exposure_planner --dec 30 --focal 24`；支持预算、构图、候选曝光、天区采样及 JSON；40配置、560候选已验证。
 
 PLAN-02: [符号压力与跨极几何](docs/PLAN-02.md)。规划器新增 `--signed-uncertainty`；109个候选对照，9个临界候选被符号压力拒绝，仍仅离线初筛。
+
+PLAN-03: [14–500mm 曝光与行程需求](docs/PLAN-03.md)。规划器 v0.3 新增独立像面行程筛查，默认未知；98个去重工况、95单测，真实机构未验证。

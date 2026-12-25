@@ -1,6 +1,6 @@
 import unittest
 from unittest.mock import patch
-from astrotrack.exposure_planner import plan,DEFAULT_BUDGET,METRICS
+from astrotrack.exposure_planner import plan,DEFAULT_BUDGET,METRICS,DEMAND_KEYS
 
 class PlannerTests(unittest.TestCase):
     def test_reference_75(self):
@@ -25,7 +25,7 @@ class PlannerTests(unittest.TestCase):
         self.assertEqual(a['tested_declinations_deg'],[89,90])
     def test_nonmonotonic_candidate_search(self):
         def fake(dec,focal,sec,portrait,profile,dt):
-            return {v:(.6 if k=='model' and sec==10 else 0.) for k,v in METRICS.items()}
+            return {v:(.6 if k=='model' and sec==10 else 0.) for k,v in METRICS.items()} | {'demand_'+k:0. for k in DEMAND_KEYS}
         with patch('astrotrack.exposure_planner.evaluate',side_effect=fake):
             a=plan(0,24,durations=[20,10,5,10])
         self.assertEqual(a['strict_passing_candidates_s'],[5.,20.])
