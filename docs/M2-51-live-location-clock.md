@@ -18,3 +18,8 @@ CI执行原有12组纯Java校准门禁、Python/Node合成接口测试及Android
 - [Android SystemClock](https://developer.android.com/reference/android/os/SystemClock)
 - [Foreground service types](https://developer.android.com/develop/background-work/services/fgs/service-types)
 - [Foreground service startup](https://developer.android.com/develop/background-work/services/fgs/launch)
+
+## v0.5 手机实测与仿真
+- 用户确认锁屏。独立60.077s连续窗口，310/310次轮询在线、0错误，288个新包、0序号缺口/复位。273个观察到的不同包全部有GPS、海拔、系统/GNSS/网络时间。水平精度中位10.301m、P95 10.664m；定位年龄P95 1031.727ms。相对时钟夹窗半宽中位16.995ms、P95 101.960ms、最大243.520ms，锁屏时长尾突出，不能作为相机曝光边缘证书。
+- 使用真实手机定位和GNSS时间驱动M31理想针孔模型，手机本身指向地平线以下，无相机安装外参，因此保持拒绝实际相机指向。每组17×13网格，30个曝光采样，最小二乘刚体平移/旋转对齐；输出最大空间/时间残差，不代表真实PSF、硬件行程或曝光接受。50mm/60s全幅3.362px、APS-C 1.500px；50mm/300s全幅17.442px、APS-C 7.905px；200mm/80s 1.163/0.529px；500mm/30s 0.174/0.079px（无实机行程/时序验证）。
+- [匿名汇总](../results/M2-51-screen-off-sim.json)，[可重复本机脚本](../live-lan/live-star-sim.js)。本机脚本只读当前状态，输出派生数据，勿将精确时空输入或原始姿态发布。锁屏发送测试通过，后续需优化时钟长尾、真实曝光见证及真实S52外参/执行能力。

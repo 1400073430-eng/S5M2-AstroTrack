@@ -1,0 +1,191 @@
+{
+  "scope": "real phone+Windows authorized LAN; user-confirmed lockscreen; no coordinates, raw pose, IP, token or absolute UTC stored",
+  "screen_off": {
+    "elapsed_s": 60.0774733,
+    "polls": 310,
+    "online": 310,
+    "errors": 0,
+    "distinct_count": 273,
+    "new_packets": 288,
+    "count_resets": 0,
+    "first_gaps": 0,
+    "last_gaps": 0,
+    "v05": 273,
+    "gps": 273,
+    "alt": 273,
+    "wall": 273,
+    "gnss": 273,
+    "network": 273,
+    "accuracy_m": {
+      "min": 9.935046195983887,
+      "median": 10.300957679748535,
+      "p95": 10.664446830749512,
+      "max": 10.75307559967041
+    },
+    "location_age_ms": {
+      "min": 57.690878,
+      "median": 578.90534,
+      "p95": 1031.726681,
+      "max": 1196.2209850000002
+    },
+    "gnss_wall_diff_ms": {
+      "min": -65.015391,
+      "median": -63.944167,
+      "p95": -62.741927,
+      "max": -47.306978
+    },
+    "network_wall_diff_ms": {
+      "min": -55.593021,
+      "median": -54.55638,
+      "p95": -53.684401,
+      "max": -52.80401
+    },
+    "half_ms": {
+      "min": 4.3110415,
+      "median": 16.9948885,
+      "p95": 101.960379,
+      "max": 243.5198595
+    },
+    "callback_ms": {
+      "min": 1.253842,
+      "median": 2.822434,
+      "p95": 3.569308,
+      "max": 9.205312
+    },
+    "age_ms": {
+      "min": 6.642914,
+      "median": 16.669423,
+      "p95": 26.230051,
+      "max": 50.471029
+    }
+  },
+  "simulation": {
+    "target": "M31",
+    "target_above_horizon": true,
+    "phone_pointing_above_horizon": false,
+    "phone_not_camera_axis": true,
+    "model": "synthetic pinhole solar-system approximation, J2000, GNSS UTC approx UT1, full and APS-C L2 rigid fit per time step, no lens distortion, no hardware motion validation",
+    "rows": [
+      {
+        "focal_mm": 24,
+        "exposure_s": 300,
+        "crop": 1,
+        "camera_center_untracked_px": 65.777,
+        "rigid_fit_max_residual_px": 35.762,
+        "rigid_fit_max_median_px": 7.752,
+        "ideal_shift_demand_mm": 0.4369,
+        "ideal_roll_deg": 0.826
+      },
+      {
+        "focal_mm": 24,
+        "exposure_s": 300,
+        "crop": 0.6666666666666666,
+        "camera_center_untracked_px": 65.777,
+        "rigid_fit_max_residual_px": 15.992,
+        "rigid_fit_max_median_px": 3.446,
+        "ideal_shift_demand_mm": 0.4134,
+        "ideal_roll_deg": 0.826
+      },
+      {
+        "focal_mm": 50,
+        "exposure_s": 60,
+        "crop": 1,
+        "camera_center_untracked_px": 27.405,
+        "rigid_fit_max_residual_px": 3.362,
+        "rigid_fit_max_median_px": 0.737,
+        "ideal_shift_demand_mm": 0.1685,
+        "ideal_roll_deg": 0.1653
+      },
+      {
+        "focal_mm": 50,
+        "exposure_s": 60,
+        "crop": 0.6666666666666666,
+        "camera_center_untracked_px": 27.405,
+        "rigid_fit_max_residual_px": 1.5,
+        "rigid_fit_max_median_px": 0.328,
+        "ideal_shift_demand_mm": 0.1662,
+        "ideal_roll_deg": 0.1653
+      },
+      {
+        "focal_mm": 50,
+        "exposure_s": 300,
+        "crop": 1,
+        "camera_center_untracked_px": 137.034,
+        "rigid_fit_max_residual_px": 17.442,
+        "rigid_fit_max_median_px": 3.725,
+        "ideal_shift_demand_mm": 0.8424,
+        "ideal_roll_deg": 0.826
+      },
+      {
+        "focal_mm": 50,
+        "exposure_s": 300,
+        "crop": 0.6666666666666666,
+        "camera_center_untracked_px": 137.034,
+        "rigid_fit_max_residual_px": 7.905,
+        "rigid_fit_max_median_px": 1.673,
+        "ideal_shift_demand_mm": 0.8312,
+        "ideal_roll_deg": 0.826
+      },
+      {
+        "focal_mm": 100,
+        "exposure_s": 170,
+        "crop": 1,
+        "camera_center_untracked_px": 155.297,
+        "rigid_fit_max_residual_px": 4.958,
+        "rigid_fit_max_median_px": 1.061,
+        "ideal_shift_demand_mm": 0.9375,
+        "ideal_roll_deg": 0.4682
+      },
+      {
+        "focal_mm": 100,
+        "exposure_s": 170,
+        "crop": 0.6666666666666666,
+        "camera_center_untracked_px": 155.297,
+        "rigid_fit_max_residual_px": 2.257,
+        "rigid_fit_max_median_px": 0.474,
+        "ideal_shift_demand_mm": 0.9343,
+        "ideal_roll_deg": 0.4682
+      },
+      {
+        "focal_mm": 200,
+        "exposure_s": 80,
+        "crop": 1,
+        "camera_center_untracked_px": 146.159,
+        "rigid_fit_max_residual_px": 1.163,
+        "rigid_fit_max_median_px": 0.25,
+        "ideal_shift_demand_mm": 0.8783,
+        "ideal_roll_deg": 0.2204
+      },
+      {
+        "focal_mm": 200,
+        "exposure_s": 80,
+        "crop": 0.6666666666666666,
+        "camera_center_untracked_px": 146.159,
+        "rigid_fit_max_residual_px": 0.529,
+        "rigid_fit_max_median_px": 0.112,
+        "ideal_shift_demand_mm": 0.8776,
+        "ideal_roll_deg": 0.2204
+      },
+      {
+        "focal_mm": 500,
+        "exposure_s": 30,
+        "crop": 1,
+        "camera_center_untracked_px": 137.023,
+        "rigid_fit_max_residual_px": 0.174,
+        "rigid_fit_max_median_px": 0.037,
+        "ideal_shift_demand_mm": 0.8223,
+        "ideal_roll_deg": 0.0827
+      },
+      {
+        "focal_mm": 500,
+        "exposure_s": 30,
+        "crop": 0.6666666666666666,
+        "camera_center_untracked_px": 137.023,
+        "rigid_fit_max_residual_px": 0.079,
+        "rigid_fit_max_median_px": 0.017,
+        "ideal_shift_demand_mm": 0.8222,
+        "ideal_roll_deg": 0.0827
+      }
+    ]
+  }
+}
