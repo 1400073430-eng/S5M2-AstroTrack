@@ -29,8 +29,16 @@ def read_raw(path,bin_factor=5):
         mosaic=raw.raw_image_visible
         pattern=raw.raw_colors_visible[:2,:2].copy()
         img,mapping=green_preview(mosaic,pattern,raw.color_desc,raw.black_level_per_channel,bin_factor)
+        sz=raw.sizes
+        full=[int(sz.raw_width),int(sz.raw_height)]
+        margin=[int(sz.left_margin),int(sz.top_margin)]
+        if raw.raw_image.shape!=(full[1],full[0]) or margin[0]+mosaic.shape[1]>full[0] or margin[1]+mosaic.shape[0]>full[1]:
+            raise ValueError('inconsistent LibRaw sensor extent')
+        mapping.update(raw_full_wh=full,raw_visible_origin_full_xy=margin,
+            raw_xy_origin_full=[mapping['raw_xy_origin'][0]+margin[0],mapping['raw_xy_origin'][1]+margin[1]],
+            axis_layout='raw_x_right_y_down',orientation_applied=False)
         info=dict(file=Path(path).name,sha256=hashlib.sha256(Path(path).read_bytes()).hexdigest(),
-            raw_visible_wh=[mosaic.shape[1],mosaic.shape[0]],raw_dtype=str(mosaic.dtype),
+            raw_visible_wh=[mosaic.shape[1],mosaic.shape[0]],libraw_flip_not_applied=int(sz.flip),raw_dtype=str(mosaic.dtype),
             raw_min=int(mosaic.min()),raw_max=int(mosaic.max()),white_level=int(raw.white_level),
             black_levels=list(map(int,raw.black_level_per_channel)),color_desc=raw.color_desc.decode('ascii'),
             visible_pattern=pattern.tolist(),preview_wh=[img.shape[1],img.shape[0]],mapping=mapping,

@@ -1,0 +1,1646 @@
+{
+  "raw": [
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 1,
+      "info": {
+        "file": "S5M2-12bit.RW2",
+        "sha256": "7480e44ed8557b71b1618e2d91c0f3eea58b60cb5a9196d2a1a552cfa509a1d2",
+        "raw_visible_wh": [
+          6008,
+          4008
+        ],
+        "libraw_flip_not_applied": 0,
+        "raw_dtype": "uint16",
+        "raw_min": 514,
+        "raw_max": 16383,
+        "white_level": 16319,
+        "black_levels": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "color_desc": "RGBG",
+        "visible_pattern": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "preview_wh": [
+          3004,
+          2004
+        ],
+        "mapping": {
+          "raw_crop_wh": [
+            6008,
+            4008
+          ],
+          "raw_xy_step": 2,
+          "raw_xy_origin": [
+            0.5,
+            0.5
+          ],
+          "green_sites": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              3
+            ]
+          ],
+          "raw_full_wh": [
+            6008,
+            4008
+          ],
+          "raw_visible_origin_full_xy": [
+            0,
+            0
+          ],
+          "raw_xy_origin_full": [
+            0.5,
+            0.5
+          ],
+          "axis_layout": "raw_x_right_y_down",
+          "orientation_applied": false
+        },
+        "preview_min": 17.5,
+        "preview_max": 15871.0,
+        "preview_sha256": "8c90567d6494c0777a066d1cd65b5eeb4cd7809f0762c73035d7c6e120ee74cc",
+        "rawpy_version": "0.28.0",
+        "libraw_version": [
+          0,
+          22,
+          2
+        ],
+        "model_verification": "public sample catalog only",
+        "sky_wcs": null
+      },
+      "roundtrip_px": 0.0
+    },
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 2,
+      "info": {
+        "file": "S5M2-12bit.RW2",
+        "sha256": "7480e44ed8557b71b1618e2d91c0f3eea58b60cb5a9196d2a1a552cfa509a1d2",
+        "raw_visible_wh": [
+          6008,
+          4008
+        ],
+        "libraw_flip_not_applied": 0,
+        "raw_dtype": "uint16",
+        "raw_min": 514,
+        "raw_max": 16383,
+        "white_level": 16319,
+        "black_levels": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "color_desc": "RGBG",
+        "visible_pattern": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "preview_wh": [
+          1502,
+          1002
+        ],
+        "mapping": {
+          "raw_crop_wh": [
+            6008,
+            4008
+          ],
+          "raw_xy_step": 4,
+          "raw_xy_origin": [
+            1.5,
+            1.5
+          ],
+          "green_sites": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              3
+            ]
+          ],
+          "raw_full_wh": [
+            6008,
+            4008
+          ],
+          "raw_visible_origin_full_xy": [
+            0,
+            0
+          ],
+          "raw_xy_origin_full": [
+            1.5,
+            1.5
+          ],
+          "axis_layout": "raw_x_right_y_down",
+          "orientation_applied": false
+        },
+        "preview_min": 21.625,
+        "preview_max": 15871.0,
+        "preview_sha256": "4d37849512bb3f1f552c0078c06991c5361ff8adde1739a6cc366f4ac20618c5",
+        "rawpy_version": "0.28.0",
+        "libraw_version": [
+          0,
+          22,
+          2
+        ],
+        "model_verification": "public sample catalog only",
+        "sky_wcs": null
+      },
+      "roundtrip_px": 0.0
+    },
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 5,
+      "info": {
+        "file": "S5M2-12bit.RW2",
+        "sha256": "7480e44ed8557b71b1618e2d91c0f3eea58b60cb5a9196d2a1a552cfa509a1d2",
+        "raw_visible_wh": [
+          6008,
+          4008
+        ],
+        "libraw_flip_not_applied": 0,
+        "raw_dtype": "uint16",
+        "raw_min": 514,
+        "raw_max": 16383,
+        "white_level": 16319,
+        "black_levels": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "color_desc": "RGBG",
+        "visible_pattern": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "preview_wh": [
+          600,
+          400
+        ],
+        "mapping": {
+          "raw_crop_wh": [
+            6000,
+            4000
+          ],
+          "raw_xy_step": 10,
+          "raw_xy_origin": [
+            4.5,
+            4.5
+          ],
+          "green_sites": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              3
+            ]
+          ],
+          "raw_full_wh": [
+            6008,
+            4008
+          ],
+          "raw_visible_origin_full_xy": [
+            0,
+            0
+          ],
+          "raw_xy_origin_full": [
+            4.5,
+            4.5
+          ],
+          "axis_layout": "raw_x_right_y_down",
+          "orientation_applied": false
+        },
+        "preview_min": 25.68000030517578,
+        "preview_max": 15871.0,
+        "preview_sha256": "49725c4daae1e5ddff6eab80dcd2b01c845b04d82cbfe9984ca00e2cc129c32d",
+        "rawpy_version": "0.28.0",
+        "libraw_version": [
+          0,
+          22,
+          2
+        ],
+        "model_verification": "public sample catalog only",
+        "sky_wcs": null
+      },
+      "roundtrip_px": 0.0
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 1,
+      "info": {
+        "file": "S5M2-14bit.RW2",
+        "sha256": "53a171521a7f9af6910b4ab61c5a4a42de0cceb24166e15b07eee1e00675028f",
+        "raw_visible_wh": [
+          6008,
+          4008
+        ],
+        "libraw_flip_not_applied": 0,
+        "raw_dtype": "uint16",
+        "raw_min": 513,
+        "raw_max": 16383,
+        "white_level": 16319,
+        "black_levels": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "color_desc": "RGBG",
+        "visible_pattern": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "preview_wh": [
+          3004,
+          2004
+        ],
+        "mapping": {
+          "raw_crop_wh": [
+            6008,
+            4008
+          ],
+          "raw_xy_step": 2,
+          "raw_xy_origin": [
+            0.5,
+            0.5
+          ],
+          "green_sites": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              3
+            ]
+          ],
+          "raw_full_wh": [
+            6008,
+            4008
+          ],
+          "raw_visible_origin_full_xy": [
+            0,
+            0
+          ],
+          "raw_xy_origin_full": [
+            0.5,
+            0.5
+          ],
+          "axis_layout": "raw_x_right_y_down",
+          "orientation_applied": false
+        },
+        "preview_min": 21.5,
+        "preview_max": 15871.0,
+        "preview_sha256": "f0fd09fadf3e9bb4345eba70b406459073d2a645096472bb08db5bac8a2923cb",
+        "rawpy_version": "0.28.0",
+        "libraw_version": [
+          0,
+          22,
+          2
+        ],
+        "model_verification": "public sample catalog only",
+        "sky_wcs": null
+      },
+      "roundtrip_px": 0.0
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 2,
+      "info": {
+        "file": "S5M2-14bit.RW2",
+        "sha256": "53a171521a7f9af6910b4ab61c5a4a42de0cceb24166e15b07eee1e00675028f",
+        "raw_visible_wh": [
+          6008,
+          4008
+        ],
+        "libraw_flip_not_applied": 0,
+        "raw_dtype": "uint16",
+        "raw_min": 513,
+        "raw_max": 16383,
+        "white_level": 16319,
+        "black_levels": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "color_desc": "RGBG",
+        "visible_pattern": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "preview_wh": [
+          1502,
+          1002
+        ],
+        "mapping": {
+          "raw_crop_wh": [
+            6008,
+            4008
+          ],
+          "raw_xy_step": 4,
+          "raw_xy_origin": [
+            1.5,
+            1.5
+          ],
+          "green_sites": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              3
+            ]
+          ],
+          "raw_full_wh": [
+            6008,
+            4008
+          ],
+          "raw_visible_origin_full_xy": [
+            0,
+            0
+          ],
+          "raw_xy_origin_full": [
+            1.5,
+            1.5
+          ],
+          "axis_layout": "raw_x_right_y_down",
+          "orientation_applied": false
+        },
+        "preview_min": 25.125,
+        "preview_max": 15871.0,
+        "preview_sha256": "d032156081b0eef6f0119cbe50eeda17e5f8cce73cf9d7f1b2c2ebdb55c7522a",
+        "rawpy_version": "0.28.0",
+        "libraw_version": [
+          0,
+          22,
+          2
+        ],
+        "model_verification": "public sample catalog only",
+        "sky_wcs": null
+      },
+      "roundtrip_px": 0.0
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 5,
+      "info": {
+        "file": "S5M2-14bit.RW2",
+        "sha256": "53a171521a7f9af6910b4ab61c5a4a42de0cceb24166e15b07eee1e00675028f",
+        "raw_visible_wh": [
+          6008,
+          4008
+        ],
+        "libraw_flip_not_applied": 0,
+        "raw_dtype": "uint16",
+        "raw_min": 513,
+        "raw_max": 16383,
+        "white_level": 16319,
+        "black_levels": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "color_desc": "RGBG",
+        "visible_pattern": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "preview_wh": [
+          600,
+          400
+        ],
+        "mapping": {
+          "raw_crop_wh": [
+            6000,
+            4000
+          ],
+          "raw_xy_step": 10,
+          "raw_xy_origin": [
+            4.5,
+            4.5
+          ],
+          "green_sites": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              3
+            ]
+          ],
+          "raw_full_wh": [
+            6008,
+            4008
+          ],
+          "raw_visible_origin_full_xy": [
+            0,
+            0
+          ],
+          "raw_xy_origin_full": [
+            4.5,
+            4.5
+          ],
+          "axis_layout": "raw_x_right_y_down",
+          "orientation_applied": false
+        },
+        "preview_min": 28.280000686645508,
+        "preview_max": 15871.0,
+        "preview_sha256": "1524f6ce037e336f21f2f3595dd9a98f9bbc5e9b3c8250af603b8c4e4ba2a731",
+        "rawpy_version": "0.28.0",
+        "libraw_version": [
+          0,
+          22,
+          2
+        ],
+        "model_verification": "public sample catalog only",
+        "sky_wcs": null
+      },
+      "roundtrip_px": 0.0
+    }
+  ],
+  "wcs": [
+    {
+      "file": "dss-0.fits",
+      "method": "raw-baseline",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 3.882702418370861e-10,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "raw-baseline",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 3.8827068000184546e-10,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "raw-baseline",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 7.765404836741722e-10,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "raw-baseline",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 7.765413600036909e-10,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "raw-baseline",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.165467874544544e-11,
+      "max_inverse_full_px": 1.941723104580675e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "raw-baseline",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.165467874544544e-11,
+      "max_inverse_full_px": 1.941723104580675e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "raw-multi",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 9.758387435772537e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "raw-multi",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 9.758386807043123e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "raw-multi",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 1.9516774871545074e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "raw-multi",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 1.9516773614086247e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "raw-multi",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 5.107656294661707e-11,
+      "max_inverse_full_px": 4.879057811136306e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "raw-multi",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 5.107656294661707e-11,
+      "max_inverse_full_px": 4.879057811136306e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-baseline",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 8.05670864881595e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-baseline",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 8.05670864881595e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-baseline",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 1.61134172976319e-07,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-baseline",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 1.61134172976319e-07,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-baseline",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 1.1685237338867348e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-baseline",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 1.1685237338867348e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-multi",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 3.044958958288173e-07,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-multi",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 3.0449589496421084e-07,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-multi",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 2.647727492172479e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-multi",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.5762492919854488e-11,
+      "max_inverse_full_px": 2.6477266323313726e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-multi",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 6.297498269297763e-11,
+      "max_inverse_full_px": 6.6171731788291845e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-0.fits",
+      "method": "prep-multi",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 6.297498269297763e-11,
+      "max_inverse_full_px": 6.6171731788291845e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-baseline",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.311852226797286e-11,
+      "max_inverse_full_px": 3.5198510081930402e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-baseline",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.311852226797286e-11,
+      "max_inverse_full_px": 3.5198521445675164e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-baseline",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.311852226797286e-11,
+      "max_inverse_full_px": 7.0397020163860805e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-baseline",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.311852226797286e-11,
+      "max_inverse_full_px": 7.0397022530539e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-baseline",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.311852226797286e-11,
+      "max_inverse_full_px": 1.7599703090148837e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-baseline",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.311852226797286e-11,
+      "max_inverse_full_px": 1.7599702871340364e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-multi",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.684008705874273e-11,
+      "max_inverse_full_px": 1.4339745084338615e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-multi",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.684008705874273e-11,
+      "max_inverse_full_px": 1.4339736300535415e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-multi",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.684008705874273e-11,
+      "max_inverse_full_px": 2.867949016867723e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-multi",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.684008705874273e-11,
+      "max_inverse_full_px": 2.867950773628387e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-multi",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.8396274555924526e-10,
+      "max_inverse_full_px": 7.169749630789741e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "raw-multi",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.8396274555924526e-10,
+      "max_inverse_full_px": 7.169748005705256e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-baseline",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.333214873089227e-11,
+      "max_inverse_full_px": 4.341952623558411e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-baseline",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.333214873089227e-11,
+      "max_inverse_full_px": 4.341952689507438e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-baseline",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.333214873089227e-11,
+      "max_inverse_full_px": 8.683905247116821e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-baseline",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.333214873089227e-11,
+      "max_inverse_full_px": 8.683905379014876e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-baseline",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.333214873089227e-11,
+      "max_inverse_full_px": 2.1709918449817403e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-baseline",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.333214873089227e-11,
+      "max_inverse_full_px": 2.170991966521241e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-multi",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.290129010938708e-11,
+      "max_inverse_full_px": 2.772083567548698e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-multi",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.290129010938708e-11,
+      "max_inverse_full_px": 2.7720824792096956e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-multi",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.290129010938708e-11,
+      "max_inverse_full_px": 5.544167135097396e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-multi",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 9.290129010938708e-11,
+      "max_inverse_full_px": 5.5441683346369596e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-multi",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.7217893219639178e-10,
+      "max_inverse_full_px": 1.3860759140356346e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-1.fits",
+      "method": "prep-multi",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.7217893219639178e-10,
+      "max_inverse_full_px": 1.3860759851309155e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-baseline",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5158144397796684e-10,
+      "max_inverse_full_px": 3.45095030938652e-07,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-baseline",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5158144397796684e-10,
+      "max_inverse_full_px": 3.45095030938652e-07,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-baseline",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5158144397796684e-10,
+      "max_inverse_full_px": 2.8902854279402107e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-baseline",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5158144397796684e-10,
+      "max_inverse_full_px": 2.8902854279402107e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-baseline",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5158144397796684e-10,
+      "max_inverse_full_px": 7.2249800118383885e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-baseline",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5158144397796684e-10,
+      "max_inverse_full_px": 7.2249800118383885e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-multi",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5246318277334356e-10,
+      "max_inverse_full_px": 2.0126736050216408e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-multi",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5246318277334356e-10,
+      "max_inverse_full_px": 2.0126734235108417e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-multi",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5246318277334356e-10,
+      "max_inverse_full_px": 4.0253472100432815e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-multi",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5246318277334356e-10,
+      "max_inverse_full_px": 4.0253472100432815e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-multi",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5246318277334356e-10,
+      "max_inverse_full_px": 1.006138043924049e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "raw-multi",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.5246318277334356e-10,
+      "max_inverse_full_px": 1.006138043924049e-08,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-baseline",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.4362572955777893e-10,
+      "max_inverse_full_px": 2.9858220408978535e-07,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-baseline",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.4362572955777893e-10,
+      "max_inverse_full_px": 2.985822041628417e-07,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-baseline",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.4362572955777893e-10,
+      "max_inverse_full_px": 2.388295598167212e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-baseline",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.4362572955777893e-10,
+      "max_inverse_full_px": 2.388295598167212e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-baseline",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.4362572955777893e-10,
+      "max_inverse_full_px": 5.971305417762305e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-baseline",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.4362572955777893e-10,
+      "max_inverse_full_px": 5.971305417762305e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-multi",
+      "step": 2,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.4900624991441654e-10,
+      "max_inverse_full_px": 2.0703478420420706e-07,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-multi",
+      "step": 2,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.4900624991441654e-10,
+      "max_inverse_full_px": 2.0703478281966487e-07,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-multi",
+      "step": 4,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.4900624991441654e-10,
+      "max_inverse_full_px": 1.5350790666922528e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-multi",
+      "step": 4,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 1.4900624991441654e-10,
+      "max_inverse_full_px": 1.535079859647847e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-multi",
+      "step": 10,
+      "margin": [
+        0,
+        0
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.792431522681606e-10,
+      "max_inverse_full_px": 3.835660418980791e-09,
+      "max_affine_roundtrip_px": 0.0
+    },
+    {
+      "file": "dss-2.fits",
+      "method": "prep-multi",
+      "step": 10,
+      "margin": [
+        16,
+        6
+      ],
+      "points": 63,
+      "max_forward_arcsec": 2.792431522681606e-10,
+      "max_inverse_full_px": 3.835660418980791e-09,
+      "max_affine_roundtrip_px": 0.0
+    }
+  ],
+  "pose": [
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 1,
+      "focal_mm": 24,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 1.5023800416134678e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 1,
+      "focal_mm": 100,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 4.888561291544799e-13,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 1,
+      "focal_mm": 500,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 2.27095696357918e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 2,
+      "focal_mm": 24,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 1.5023800416134678e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 2,
+      "focal_mm": 100,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 4.888561291544799e-13,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 2,
+      "focal_mm": 500,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 2.27095696357918e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 5,
+      "focal_mm": 24,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 1.5023800416134678e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 5,
+      "focal_mm": 100,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 4.888561291544799e-13,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-12bit.RW2",
+      "bin": 5,
+      "focal_mm": 500,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 2.27095696357918e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 1,
+      "focal_mm": 24,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 1.5023800416134678e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 1,
+      "focal_mm": 100,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 4.888561291544799e-13,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 1,
+      "focal_mm": 500,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 2.27095696357918e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 2,
+      "focal_mm": 24,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 1.5023800416134678e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 2,
+      "focal_mm": 100,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 4.888561291544799e-13,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 2,
+      "focal_mm": 500,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 2.27095696357918e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 5,
+      "focal_mm": 24,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 1.5023800416134678e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 5,
+      "focal_mm": 100,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 4.888561291544799e-13,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    },
+    {
+      "file": "S5M2-14bit.RW2",
+      "bin": 5,
+      "focal_mm": 500,
+      "status": "pose_candidate",
+      "reason": null,
+      "center_error_deg": 2.27095696357918e-11,
+      "certificate_status": "missing",
+      "actual_camera_verified": false
+    }
+  ]
+}
