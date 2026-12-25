@@ -30,3 +30,5 @@ M1-04: [三帧预拍一致性](docs/M1-04-results.md)。`python -m astrotrack.th
 M1-05: [有限重拍与持续漂移反例](docs/M1-05-results.md)。`python -m astrotrack.retry`。600普通工况+48压力工况；重拍新增2个误通过，持续漂移会骗过三帧一致性门禁，暂不自动重拍。
 
 E03-01: [拖影测量合成校准](docs/E03-01-results.md)。`python -m astrotrack.trail`。928次测量，1/1.5px误判率6.25%/16.41%，真实测量门禁未通过。
+
+E03-02: [多短曝及竞争运动模型](docs/E03-02-results.md)。`python -m astrotrack.trail_compare`；非匀速检出提升，但1.5px组全数不确定，测量门禁仍未通过。
