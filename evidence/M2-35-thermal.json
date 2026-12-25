@@ -1,0 +1,700 @@
+{
+  "status": "illustrative_not_calibrated_no_hardware_pass",
+  "parameters": {
+    "C_J_K": [
+      8,
+      25,
+      100
+    ],
+    "K_W_K": [
+      0.12,
+      0.1,
+      0.18
+    ],
+    "body_to_air_W_K": {
+      "passive": 0.15,
+      "active": 0.5
+    },
+    "heat_split": [
+      0.8,
+      0,
+      0.2
+    ],
+    "pitch_um": 5.933,
+    "budget_um": 2.0765499999999997
+  },
+  "results": [
+    {
+      "fan": "passive",
+      "power_W": 0.25,
+      "mode": "continuous",
+      "times": {
+        "300": {
+          "coil": 1.3828603118091978,
+          "sensor": 0.6485103949763433,
+          "body": 0.3943834360255041,
+          "energy_Wh": 0.020833333333333332,
+          "energy_balance_J": 0
+        },
+        "1800": {
+          "coil": 2.5475649165981116,
+          "sensor": 1.8432444873214444,
+          "body": 1.4172679108236472,
+          "energy_Wh": 0.125,
+          "energy_balance_J": 4.831690603168681e-13
+        },
+        "3600": {
+          "coil": 2.789673835559962,
+          "sensor": 2.0910614643598087,
+          "body": 1.6314689780748848,
+          "energy_Wh": 0.25,
+          "energy_balance_J": -1.4210854715202004e-12
+        },
+        "7200": {
+          "coil": 2.8286649669703756,
+          "sensor": 2.1309718664842205,
+          "body": 1.6659656087980041,
+          "energy_Wh": 0.5,
+          "energy_balance_J": -1.6768808563938364e-12
+        }
+      },
+      "dt_check_C": 0.00020931439654381379,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          1.3436844471951719,
+          1.2349259640656678,
+          1.1591740366291732
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.0106220390552303,
+          1.0571012165506357,
+          1.1016211046641746
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 0.23838403564557353,
+        "first_300s_assumed_coil_drift_px": 0.11653971951872559,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 0.7341095620186069,
+        "additional_battery_fraction_16Wh": 0.03125,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          1.1520618691257982,
+          1.28109888902054
+        ]
+      }
+    },
+    {
+      "fan": "passive",
+      "power_W": 0.25,
+      "mode": "exposure",
+      "times": {
+        "300": {
+          "coil": 1.3828603118091978,
+          "sensor": 0.6485103949763433,
+          "body": 0.3943834360255041,
+          "energy_Wh": 0.020833333333333332,
+          "energy_balance_J": 0
+        },
+        "1800": {
+          "coil": 2.473833742509693,
+          "sensor": 1.7670206362787817,
+          "body": 1.3550776168270258,
+          "energy_Wh": 0.11979166666666667,
+          "energy_balance_J": -3.694822225952521e-13
+        },
+        "3600": {
+          "coil": 2.686584466797818,
+          "sensor": 1.987093125121604,
+          "body": 1.5513823885525266,
+          "energy_Wh": 0.23854166666666668,
+          "energy_balance_J": 1.9895196601282805e-13
+        },
+        "7200": {
+          "coil": 2.744382394735251,
+          "sensor": 2.044161924528713,
+          "body": 1.5931545465953332,
+          "energy_Wh": 0.47708333333333336,
+          "energy_balance_J": 4.888534022029489e-12
+        }
+      },
+      "dt_check_C": 0.00020931439654381379,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          1.327610905024645,
+          1.2243560234851907,
+          1.1522199898563836
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.01014652508189,
+          1.0545985073678965,
+          1.0972511204597484
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 0.2312811726559288,
+        "first_300s_assumed_coil_drift_px": 0.11653971951872559,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 0.7566547591850162,
+        "additional_battery_fraction_16Wh": 0.029817708333333335,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          1.1472564562286351,
+          1.2717621433753956
+        ]
+      }
+    },
+    {
+      "fan": "passive",
+      "power_W": 0.75,
+      "mode": "continuous",
+      "times": {
+        "300": {
+          "coil": 4.148580935427594,
+          "sensor": 1.9455311849290313,
+          "body": 1.1831503080765127,
+          "energy_Wh": 0.0625,
+          "energy_balance_J": -5.684341886080802e-14
+        },
+        "1800": {
+          "coil": 7.642694749794343,
+          "sensor": 5.52973346196434,
+          "body": 4.251803732470952,
+          "energy_Wh": 0.375,
+          "energy_balance_J": -1.8189894035458565e-12
+        },
+        "3600": {
+          "coil": 8.369021506679887,
+          "sensor": 6.273184393079427,
+          "body": 4.894406934224658,
+          "energy_Wh": 0.75,
+          "energy_balance_J": -5.343281372915953e-12
+        },
+        "7200": {
+          "coil": 8.48599490091114,
+          "sensor": 6.392915599452667,
+          "body": 4.997896826394023,
+          "energy_Wh": 1.5,
+          "energy_balance_J": -3.6834535421803594e-11
+        }
+      },
+      "dt_check_C": 0.0006279431896327736,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          2.4260060022754404,
+          1.8833141309340589,
+          1.5575641246110674
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.0393754300686393,
+          1.2006902454284492,
+          1.3427631385704963
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 0.7151521069367217,
+        "first_300s_assumed_coil_drift_px": 0.3496191585561768,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 0.24470318733953528,
+        "additional_battery_fraction_16Wh": 0.09375,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          1.5173276700896619,
+          2.074382839342817
+        ]
+      }
+    },
+    {
+      "fan": "passive",
+      "power_W": 0.75,
+      "mode": "exposure",
+      "times": {
+        "300": {
+          "coil": 4.148580935427594,
+          "sensor": 1.9455311849290313,
+          "body": 1.1831503080765127,
+          "energy_Wh": 0.0625,
+          "energy_balance_J": -5.684341886080802e-14
+        },
+        "1800": {
+          "coil": 7.4215012275290775,
+          "sensor": 5.301061908836342,
+          "body": 4.065232850481075,
+          "energy_Wh": 0.359375,
+          "energy_balance_J": 7.958078640513122e-13
+        },
+        "3600": {
+          "coil": 8.059753400393449,
+          "sensor": 5.961279375364804,
+          "body": 4.6541471656575775,
+          "energy_Wh": 0.715625,
+          "energy_balance_J": 1.1368683772161603e-12
+        },
+        "7200": {
+          "coil": 8.233147184205754,
+          "sensor": 6.132485773586139,
+          "body": 4.779463639786002,
+          "energy_Wh": 1.43125,
+          "energy_balance_J": 5.115907697472721e-12
+        }
+      },
+      "dt_check_C": 0.0006279431896327736,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          2.339981550079325,
+          1.8353680470039695,
+          1.529699823520721
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.037276505917122,
+          1.1906653700775818,
+          1.326433374608893
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 0.6938435179677864,
+        "first_300s_assumed_coil_drift_px": 0.3496191585561768,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 0.25221825306167206,
+        "additional_battery_fraction_16Wh": 0.089453125,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          1.4990862323861944,
+          2.030937587378399
+        ]
+      }
+    },
+    {
+      "fan": "passive",
+      "power_W": 1.5,
+      "mode": "continuous",
+      "times": {
+        "300": {
+          "coil": 8.297161870855188,
+          "sensor": 3.8910623698580626,
+          "body": 2.3663006161530253,
+          "energy_Wh": 0.125,
+          "energy_balance_J": -1.1368683772161603e-13
+        },
+        "1800": {
+          "coil": 15.285389499588685,
+          "sensor": 11.05946692392868,
+          "body": 8.503607464941904,
+          "energy_Wh": 0.75,
+          "energy_balance_J": -3.637978807091713e-12
+        },
+        "3600": {
+          "coil": 16.738043013359775,
+          "sensor": 12.546368786158855,
+          "body": 9.788813868449315,
+          "energy_Wh": 1.5,
+          "energy_balance_J": -1.0686562745831907e-11
+        },
+        "7200": {
+          "coil": 16.97198980182228,
+          "sensor": 12.785831198905335,
+          "body": 9.995793652788047,
+          "energy_Wh": 3,
+          "energy_balance_J": -7.366907084360719e-11
+        }
+      },
+      "dt_check_C": 0.0012558863792655472,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          5.885505123076464,
+          3.5468721157759093,
+          2.4260060022754404
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.1097449385813394,
+          1.5077917820070366,
+          1.8208070427887213
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 1.4303042138734434,
+        "first_300s_assumed_coil_drift_px": 0.6992383171123536,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 0.12235159366976764,
+        "additional_battery_fraction_16Wh": 0.1875,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          2.2519483400671194,
+          4.1397798010109135
+        ]
+      }
+    },
+    {
+      "fan": "passive",
+      "power_W": 1.5,
+      "mode": "exposure",
+      "times": {
+        "300": {
+          "coil": 8.297161870855188,
+          "sensor": 3.8910623698580626,
+          "body": 2.3663006161530253,
+          "energy_Wh": 0.125,
+          "energy_balance_J": -1.1368683772161603e-13
+        },
+        "1800": {
+          "coil": 14.843002455058155,
+          "sensor": 10.602123817672684,
+          "body": 8.13046570096215,
+          "energy_Wh": 0.71875,
+          "energy_balance_J": 1.5916157281026244e-12
+        },
+        "3600": {
+          "coil": 16.119506800786898,
+          "sensor": 11.922558750729609,
+          "body": 9.308294331315155,
+          "energy_Wh": 1.43125,
+          "energy_balance_J": 2.2737367544323206e-12
+        },
+        "7200": {
+          "coil": 16.466294368411507,
+          "sensor": 12.264971547172278,
+          "body": 9.558927279572003,
+          "energy_Wh": 2.8625,
+          "energy_balance_J": 1.0231815394945443e-11
+        }
+      },
+      "dt_check_C": 0.0012558863792655472,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          5.475513654711641,
+          3.3685758679631648,
+          2.339981550079325
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.1024178331765784,
+          1.477933670359256,
+          1.7757395048422566
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 1.3876870359355729,
+        "first_300s_assumed_coil_drift_px": 0.6992383171123536,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 0.12610912653083603,
+        "additional_battery_fraction_16Wh": 0.17890625,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          2.2008722239808063,
+          3.976865943323099
+        ]
+      }
+    },
+    {
+      "fan": "active",
+      "power_W": 0.25,
+      "mode": "continuous",
+      "times": {
+        "300": {
+          "coil": 1.3178836610083413,
+          "sensor": 0.5918939767854446,
+          "body": 0.28007620883145506,
+          "energy_Wh": 0.020833333333333332,
+          "energy_balance_J": 7.105427357601002e-15
+        },
+        "1800": {
+          "coil": 1.660165938568713,
+          "sensor": 0.9622840475809267,
+          "body": 0.49830521807337647,
+          "energy_Wh": 0.125,
+          "energy_balance_J": -2.2737367544323206e-13
+        },
+        "3600": {
+          "coil": 1.6627831178474712,
+          "sensor": 0.965108100100325,
+          "body": 0.49999510577797684,
+          "energy_Wh": 0.25,
+          "energy_balance_J": 4.831690603168681e-13
+        },
+        "7200": {
+          "coil": 1.6627906976112061,
+          "sensor": 0.9651162790015586,
+          "body": 0.49999999995918426,
+          "energy_Wh": 0.5,
+          "energy_balance_J": 1.7053025658242404e-13
+        }
+      },
+      "dt_check_C": 0.000330600394515157,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          1.1431567626009138,
+          1.100282322792357,
+          1.0691850927696822
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.0045479454955373,
+          1.0247639539894924,
+          1.0445887937332334
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 0.14013068410679302,
+        "first_300s_assumed_coil_drift_px": 0.11106385142494028,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 1.248834265781741,
+        "additional_battery_fraction_16Wh": 0.03125,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          1.087116040109319,
+          1.1573982768852222
+        ]
+      }
+    },
+    {
+      "fan": "active",
+      "power_W": 0.25,
+      "mode": "exposure",
+      "times": {
+        "300": {
+          "coil": 1.3178836610083413,
+          "sensor": 0.5918939767854446,
+          "body": 0.28007620883145506,
+          "energy_Wh": 0.020833333333333332,
+          "energy_balance_J": 7.105427357601002e-15
+        },
+        "1800": {
+          "coil": 1.6268129657115054,
+          "sensor": 0.9260368581312909,
+          "body": 0.47816832684306815,
+          "energy_Wh": 0.11979166666666667,
+          "energy_balance_J": -4.121147867408581e-13
+        },
+        "3600": {
+          "coil": 1.613109019511661,
+          "sensor": 0.9144069550906084,
+          "body": 0.4742169843138858,
+          "energy_Wh": 0.23854166666666668,
+          "energy_balance_J": 4.831690603168681e-13
+        },
+        "7200": {
+          "coil": 1.6341867295595371,
+          "sensor": 0.934022737849246,
+          "body": 0.4822762217848344,
+          "energy_Wh": 0.47708333333333336,
+          "energy_balance_J": 1.7053025658242404e-13
+        }
+      },
+      "dt_check_C": 0.000330600394515157,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          1.1382398129710931,
+          1.0968998576024924,
+          1.0668832236805925
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.0043948814902748,
+          1.0239384399470735,
+          1.0431158994275898
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 0.13772010193490117,
+        "first_300s_assumed_coil_drift_px": 0.11106385142494028,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 1.2706932215510605,
+        "additional_battery_fraction_16Wh": 0.029817708333333335,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          1.0855634623285764,
+          1.1545071599214083
+        ]
+      }
+    },
+    {
+      "fan": "active",
+      "power_W": 0.75,
+      "mode": "continuous",
+      "times": {
+        "300": {
+          "coil": 3.9536509830250237,
+          "sensor": 1.775681930356334,
+          "body": 0.840228626494365,
+          "energy_Wh": 0.0625,
+          "energy_balance_J": 0
+        },
+        "1800": {
+          "coil": 4.980497815706136,
+          "sensor": 2.8868521427427822,
+          "body": 1.4949156542201292,
+          "energy_Wh": 0.375,
+          "energy_balance_J": -4.547473508864641e-13
+        },
+        "3600": {
+          "coil": 4.988349353542415,
+          "sensor": 2.8953243003009757,
+          "body": 1.4999853173339313,
+          "energy_Wh": 0.75,
+          "energy_balance_J": 2.1600499167107046e-12
+        },
+        "7200": {
+          "coil": 4.9883720928336235,
+          "sensor": 2.8953488370046805,
+          "body": 1.4999999998775557,
+          "energy_Wh": 1.5,
+          "energy_balance_J": -8.355982572538778e-12
+        }
+      },
+      "dt_check_C": 0.0009918011835445828,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          1.4938856982994624,
+          1.3320250947890842,
+          1.222246169271748
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.0149798517834137,
+          1.0798206088950804,
+          1.1409824693056436
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 0.4203920523203795,
+        "first_300s_assumed_coil_drift_px": 0.33319155427482083,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 0.4162780885939133,
+        "additional_battery_fraction_16Wh": 0.09375,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          1.281306970266152,
+          1.5430964787339703
+        ]
+      }
+    },
+    {
+      "fan": "active",
+      "power_W": 0.75,
+      "mode": "exposure",
+      "times": {
+        "300": {
+          "coil": 3.9536509830250237,
+          "sensor": 1.775681930356334,
+          "body": 0.840228626494365,
+          "energy_Wh": 0.0625,
+          "energy_balance_J": 0
+        },
+        "1800": {
+          "coil": 4.880438897134514,
+          "sensor": 2.778110574393871,
+          "body": 1.4345049805292038,
+          "energy_Wh": 0.359375,
+          "energy_balance_J": -1.5063505998114124e-12
+        },
+        "3600": {
+          "coil": 4.839327058534983,
+          "sensor": 2.7432208652718253,
+          "body": 1.4226509529416569,
+          "energy_Wh": 0.715625,
+          "energy_balance_J": 3.552713678800501e-12
+        },
+        "7200": {
+          "coil": 4.902560188678617,
+          "sensor": 2.802068213547742,
+          "body": 1.4468286653545048,
+          "energy_Wh": 1.43125,
+          "energy_balance_J": 1.7024603948812e-11
+        }
+      },
+      "dt_check_C": 0.0009918011835445828,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          1.4746919734018324,
+          1.3197781692154624,
+          1.2143689609841946
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.0144312409700083,
+          1.0769814690177966,
+          1.1360930536534017
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 0.413160305804704,
+        "first_300s_assumed_coil_drift_px": 0.33319155427482083,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 0.4235644071836863,
+        "additional_battery_fraction_16Wh": 0.089453125,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          1.2759415180352762,
+          1.5318062816593585
+        ]
+      }
+    },
+    {
+      "fan": "active",
+      "power_W": 1.5,
+      "mode": "continuous",
+      "times": {
+        "300": {
+          "coil": 7.907301966050047,
+          "sensor": 3.551363860712668,
+          "body": 1.68045725298873,
+          "energy_Wh": 0.125,
+          "energy_balance_J": 0
+        },
+        "1800": {
+          "coil": 9.960995631412272,
+          "sensor": 5.7737042854855645,
+          "body": 2.9898313084402584,
+          "energy_Wh": 0.75,
+          "energy_balance_J": -9.094947017729282e-13
+        },
+        "3600": {
+          "coil": 9.97669870708483,
+          "sensor": 5.790648600601951,
+          "body": 2.9999706346678625,
+          "energy_Wh": 1.5,
+          "energy_balance_J": 4.320099833421409e-12
+        },
+        "7200": {
+          "coil": 9.976744185667247,
+          "sensor": 5.790697674009361,
+          "body": 2.9999999997551114,
+          "energy_Wh": 3,
+          "energy_balance_J": -1.6711965145077556e-11
+        }
+      },
+      "dt_check_C": 0.0019836023670891656,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          2.231694479583672,
+          1.7742908531478687,
+          1.4938856982994624
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.0345965772023882,
+          1.177771381284982,
+          1.305335503075348
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 0.840784104640759,
+        "first_300s_assumed_coil_drift_px": 0.6663831085496417,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 0.20813904429695665,
+        "additional_battery_fraction_16Wh": 0.1875,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          1.6288322739690038,
+          2.348462557155153
+        ]
+      }
+    },
+    {
+      "fan": "active",
+      "power_W": 1.5,
+      "mode": "exposure",
+      "times": {
+        "300": {
+          "coil": 7.907301966050047,
+          "sensor": 3.551363860712668,
+          "body": 1.68045725298873,
+          "energy_Wh": 0.125,
+          "energy_balance_J": 0
+        },
+        "1800": {
+          "coil": 9.760877794269028,
+          "sensor": 5.556221148787742,
+          "body": 2.8690099610584077,
+          "energy_Wh": 0.71875,
+          "energy_balance_J": -3.0127011996228248e-12
+        },
+        "3600": {
+          "coil": 9.678654117069966,
+          "sensor": 5.486441730543651,
+          "body": 2.8453019058833138,
+          "energy_Wh": 1.43125,
+          "energy_balance_J": 7.105427357601002e-12
+        },
+        "7200": {
+          "coil": 9.805120377357234,
+          "sensor": 5.604136427095484,
+          "body": 2.8936573307090097,
+          "energy_Wh": 2.8625,
+          "energy_balance_J": 3.4049207897624e-11
+        }
+      },
+      "dt_check_C": 0.0019836023670891656,
+      "condition": {
+        "dark_factor_q5_7_10": [
+          2.174716416415791,
+          1.7418144159377178,
+          1.4746919734018324
+        ],
+        "shot_noise_factor_dark_to_sky_0_1_1_10": [
+          1.0331687539681773,
+          1.1708574669740373,
+          1.2939771024873514
+        ],
+        "assumed_coil_drift_0_5_um_K_px": 0.826320611609408,
+        "first_300s_assumed_coil_drift_px": 0.6663831085496417,
+        "maximum_coil_coefficient_if_all_budget_allocated_um_K": 0.21178220359184316,
+        "additional_battery_fraction_16Wh": 0.17890625,
+        "hypothetical_aging_factor_0_4_0_7eV": [
+          1.6156444032146826,
+          2.3152885065809707
+        ]
+      }
+    }
+  ]
+}
