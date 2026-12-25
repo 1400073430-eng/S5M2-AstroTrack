@@ -55,10 +55,11 @@ def weighted_rate_stack(rates,variance_rates,durations,bounds):
     return out,dict(count=valid.sum(axis=0),integration_s=nominal,integration_lower_s=lower,
                     integration_upper_s=upper,weight_sum=total)
 
-def process_sequence(images,variance_counts,records,*,shape_references=None,reference_scope=None,research_baseline=False):
+def process_sequence(images,variance_counts,records,*,shape_references=None,reference_scope=None,research_baseline=False,max_shift_px=28.):
     dur,bounds=validate_ledger(records,images)
     if len(variance_counts)!=len(images):raise ValueError('variance/image mismatch')
     shape=images[0].shape
+    if not np.isfinite(max_shift_px) or not 1<=max_shift_px<=.25*min(shape):raise ValueError('invalid registration search radius')
     ref=stars(images[0])
     if len(ref)<12 or np.median(ref[:,2])>4 or np.median(ref[:,3])>1.35:raise ValueError('reference shape gate')
     profiles={float(dur[0]):ref}
@@ -86,7 +87,7 @@ def process_sequence(images,variance_counts,records,*,shape_references=None,refe
         row.update(fwhm_proxy_px=width,elongation_proxy=elong,trail_proxy_px=proxy)
         if width>1.35*w0 or elong>max(1.35,1.25*e0) or proxy>1.:
             rows.append(dict(row,status='blur_or_trail_reject'));continue
-        rr=register(s[:,:2],ref[:,:2],shape);row.update(rr);rows.append(row)
+        rr=register(s[:,:2],ref[:,:2],shape,max_shift=max_shift_px);row.update(rr);rows.append(row)
         if rr['status']=='registered':
             aligned.append(warp((im-np.median(im))/dur[i],rr))
             # Warp variance linearly as conservative marginal proxy under
