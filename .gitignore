@@ -1,8 +1,42 @@
+# Python
 __pycache__/
 *.py[cod]
+*.pyo
 .venv/
-results/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+# Node
+node_modules/
+
+# Android / Gradle
+android-recorder/.gradle/
+android-recorder/build/
+android-recorder/app/build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local scratch and private data (never commit)
 private-data/
+tmp/
+.tmp/
 *.RW2
 *.rw2
 .env
+.env.*
+*.log

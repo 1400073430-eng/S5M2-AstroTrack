@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全或隐私问题
+    url: https://github.com/1400073430-eng/S5M2-AstroTrack/security/advisories/new
+    about: 请勿公开提交敏感数据、密钥或安全风险，改用私密安全报告。

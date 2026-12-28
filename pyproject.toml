@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "s5m2-astrotrack"
+version = "0.1.0"
+description = "Offline astrophotography tracking research for LUMIX S5M2: star-motion models, exposure planning and measurement interfaces."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Fu ya (1400073430-eng)" }]
+dependencies = [
+    "numpy>=1.24,<3",
+    "scipy>=1.10,<2",
+]
+
+[project.optional-dependencies]
+wcs = [
+    "astropy==7.2.4",
+    "astropy-iers-data==0.2026.12.21.0.35.56",
+    "pyerfa==2.0.1.5",
+]
+raw = ["rawpy==0.28.0"]
+plate = [
+    "rawpy==0.28.0",
+    "astropy==7.2.4",
+    "astropy-iers-data==0.2026.12.21.0.35.56",
+    "pyerfa==2.0.1.5",
+    "astrometry==4.3.0",
+]
+viz = ["matplotlib"]
+
+[project.urls]
+Repository = "https://github.com/1400073430-eng/S5M2-AstroTrack"
+"Bug Tracker" = "https://github.com/1400073430-eng/S5M2-AstroTrack/issues"
+
+[tool.setuptools.packages.find]
+include = ["astrotrack*"]
