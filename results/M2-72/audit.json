@@ -1,0 +1,121 @@
+{
+  "synthetic": true,
+  "hardware_approved": false,
+  "tag": "audit",
+  "total": 61,
+  "counts": {
+    "pass": 61
+  },
+  "passed": 61,
+  "times": {
+    "15": 5,
+    "60": 18,
+    "30": 38
+  },
+  "reasons": {},
+  "bursts": {
+    "pass": 61
+  },
+  "pass_models": 15,
+  "pass_profiles": 40,
+  "pass_focals": 32,
+  "pass_poses": 19,
+  "stats": {
+    "center_px": {
+      "median": 0.4106172495070098,
+      "maximum": 0.4598627438851013,
+      "lens": "Lumix S 20-60/F3.5-5.6",
+      "mm": 36,
+      "target": "M31_east",
+      "seconds": 30
+    },
+    "model_px": {
+      "median": 0.47155445059438716,
+      "maximum": 0.49996397322918995,
+      "lens": "LUMIX S 24-105/F4",
+      "mm": 70,
+      "target": "southern_transit",
+      "seconds": 60
+    },
+    "full_px": {
+      "median": 3.0788513794851973,
+      "maximum": 6.572388792751152,
+      "lens": "LUMIX S 28-200/F4-7.1",
+      "mm": 150,
+      "target": "equatorial_low",
+      "seconds": 30
+    },
+    "radial_um": {
+      "median": 163.08115409276732,
+      "maximum": 385.9676701592331,
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 230,
+      "target": "low_north",
+      "seconds": 60
+    },
+    "phase_px": {
+      "median": 0.012683661175966492,
+      "maximum": 0.07393712454837904,
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 300,
+      "target": "equator_west",
+      "seconds": 15
+    },
+    "center_before_px": {
+      "median": 0.4100732465618303,
+      "maximum": 0.4597057234353369,
+      "lens": "Lumix S 20-60/F3.5-5.6",
+      "mm": 36,
+      "target": "M31_east",
+      "seconds": 30
+    },
+    "edge_before_px": {
+      "median": 3.0105927776165338,
+      "maximum": 6.3902424030980125,
+      "lens": "LUMIX S 28-200/F4-7.1",
+      "mm": 150,
+      "target": "equatorial_low",
+      "seconds": 30
+    },
+    "center_after_px": {
+      "median": 0.06934676291311574,
+      "maximum": 0.1349585115375262,
+      "lens": "Lumix S 85/F1.8",
+      "mm": 85,
+      "target": "north_field",
+      "seconds": 60
+    },
+    "edge_after_px": {
+      "median": 0.37710573533652647,
+      "maximum": 0.455043840886647,
+      "lens": "LUMIX S 28-200/F4-7.1",
+      "mm": 150,
+      "target": "low_north",
+      "seconds": 60
+    },
+    "frames": {
+      "median": 8.0,
+      "maximum": 17,
+      "lens": "LUMIX S 28-200/F4-7.1",
+      "mm": 150,
+      "target": "equatorial_low",
+      "seconds": 30
+    },
+    "edge_plus_drift_px": {
+      "median": 0.3939407521715433,
+      "maximum": 0.4718788577216638,
+      "lens": "LUMIX S 28-200/F4-7.1",
+      "mm": 150,
+      "target": "low_north",
+      "seconds": 60
+    },
+    "center_plus_drift_px": {
+      "median": 0.08618177974813257,
+      "maximum": 0.15179352837254304,
+      "lens": "Lumix S 85/F1.8",
+      "mm": 85,
+      "target": "north_field",
+      "seconds": 60
+    }
+  }
+}

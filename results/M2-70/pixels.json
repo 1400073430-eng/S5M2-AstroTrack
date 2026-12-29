@@ -1,0 +1,3014 @@
+{
+  "simulation_only": true,
+  "hardware_approved": false,
+  "sigma_px": 1.1,
+  "sky_e_px_total": 100.0,
+  "read_noise_e": 3.0,
+  "seeds": 24,
+  "window": 21,
+  "penalty": 0.06,
+  "lucy_iterations": 5,
+  "temporal_samples_per_subframe": 64,
+  "data": [
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 70,
+      "target": "M42",
+      "region": "edge",
+      "span_um": 34050.0,
+      "location": [
+        2940,
+        1960
+      ],
+      "seconds": 60.4,
+      "n": 8,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.18144824180051983,
+          "major_sigma_px": 1.3928703773949929,
+          "axis_ratio": 1.2247726004643793,
+          "negative_flux_pct": -0.0,
+          "peak": 0.091109725231298,
+          "centroid_px": [
+            1.4482706469646516,
+            0.3423192430136646
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.057803343759857496,
+          "major_sigma_px": 1.2661531618183373,
+          "axis_ratio": 1.079646236286245,
+          "negative_flux_pct": 0.6520733260555384,
+          "peak": 0.10371128422825047,
+          "centroid_px": [
+            1.4485392041652327,
+            0.3427087545690921
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.08179380408555743,
+          "major_sigma_px": 1.0898640581716965,
+          "axis_ratio": 1.0324884638429834,
+          "negative_flux_pct": -0.0,
+          "peak": 0.12017154377136842,
+          "centroid_px": [
+            1.448373545141864,
+            0.3423638373355394
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.008696449617480746,
+          "major_sigma_px": 1.1406950517322743,
+          "axis_ratio": 1.0035309444714313,
+          "negative_flux_pct": 8.623664595709629e-05,
+          "peak": 0.11450951653856381,
+          "centroid_px": [
+            0.22922502051025448,
+            -0.3143355972315798
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7678960042437903,
+            "regularized": 1.034635443990082,
+            "lucy5": 0.5555914472519009,
+            "segmented": 0.824988245168427
+          },
+          "aperture_bias_pct": {
+            "single": -1.687891626861704,
+            "regularized": -2.4830668634313824,
+            "lucy5": -4.7310173801470405,
+            "segmented": -0.27092475699095897
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 7.554904122098415,
+            "regularized": 7.204955778972321,
+            "lucy5": 5.228709795444297,
+            "segmented": 8.103096082259997
+          },
+          "p90_nrmse": {
+            "single": 0.7924380690718771,
+            "regularized": 1.080274178329016,
+            "lucy5": 0.6038274063029613,
+            "segmented": 0.8499462096826679
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 2
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.24194294611774586,
+            "regularized": 0.22542554103542473,
+            "lucy5": 0.14740426914773783,
+            "segmented": 0.16974637026823955
+          },
+          "aperture_bias_pct": {
+            "single": -0.8732885629015363,
+            "regularized": -0.6803861032075142,
+            "lucy5": -0.33025525774451614,
+            "segmented": -0.11513481166198214
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.829521045022281,
+            "regularized": 1.9774186249577275,
+            "lucy5": 1.349753369733342,
+            "segmented": 1.9795335410869197
+          },
+          "p90_nrmse": {
+            "single": 0.2515401668356315,
+            "regularized": 0.23245633768594687,
+            "lucy5": 0.15562032620861527,
+            "segmented": 0.17832777537702116
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 23,
+            "lucy5": 24,
+            "segmented": 24
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 70,
+      "target": "M42",
+      "region": "edge",
+      "span_um": 33734.117647058825,
+      "location": [
+        2940,
+        1960
+      ],
+      "seconds": 60.4,
+      "n": 8,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.18170728323188584,
+          "major_sigma_px": 1.393267056701655,
+          "axis_ratio": 1.225121405576923,
+          "negative_flux_pct": -0.0,
+          "peak": 0.09108507566939263,
+          "centroid_px": [
+            1.4519066606269027,
+            0.33801679016257674
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.058123760960102716,
+          "major_sigma_px": 1.2661705959548368,
+          "axis_ratio": 1.0794216591622747,
+          "negative_flux_pct": 0.6513922282039132,
+          "peak": 0.10366253929878519,
+          "centroid_px": [
+            1.452202087797866,
+            0.33841186076997914
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.08155304571156553,
+          "major_sigma_px": 1.0907223882959323,
+          "axis_ratio": 1.0336998308163894,
+          "negative_flux_pct": -0.0,
+          "peak": 0.12010266403494828,
+          "centroid_px": [
+            1.4520093395440419,
+            0.3380613390390169
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.009981754497381421,
+          "major_sigma_px": 1.1407039013127054,
+          "axis_ratio": 1.0035318962888227,
+          "negative_flux_pct": 8.537569367337554e-05,
+          "peak": 0.11431815416602492,
+          "centroid_px": [
+            0.2328592477827293,
+            -0.3186320816194996
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7704002614110151,
+            "regularized": 1.0460220458108216,
+            "lucy5": 0.5615429703967347,
+            "segmented": 0.8247164014603898
+          },
+          "aperture_bias_pct": {
+            "single": 0.2991434851505326,
+            "regularized": 1.091186074185646,
+            "lucy5": -4.700355146656987,
+            "segmented": 1.820832517941262
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 7.598664615733963,
+            "regularized": 8.339137794755702,
+            "lucy5": 5.399858564444198,
+            "segmented": 8.751775320774797
+          },
+          "p90_nrmse": {
+            "single": 0.7876716128879955,
+            "regularized": 1.0843269605932853,
+            "lucy5": 0.6080264307192523,
+            "segmented": 0.85836984529998
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 1
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.2404008653555222,
+            "regularized": 0.22508684436338827,
+            "lucy5": 0.15050584727763852,
+            "segmented": 0.1697098489202517
+          },
+          "aperture_bias_pct": {
+            "single": -0.5332926934801197,
+            "regularized": -0.41765454844864824,
+            "lucy5": -0.06271587312953741,
+            "segmented": -0.009395821828689366
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 2.1126055340541128,
+            "regularized": 2.202815697948113,
+            "lucy5": 1.1516243840666796,
+            "segmented": 2.4675347223633515
+          },
+          "p90_nrmse": {
+            "single": 0.26137118941998194,
+            "regularized": 0.23861811519263149,
+            "lucy5": 0.15895331383202724,
+            "segmented": 0.18093551334510774
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 22,
+            "lucy5": 24,
+            "segmented": 24
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 70,
+      "target": "M42",
+      "region": "center",
+      "span_um": 34050.0,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 60.4,
+      "n": 8,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.00033267617969900574,
+          "major_sigma_px": 1.1376856695440771,
+          "axis_ratio": 1.000384644806039,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11642059190721912,
+          "centroid_px": [
+            0.1763647089491526,
+            -0.329049167755156
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.00033267617969900574,
+          "major_sigma_px": 1.1376856695440771,
+          "axis_ratio": 1.000384644806039,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11642059190721912,
+          "centroid_px": [
+            0.1763647089491526,
+            -0.329049167755156
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.00033267617969900574,
+          "major_sigma_px": 1.1376856695440771,
+          "axis_ratio": 1.000384644806039,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11642059190721912,
+          "centroid_px": [
+            0.1763647089491526,
+            -0.329049167755156
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.0015219534586291166,
+          "major_sigma_px": 1.1372083875843684,
+          "axis_ratio": 1.0000474497513108,
+          "negative_flux_pct": 2.4359706526933704e-05,
+          "peak": 0.1160156801642501,
+          "centroid_px": [
+            0.2317549117179798,
+            -0.3087985380048402
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7489011513674236,
+            "regularized": 0.7489011513674236,
+            "lucy5": 0.7489011513674236,
+            "segmented": 0.9206651654108747
+          },
+          "aperture_bias_pct": {
+            "single": 4.735002958560419,
+            "regularized": 4.735002958560419,
+            "lucy5": 4.735002958560419,
+            "segmented": 0.04096033195665205
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 10.167566048385712,
+            "regularized": 10.167566048385712,
+            "lucy5": 10.167566048385712,
+            "segmented": 4.65499477544789
+          },
+          "p90_nrmse": {
+            "single": 0.7701466761945186,
+            "regularized": 0.7701466761945186,
+            "lucy5": 0.7701466761945186,
+            "segmented": 0.9536504498212521
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15652782590648243,
+            "regularized": 0.15652782590648243,
+            "lucy5": 0.15652782590648243,
+            "segmented": 0.18975095854584195
+          },
+          "aperture_bias_pct": {
+            "single": -1.0103124728383706,
+            "regularized": -1.0103124728383706,
+            "lucy5": -1.0103124728383706,
+            "segmented": -0.3313315580368792
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.2736829473448397,
+            "regularized": 1.2736829473448397,
+            "lucy5": 1.2736829473448397,
+            "segmented": 2.138961322687283
+          },
+          "p90_nrmse": {
+            "single": 0.16386958169640078,
+            "regularized": 0.16386958169640078,
+            "lucy5": 0.16386958169640078,
+            "segmented": 0.1981024469493649
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 70,
+      "target": "M42",
+      "region": "center",
+      "span_um": 33734.117647058825,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 60.4,
+      "n": 8,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.0003292377160762482,
+          "major_sigma_px": 1.1376811449372382,
+          "axis_ratio": 1.000380657782911,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11646296456357895,
+          "centroid_px": [
+            0.1762345439928,
+            -0.327699087690301
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.0003292377160762482,
+          "major_sigma_px": 1.1376811449372382,
+          "axis_ratio": 1.000380657782911,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11646296456357895,
+          "centroid_px": [
+            0.1762345439928,
+            -0.327699087690301
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.0003292377160762482,
+          "major_sigma_px": 1.1376811449372382,
+          "axis_ratio": 1.000380657782911,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11646296456357895,
+          "centroid_px": [
+            0.1762345439928,
+            -0.327699087690301
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.0019564776170809687,
+          "major_sigma_px": 1.1372083363745233,
+          "axis_ratio": 1.00004682137841,
+          "negative_flux_pct": 2.434552414808618e-05,
+          "peak": 0.11605567369672674,
+          "centroid_px": [
+            0.23162474086370388,
+            -0.30744857734118386
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7517542978364742,
+            "regularized": 0.7517542978364742,
+            "lucy5": 0.7517542978364742,
+            "segmented": 0.9254853260907823
+          },
+          "aperture_bias_pct": {
+            "single": 4.139678881233544,
+            "regularized": 4.139678881233544,
+            "lucy5": 4.139678881233544,
+            "segmented": 0.5507374618246352
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 10.125899381719039,
+            "regularized": 10.125899381719039,
+            "lucy5": 10.125899381719039,
+            "segmented": 7.8132410498060745
+          },
+          "p90_nrmse": {
+            "single": 0.7740239112380713,
+            "regularized": 0.7740239112380713,
+            "lucy5": 0.7740239112380713,
+            "segmented": 0.953549214369407
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15701443346372532,
+            "regularized": 0.15701443346372532,
+            "lucy5": 0.15701443346372532,
+            "segmented": 0.19069396172642009
+          },
+          "aperture_bias_pct": {
+            "single": -0.9352588467457734,
+            "regularized": -0.9352588467457734,
+            "lucy5": -0.9352588467457734,
+            "segmented": -1.1928671361025323
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.6031715481328201,
+            "regularized": 1.6031715481328201,
+            "lucy5": 1.6031715481328201,
+            "segmented": 2.058465190117026
+          },
+          "p90_nrmse": {
+            "single": 0.1632833535011574,
+            "regularized": 0.1632833535011574,
+            "lucy5": 0.1632833535011574,
+            "segmented": 0.19914410282728012
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 70,
+      "target": "M31",
+      "region": "edge",
+      "span_um": 34050.0,
+      "location": [
+        2940,
+        1960
+      ],
+      "seconds": 76.0,
+      "n": 8,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.16824449261551544,
+          "major_sigma_px": 1.372807972013005,
+          "axis_ratio": 1.2071312631744118,
+          "negative_flux_pct": -0.0,
+          "peak": 0.09388666416995854,
+          "centroid_px": [
+            1.4046114852713358,
+            0.29846763588636166
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.05005610922464935,
+          "major_sigma_px": 1.2267361844108362,
+          "axis_ratio": 1.0486936966592564,
+          "negative_flux_pct": 0.3748309497439212,
+          "peak": 0.10639862051600153,
+          "centroid_px": [
+            1.4045002621911635,
+            0.29859585214284834
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.08369556666481667,
+          "major_sigma_px": 1.0856519000123557,
+          "axis_ratio": 1.0274167138242858,
+          "negative_flux_pct": -0.0,
+          "peak": 0.12365431553080158,
+          "centroid_px": [
+            1.4046814902524625,
+            0.2984967209629183
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.008621423695850268,
+          "major_sigma_px": 1.1403744241006475,
+          "axis_ratio": 1.0032349352612893,
+          "negative_flux_pct": 8.22936285126586e-05,
+          "peak": 0.11453063439629395,
+          "centroid_px": [
+            0.2289773416590646,
+            -0.31563640987863484
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7671683066637875,
+            "regularized": 1.0436010838604401,
+            "lucy5": 0.5594312667144411,
+            "segmented": 0.8334543316291236
+          },
+          "aperture_bias_pct": {
+            "single": 0.8802765086074249,
+            "regularized": 2.3452804790834225,
+            "lucy5": -3.479332299130694,
+            "segmented": -0.5881566739260546
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 8.808055646127066,
+            "regularized": 7.668469694606506,
+            "lucy5": 6.203890404998436,
+            "segmented": 11.294163462167228
+          },
+          "p90_nrmse": {
+            "single": 0.7969858410433811,
+            "regularized": 1.0939841151700778,
+            "lucy5": 0.6040021275342693,
+            "segmented": 0.8664835671351254
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.23228549553151662,
+            "regularized": 0.21980216156190452,
+            "lucy5": 0.14053476044293223,
+            "segmented": 0.1702387436257365
+          },
+          "aperture_bias_pct": {
+            "single": 0.1770346650450394,
+            "regularized": 0.24065831370916335,
+            "lucy5": 0.07584840765716416,
+            "segmented": 0.9384514255261434
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.9435739155002962,
+            "regularized": 2.519947160646119,
+            "lucy5": 1.2122740705518664,
+            "segmented": 2.155908488374192
+          },
+          "p90_nrmse": {
+            "single": 0.2442008019089623,
+            "regularized": 0.2335741577005793,
+            "lucy5": 0.1588076517856054,
+            "segmented": 0.1833766348284578
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 22,
+            "lucy5": 24,
+            "segmented": 24
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 70,
+      "target": "M31",
+      "region": "edge",
+      "span_um": 33734.117647058825,
+      "location": [
+        2940,
+        1960
+      ],
+      "seconds": 76.0,
+      "n": 8,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.16606118805511128,
+          "major_sigma_px": 1.369514425232554,
+          "axis_ratio": 1.2042351004211342,
+          "negative_flux_pct": -0.0,
+          "peak": 0.09405706213361194,
+          "centroid_px": [
+            1.3724161192876463,
+            0.33654186094282207
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.04811463801757368,
+          "major_sigma_px": 1.2280327382416396,
+          "axis_ratio": 1.0532710457164605,
+          "negative_flux_pct": 0.3785062525123424,
+          "peak": 0.10678161265315574,
+          "centroid_px": [
+            1.3722646503871758,
+            0.33661163877863115
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.08694958162590528,
+          "major_sigma_px": 1.0814656921414774,
+          "axis_ratio": 1.0230774392649582,
+          "negative_flux_pct": -0.0,
+          "peak": 0.12424652384419883,
+          "centroid_px": [
+            1.3724876912111748,
+            0.33657129116499634
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.029799757047766433,
+          "major_sigma_px": 1.1403322327994496,
+          "axis_ratio": 1.0029444242839096,
+          "negative_flux_pct": 8.85341449743525e-05,
+          "peak": 0.11609151561842003,
+          "centroid_px": [
+            0.19679649663272925,
+            -0.2776130497907609
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7598790179501019,
+            "regularized": 1.0277984052846252,
+            "lucy5": 0.5688223354054316,
+            "segmented": 0.8294824208219358
+          },
+          "aperture_bias_pct": {
+            "single": -0.6003611094348882,
+            "regularized": 0.6219687047647415,
+            "lucy5": -5.286709834712489,
+            "segmented": 1.0996932073011167
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 10.627686574484702,
+            "regularized": 10.637037232242292,
+            "lucy5": 7.040598823556343,
+            "segmented": 8.985337858917596
+          },
+          "p90_nrmse": {
+            "single": 0.794365317285031,
+            "regularized": 1.0906915103714294,
+            "lucy5": 0.594377738193682,
+            "segmented": 0.8567391572724883
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 1
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.22496336654372803,
+            "regularized": 0.22187724037862158,
+            "lucy5": 0.14633531703338332,
+            "segmented": 0.1745913873342349
+          },
+          "aperture_bias_pct": {
+            "single": 0.029967437172845335,
+            "regularized": -0.0268552560777513,
+            "lucy5": -0.2630104542212963,
+            "segmented": -0.5007007712981792
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 2.561903134653165,
+            "regularized": 2.70159216354795,
+            "lucy5": 1.6293218904803064,
+            "segmented": 1.9665074892920964
+          },
+          "p90_nrmse": {
+            "single": 0.2516693994613107,
+            "regularized": 0.23475287536076836,
+            "lucy5": 0.1632355584708424,
+            "segmented": 0.18297482229189105
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 20,
+            "lucy5": 24,
+            "segmented": 24
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 70,
+      "target": "M31",
+      "region": "center",
+      "span_um": 34050.0,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 76.0,
+      "n": 8,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.00027527703606152485,
+          "major_sigma_px": 1.1376102017655887,
+          "axis_ratio": 1.0003183364389292,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11695711476628788,
+          "centroid_px": [
+            0.17783086787961397,
+            -0.30986759158002286
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.00027527703606152485,
+          "major_sigma_px": 1.1376102017655887,
+          "axis_ratio": 1.0003183364389292,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11695711476628788,
+          "centroid_px": [
+            0.17783086787961397,
+            -0.30986759158002286
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.00027527703606152485,
+          "major_sigma_px": 1.1376102017655887,
+          "axis_ratio": 1.0003183364389292,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11695711476628788,
+          "centroid_px": [
+            0.17783086787961397,
+            -0.30986759158002286
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.001670866057276032,
+          "major_sigma_px": 1.1373151628652065,
+          "axis_ratio": 1.0001251843459997,
+          "negative_flux_pct": 1.1993396959291045e-05,
+          "peak": 0.11605946305092854,
+          "centroid_px": [
+            0.23217428952503033,
+            -0.30864979426544187
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.736881842070847,
+            "regularized": 0.736881842070847,
+            "lucy5": 0.736881842070847,
+            "segmented": 0.9228057155643048
+          },
+          "aperture_bias_pct": {
+            "single": 1.2047486355228898,
+            "regularized": 1.2047486355228898,
+            "lucy5": 1.2047486355228898,
+            "segmented": -0.817573070700639
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 6.515318871388754,
+            "regularized": 6.515318871388754,
+            "lucy5": 6.515318871388754,
+            "segmented": 5.645565298899047
+          },
+          "p90_nrmse": {
+            "single": 0.776033857544442,
+            "regularized": 0.776033857544442,
+            "lucy5": 0.776033857544442,
+            "segmented": 0.9533069915538552
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15691366235572854,
+            "regularized": 0.15691366235572854,
+            "lucy5": 0.15691366235572854,
+            "segmented": 0.19050064751028098
+          },
+          "aperture_bias_pct": {
+            "single": -0.45482190170653136,
+            "regularized": -0.45482190170653136,
+            "lucy5": -0.45482190170653136,
+            "segmented": -0.7125812638889395
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.8392163130644734,
+            "regularized": 1.8392163130644734,
+            "lucy5": 1.8392163130644734,
+            "segmented": 2.06990034162608
+          },
+          "p90_nrmse": {
+            "single": 0.1645124146874356,
+            "regularized": 0.1645124146874356,
+            "lucy5": 0.1645124146874356,
+            "segmented": 0.19853403704827938
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 70,
+      "target": "M31",
+      "region": "center",
+      "span_um": 33734.117647058825,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 76.0,
+      "n": 8,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.00027906961608450606,
+          "major_sigma_px": 1.1376151553665985,
+          "axis_ratio": 1.0003226194231867,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11659789023711128,
+          "centroid_px": [
+            0.17896589718344322,
+            -0.32181621158466955
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.00027906961608450606,
+          "major_sigma_px": 1.1376151553665985,
+          "axis_ratio": 1.0003226194231867,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11659789023711128,
+          "centroid_px": [
+            0.17896589718344322,
+            -0.32181621158466955
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.00027906961608450606,
+          "major_sigma_px": 1.1376151553665985,
+          "axis_ratio": 1.0003226194231867,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11659789023711128,
+          "centroid_px": [
+            0.17896589718344322,
+            -0.32181621158466955
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.006879470832923726,
+          "major_sigma_px": 1.1373304179089991,
+          "axis_ratio": 1.0001372088198985,
+          "negative_flux_pct": 1.1894347418743598e-05,
+          "peak": 0.11569884889109239,
+          "centroid_px": [
+            0.2333103223138522,
+            -0.3205990972461321
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7418084907884357,
+            "regularized": 0.7418084907884357,
+            "lucy5": 0.7418084907884357,
+            "segmented": 0.9249187444356985
+          },
+          "aperture_bias_pct": {
+            "single": 3.649705919616175,
+            "regularized": 3.649705919616175,
+            "lucy5": 3.649705919616175,
+            "segmented": 0.34383040367153006
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 9.611935589777875,
+            "regularized": 9.611935589777875,
+            "lucy5": 9.611935589777875,
+            "segmented": 6.399683432070658
+          },
+          "p90_nrmse": {
+            "single": 0.7799014446987935,
+            "regularized": 0.7799014446987935,
+            "lucy5": 0.7799014446987935,
+            "segmented": 0.9501077835144016
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15746064618692804,
+            "regularized": 0.15746064618692804,
+            "lucy5": 0.15746064618692804,
+            "segmented": 0.19275591429301864
+          },
+          "aperture_bias_pct": {
+            "single": -0.2562738828351896,
+            "regularized": -0.2562738828351896,
+            "lucy5": -0.2562738828351896,
+            "segmented": 0.1091036646898913
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.3085343166578056,
+            "regularized": 1.3085343166578056,
+            "lucy5": 1.3085343166578056,
+            "segmented": 2.3081948833507115
+          },
+          "p90_nrmse": {
+            "single": 0.16159942506307515,
+            "regularized": 0.16159942506307515,
+            "lucy5": 0.16159942506307515,
+            "segmented": 0.19987566240294138
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 300,
+      "target": "M31",
+      "region": "edge",
+      "span_um": 34050.0,
+      "location": [
+        -2940,
+        -1960
+      ],
+      "seconds": 32.0,
+      "n": 5,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.0665136411389826,
+          "major_sigma_px": 1.2265981200358014,
+          "axis_ratio": 1.0785129719857605,
+          "negative_flux_pct": -0.0,
+          "peak": 0.1046512445847874,
+          "centroid_px": [
+            0.6771370762063831,
+            0.33249107280169843
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.018144811965896054,
+          "major_sigma_px": 1.1583399809532577,
+          "axis_ratio": 1.002903232210069,
+          "negative_flux_pct": 0.020458667275673588,
+          "peak": 0.1103208818693813,
+          "centroid_px": [
+            0.677515833467777,
+            0.332199993901882
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.09402714450309145,
+          "major_sigma_px": 1.068184045759668,
+          "axis_ratio": 1.0133195786830338,
+          "negative_flux_pct": -0.0,
+          "peak": 0.12631977949067424,
+          "centroid_px": [
+            0.6771371193070034,
+            0.3324869959964607
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.008672868213987895,
+          "major_sigma_px": 1.1409194561761566,
+          "axis_ratio": 1.0032085745029258,
+          "negative_flux_pct": 8.999076534587887e-05,
+          "peak": 0.11460578646968753,
+          "centroid_px": [
+            0.22876089225686624,
+            -0.311926762366943
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7449172878783785,
+            "regularized": 0.9050831985609032,
+            "lucy5": 0.5945107488978758,
+            "segmented": 0.7552211973998945
+          },
+          "aperture_bias_pct": {
+            "single": 3.766308835452792,
+            "regularized": 3.1328550638241692,
+            "lucy5": -4.277860944836782,
+            "segmented": 1.1407862551816916
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 9.00326825527168,
+            "regularized": 9.861640694953044,
+            "lucy5": 6.361535408805031,
+            "segmented": 7.550074210652224
+          },
+          "p90_nrmse": {
+            "single": 0.7742119880369581,
+            "regularized": 0.9574616425048715,
+            "lucy5": 0.621735345447973,
+            "segmented": 0.7739827270143818
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 10
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.1691189429995057,
+            "regularized": 0.19181693831625185,
+            "lucy5": 0.16257708720875455,
+            "segmented": 0.1542339695318038
+          },
+          "aperture_bias_pct": {
+            "single": 0.16426190966208898,
+            "regularized": 0.061551172146584454,
+            "lucy5": -0.4896741779910174,
+            "segmented": -0.005217460903267357
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.6071452668084296,
+            "regularized": 1.7015269002142452,
+            "lucy5": 1.3237702671492046,
+            "segmented": 2.2807592582256175
+          },
+          "p90_nrmse": {
+            "single": 0.1768779826065253,
+            "regularized": 0.20048871100571233,
+            "lucy5": 0.18441615081623342,
+            "segmented": 0.16009283904707108
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 15,
+            "segmented": 23
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 300,
+      "target": "M31",
+      "region": "edge",
+      "span_um": 33734.117647058825,
+      "location": [
+        -2940,
+        -1960
+      ],
+      "seconds": 32.0,
+      "n": 5,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.0644117151051992,
+          "major_sigma_px": 1.2237056984165313,
+          "axis_ratio": 1.0759665909014375,
+          "negative_flux_pct": -0.0,
+          "peak": 0.10593840987704839,
+          "centroid_px": [
+            0.6917442764887014,
+            0.30624970251093625
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.01621456110082806,
+          "major_sigma_px": 1.1603504295552394,
+          "axis_ratio": 1.0083403273229394,
+          "negative_flux_pct": 0.021502719503944154,
+          "peak": 0.11171435536182274,
+          "centroid_px": [
+            0.692108903254794,
+            0.30591576797257714
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.09696812229196199,
+          "major_sigma_px": 1.0701268266653394,
+          "axis_ratio": 1.0202831449920697,
+          "negative_flux_pct": -0.0,
+          "peak": 0.12818033222839553,
+          "centroid_px": [
+            0.6917442990556113,
+            0.30624564409725974
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.02085846304514033,
+          "major_sigma_px": 1.1408220083488017,
+          "axis_ratio": 1.0030256339630998,
+          "negative_flux_pct": 8.346475521330141e-05,
+          "peak": 0.11358706962249229,
+          "centroid_px": [
+            0.24336729154797776,
+            -0.3381760498017526
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7378189027261997,
+            "regularized": 0.8984516730467812,
+            "lucy5": 0.5798617537972746,
+            "segmented": 0.7423158849374963
+          },
+          "aperture_bias_pct": {
+            "single": 0.07691239617836354,
+            "regularized": -0.6702989600368303,
+            "lucy5": -7.824512946389251,
+            "segmented": 2.9178248343970092
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 9.154977194545012,
+            "regularized": 8.536114453031974,
+            "lucy5": 8.159020619060364,
+            "segmented": 7.9697355716143505
+          },
+          "p90_nrmse": {
+            "single": 0.7817226366023806,
+            "regularized": 0.9552077122189283,
+            "lucy5": 0.6221701161919848,
+            "segmented": 0.770391419568066
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 11
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.16509097581842677,
+            "regularized": 0.18758413480213035,
+            "lucy5": 0.1653700982776835,
+            "segmented": 0.1542358765345219
+          },
+          "aperture_bias_pct": {
+            "single": 0.8311679762419755,
+            "regularized": 0.8237023328302229,
+            "lucy5": -0.8180801048077835,
+            "segmented": 0.293860101509702
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.6058119193862908,
+            "regularized": 1.6259751541182532,
+            "lucy5": 1.563649899418923,
+            "segmented": 2.216209104368716
+          },
+          "p90_nrmse": {
+            "single": 0.17502854995772196,
+            "regularized": 0.19856210275762654,
+            "lucy5": 0.1797395884856001,
+            "segmented": 0.1603368618436521
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 10,
+            "segmented": 21
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 300,
+      "target": "M31",
+      "region": "center",
+      "span_um": 34050.0,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 32.0,
+      "n": 5,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.0018573746366179673,
+          "major_sigma_px": 1.1396917913250757,
+          "axis_ratio": 1.0021482863102265,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11569718960368418,
+          "centroid_px": [
+            0.11319345197323119,
+            -0.3717339070162835
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.0018573746366179673,
+          "major_sigma_px": 1.1396917913250757,
+          "axis_ratio": 1.0021482863102265,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11569718960368418,
+          "centroid_px": [
+            0.11319345197323119,
+            -0.3717339070162835
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.0018573746366179673,
+          "major_sigma_px": 1.1396917913250757,
+          "axis_ratio": 1.0021482863102265,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11569718960368418,
+          "centroid_px": [
+            0.11319345197323119,
+            -0.3717339070162835
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.003183501457842506,
+          "major_sigma_px": 1.1373628970690581,
+          "axis_ratio": 1.0001900445052403,
+          "negative_flux_pct": 0.00012505522012814805,
+          "peak": 0.11578274800284313,
+          "centroid_px": [
+            0.23060945986606543,
+            -0.31041350320130134
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7408690214319817,
+            "regularized": 0.7408690214319817,
+            "lucy5": 0.7408690214319817,
+            "segmented": 0.8266852127250065
+          },
+          "aperture_bias_pct": {
+            "single": -0.042485933459612824,
+            "regularized": -0.042485933459612824,
+            "lucy5": -0.042485933459612824,
+            "segmented": -0.8679605377745758
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 3.853818326951297,
+            "regularized": 3.853818326951297,
+            "lucy5": 3.853818326951297,
+            "segmented": 8.581922390618658
+          },
+          "p90_nrmse": {
+            "single": 0.7693283224231414,
+            "regularized": 0.7693283224231414,
+            "lucy5": 0.7693283224231414,
+            "segmented": 0.8450164472008106
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15625458905391554,
+            "regularized": 0.15625458905391554,
+            "lucy5": 0.15625458905391554,
+            "segmented": 0.17298939768760024
+          },
+          "aperture_bias_pct": {
+            "single": 1.313351646178762,
+            "regularized": 1.313351646178762,
+            "lucy5": 1.313351646178762,
+            "segmented": -0.5130598636943706
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.719666541813436,
+            "regularized": 1.719666541813436,
+            "lucy5": 1.719666541813436,
+            "segmented": 1.2465271631169061
+          },
+          "p90_nrmse": {
+            "single": 0.1632820648420635,
+            "regularized": 0.1632820648420635,
+            "lucy5": 0.1632820648420635,
+            "segmented": 0.17990187045040318
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 70-300/F4.5-5.6",
+      "mm": 300,
+      "target": "M31",
+      "region": "center",
+      "span_um": 33734.117647058825,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 32.0,
+      "n": 5,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.001915413139193901,
+          "major_sigma_px": 1.139768230254175,
+          "axis_ratio": 1.0022155163001838,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11551612176039172,
+          "centroid_px": [
+            0.11367783846090276,
+            -0.3767974680928966
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.001915413139193901,
+          "major_sigma_px": 1.139768230254175,
+          "axis_ratio": 1.0022155163001838,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11551612176039172,
+          "centroid_px": [
+            0.11367783846090276,
+            -0.3767974680928966
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.001915413139193901,
+          "major_sigma_px": 1.139768230254175,
+          "axis_ratio": 1.0022155163001838,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11551612176039172,
+          "centroid_px": [
+            0.11367783846090276,
+            -0.3767974680928966
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.005024349743188654,
+          "major_sigma_px": 1.137364704402689,
+          "axis_ratio": 1.0001865818591522,
+          "negative_flux_pct": 0.00012535436421840293,
+          "peak": 0.11562959450983964,
+          "centroid_px": [
+            0.2310946679986409,
+            -0.3154778736674391
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7407300969045414,
+            "regularized": 0.7407300969045414,
+            "lucy5": 0.7407300969045414,
+            "segmented": 0.8322812460639909
+          },
+          "aperture_bias_pct": {
+            "single": 2.543351638349922,
+            "regularized": 2.543351638349922,
+            "lucy5": 2.543351638349922,
+            "segmented": 0.6678390768524611
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 6.143762144419884,
+            "regularized": 6.143762144419884,
+            "lucy5": 6.143762144419884,
+            "segmented": 9.113284827435553
+          },
+          "p90_nrmse": {
+            "single": 0.7711254417468993,
+            "regularized": 0.7711254417468993,
+            "lucy5": 0.7711254417468993,
+            "segmented": 0.8514035700710629
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15758807226560734,
+            "regularized": 0.15758807226560734,
+            "lucy5": 0.15758807226560734,
+            "segmented": 0.17158823295701991
+          },
+          "aperture_bias_pct": {
+            "single": 1.1405905569300878,
+            "regularized": 1.1405905569300878,
+            "lucy5": 1.1405905569300878,
+            "segmented": 0.8493133291599175
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.6811173493537113,
+            "regularized": 1.6811173493537113,
+            "lucy5": 1.6811173493537113,
+            "segmented": 1.5392455959092444
+          },
+          "p90_nrmse": {
+            "single": 0.16247127723862478,
+            "regularized": 0.16247127723862478,
+            "lucy5": 0.16247127723862478,
+            "segmented": 0.18157494955074052
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 14-28/F4-5.6",
+      "mm": 14,
+      "target": "M31",
+      "region": "edge",
+      "span_um": 34050.0,
+      "location": [
+        -2940,
+        -1960
+      ],
+      "seconds": 16.7,
+      "n": 9,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.20067791695162757,
+          "major_sigma_px": 1.4226173648436045,
+          "axis_ratio": 1.2509295681569332,
+          "negative_flux_pct": -0.0,
+          "peak": 0.0866761631824816,
+          "centroid_px": [
+            1.5259761362820061,
+            0.408403868640914
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.070351127662012,
+          "major_sigma_px": 1.3449378450166707,
+          "axis_ratio": 1.1425233402070178,
+          "negative_flux_pct": 1.2856184638534602,
+          "peak": 0.09908907325524485,
+          "centroid_px": [
+            1.5259216807535732,
+            0.40836487975947683
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.07810506448324304,
+          "major_sigma_px": 1.0972121647295705,
+          "axis_ratio": 1.0400311860310696,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11375777828220056,
+          "centroid_px": [
+            1.5259618433072009,
+            0.4083965894808064
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.009100841196139612,
+          "major_sigma_px": 1.1427518239277947,
+          "axis_ratio": 1.0043272936229162,
+          "negative_flux_pct": 9.110516479376251e-05,
+          "peak": 0.11460939779999296,
+          "centroid_px": [
+            0.2300225349557924,
+            -0.3105263764212519
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7685308625261351,
+            "regularized": 1.0781073042879719,
+            "lucy5": 0.5626725229963552,
+            "segmented": 0.84074342062336
+          },
+          "aperture_bias_pct": {
+            "single": -2.533953112543136,
+            "regularized": -1.8026772660461876,
+            "lucy5": -5.525772532884792,
+            "segmented": -5.379119751807526
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 11.700953623893419,
+            "regularized": 11.889232997371867,
+            "lucy5": 7.091527462373792,
+            "segmented": 14.598555292666099
+          },
+          "p90_nrmse": {
+            "single": 0.8014866725294922,
+            "regularized": 1.1189019624324223,
+            "lucy5": 0.5936641505736278,
+            "segmented": 0.8570434333406636
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.2554613949236492,
+            "regularized": 0.23323793160299275,
+            "lucy5": 0.1435856359370846,
+            "segmented": 0.17294315654653358
+          },
+          "aperture_bias_pct": {
+            "single": 0.7846572984525735,
+            "regularized": 0.7513276490286214,
+            "lucy5": 0.9113336058426791,
+            "segmented": 0.6314844689508492
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.6968324891495135,
+            "regularized": 2.1787093130291035,
+            "lucy5": 1.452423626792776,
+            "segmented": 2.605587989150715
+          },
+          "p90_nrmse": {
+            "single": 0.2702833704717567,
+            "regularized": 0.24250521759678503,
+            "lucy5": 0.16303522411181387,
+            "segmented": 0.1775559302785427
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 23,
+            "lucy5": 24,
+            "segmented": 24
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 14-28/F4-5.6",
+      "mm": 14,
+      "target": "M31",
+      "region": "edge",
+      "span_um": 33734.117647058825,
+      "location": [
+        -2940,
+        -1960
+      ],
+      "seconds": 16.7,
+      "n": 9,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.20070529428801706,
+          "major_sigma_px": 1.4226600030906416,
+          "axis_ratio": 1.250967059522733,
+          "negative_flux_pct": -0.0,
+          "peak": 0.08675286355327211,
+          "centroid_px": [
+            1.533544333195883,
+            0.394822105594055
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.0704401146549988,
+          "major_sigma_px": 1.3442444458603375,
+          "axis_ratio": 1.1412110340932466,
+          "negative_flux_pct": 1.2854669075482519,
+          "peak": 0.0991675556735669,
+          "centroid_px": [
+            1.533464628064841,
+            0.3948008154084502
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.07830756397045913,
+          "major_sigma_px": 1.098312797696892,
+          "axis_ratio": 1.042149849739918,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11443859370880916,
+          "centroid_px": [
+            1.5335300004862593,
+            0.3948147954150759
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.013328700491137673,
+          "major_sigma_px": 1.142747074809136,
+          "axis_ratio": 1.0042859334246652,
+          "negative_flux_pct": 8.895443439091946e-05,
+          "peak": 0.11408626561770456,
+          "centroid_px": [
+            0.23759162079215349,
+            -0.32413076127185775
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7733040142703794,
+            "regularized": 1.0817541260603447,
+            "lucy5": 0.5712409185582212,
+            "segmented": 0.8423686481549768
+          },
+          "aperture_bias_pct": {
+            "single": -4.649406393819849,
+            "regularized": -3.374368286392909,
+            "lucy5": -8.163515093844559,
+            "segmented": -1.7272280438945187
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 8.240589852745067,
+            "regularized": 9.745641415041622,
+            "lucy5": 9.472468539748828,
+            "segmented": 14.941600737738657
+          },
+          "p90_nrmse": {
+            "single": 0.8053175247692739,
+            "regularized": 1.1096434160281783,
+            "lucy5": 0.5984600221524191,
+            "segmented": 0.8720601274635854
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.2516964895752415,
+            "regularized": 0.23100667523370455,
+            "lucy5": 0.14589849532590787,
+            "segmented": 0.17084641860042427
+          },
+          "aperture_bias_pct": {
+            "single": 0.9131719581761844,
+            "regularized": 0.6985817108227099,
+            "lucy5": 1.018148088640325,
+            "segmented": 0.7493280601829744
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.7139105962627799,
+            "regularized": 1.6544331394990508,
+            "lucy5": 1.906280507900271,
+            "segmented": 3.514020079632335
+          },
+          "p90_nrmse": {
+            "single": 0.27028995710888915,
+            "regularized": 0.24347262352322693,
+            "lucy5": 0.1641069576020768,
+            "segmented": 0.18190528458059985
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 22,
+            "lucy5": 24,
+            "segmented": 24
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 14-28/F4-5.6",
+      "mm": 14,
+      "target": "M31",
+      "region": "center",
+      "span_um": 34050.0,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 16.7,
+      "n": 9,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.0026947859726546373,
+          "major_sigma_px": 1.1407958601487804,
+          "axis_ratio": 1.0031195480463009,
+          "negative_flux_pct": -0.0,
+          "peak": 0.1128604860323778,
+          "centroid_px": [
+            0.14335119685630435,
+            -0.4390895463646928
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.0026947859726546373,
+          "major_sigma_px": 1.1407958601487804,
+          "axis_ratio": 1.0031195480463009,
+          "negative_flux_pct": -0.0,
+          "peak": 0.1128604860323778,
+          "centroid_px": [
+            0.14335119685630435,
+            -0.4390895463646928
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.0026947859726546373,
+          "major_sigma_px": 1.1407958601487804,
+          "axis_ratio": 1.0031195480463009,
+          "negative_flux_pct": -0.0,
+          "peak": 0.1128604860323778,
+          "centroid_px": [
+            0.14335119685630435,
+            -0.4390895463646928
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.003833322719066289,
+          "major_sigma_px": 1.1373240298161909,
+          "axis_ratio": 1.0000882893173093,
+          "negative_flux_pct": 0.0001239215806882379,
+          "peak": 0.11560904537138159,
+          "centroid_px": [
+            0.23021222020622362,
+            -0.31011627673899456
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7527545153939161,
+            "regularized": 0.7527545153939161,
+            "lucy5": 0.7527545153939161,
+            "segmented": 0.9304819398927444
+          },
+          "aperture_bias_pct": {
+            "single": -7.656130428512714,
+            "regularized": -7.656130428512714,
+            "lucy5": -7.656130428512714,
+            "segmented": -3.1954455192201134
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 9.811909964630727,
+            "regularized": 9.811909964630727,
+            "lucy5": 9.811909964630727,
+            "segmented": 14.478774188722586
+          },
+          "p90_nrmse": {
+            "single": 0.7762640487135143,
+            "regularized": 0.7762640487135143,
+            "lucy5": 0.7762640487135143,
+            "segmented": 0.961458262780618
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15710659891939627,
+            "regularized": 0.15710659891939627,
+            "lucy5": 0.15710659891939627,
+            "segmented": 0.18967332891570313
+          },
+          "aperture_bias_pct": {
+            "single": 0.23436563065254434,
+            "regularized": 0.23436563065254434,
+            "lucy5": 0.23436563065254434,
+            "segmented": -0.7919186843310388
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.9709884124955668,
+            "regularized": 1.9709884124955668,
+            "lucy5": 1.9709884124955668,
+            "segmented": 2.6447305798990572
+          },
+          "p90_nrmse": {
+            "single": 0.16531333030763637,
+            "regularized": 0.16531333030763637,
+            "lucy5": 0.16531333030763637,
+            "segmented": 0.19577259583682408
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 14-28/F4-5.6",
+      "mm": 14,
+      "target": "M31",
+      "region": "center",
+      "span_um": 33734.117647058825,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 16.7,
+      "n": 9,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.0027660046369860046,
+          "major_sigma_px": 1.1408897437904608,
+          "axis_ratio": 1.0032021015238246,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11274909786505957,
+          "centroid_px": [
+            0.14360318012695825,
+            -0.44171197769640846
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.0027660046369860046,
+          "major_sigma_px": 1.1408897437904608,
+          "axis_ratio": 1.0032021015238246,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11274909786505957,
+          "centroid_px": [
+            0.14360318012695825,
+            -0.44171197769640846
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.0027660046369860046,
+          "major_sigma_px": 1.1408897437904608,
+          "axis_ratio": 1.0032021015238246,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11274909786505957,
+          "centroid_px": [
+            0.14360318012695825,
+            -0.44171197769640846
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.004559427109158542,
+          "major_sigma_px": 1.1373250113944868,
+          "axis_ratio": 1.0000880157852938,
+          "negative_flux_pct": 0.00012381647345664854,
+          "peak": 0.11553032568679204,
+          "centroid_px": [
+            0.2304641352049145,
+            -0.3127385581406717
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.754039845589458,
+            "regularized": 0.754039845589458,
+            "lucy5": 0.754039845589458,
+            "segmented": 0.9239656678124555
+          },
+          "aperture_bias_pct": {
+            "single": -4.285995599757425,
+            "regularized": -4.285995599757425,
+            "lucy5": -4.285995599757425,
+            "segmented": -3.2788079003255475
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 9.41006831631862,
+            "regularized": 9.41006831631862,
+            "lucy5": 9.41006831631862,
+            "segmented": 14.155315697803706
+          },
+          "p90_nrmse": {
+            "single": 0.7787356156868732,
+            "regularized": 0.7787356156868732,
+            "lucy5": 0.7787356156868732,
+            "segmented": 0.9591825440518503
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15776868987210246,
+            "regularized": 0.15776868987210246,
+            "lucy5": 0.15776868987210246,
+            "segmented": 0.18884902103999318
+          },
+          "aperture_bias_pct": {
+            "single": 0.42529183309120144,
+            "regularized": 0.42529183309120144,
+            "lucy5": 0.42529183309120144,
+            "segmented": -0.362181757411012
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 2.52994093599902,
+            "regularized": 2.52994093599902,
+            "lucy5": 2.52994093599902,
+            "segmented": 2.9596561822955336
+          },
+          "p90_nrmse": {
+            "single": 0.16541286537200162,
+            "regularized": 0.16541286537200162,
+            "lucy5": 0.16541286537200162,
+            "segmented": 0.19744761165661864
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 50/F1.4",
+      "mm": 50,
+      "target": "M31",
+      "region": "edge",
+      "span_um": 34050.0,
+      "location": [
+        2940,
+        1960
+      ],
+      "seconds": 82.9,
+      "n": 11,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.2402404885321204,
+          "major_sigma_px": 1.4859838328042425,
+          "axis_ratio": 1.3066487229493084,
+          "negative_flux_pct": -0.0,
+          "peak": 0.08674097201336994,
+          "centroid_px": [
+            -0.30240487700218016,
+            -1.8696226129277957
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.09951818360540338,
+          "major_sigma_px": 1.5579190688123925,
+          "axis_ratio": 1.318952249617304,
+          "negative_flux_pct": 2.778928060226271,
+          "peak": 0.10542376142195317,
+          "centroid_px": [
+            -0.3028332352018492,
+            -1.8687832076344641
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.06327908557128614,
+          "major_sigma_px": 1.1202230876298074,
+          "axis_ratio": 1.0562047540414254,
+          "negative_flux_pct": -0.0,
+          "peak": 0.12309206839221218,
+          "centroid_px": [
+            -0.3024472692832777,
+            -1.8697643606837777
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.013515394514265321,
+          "major_sigma_px": 1.142422393343905,
+          "axis_ratio": 1.0043665123882595,
+          "negative_flux_pct": 7.93646119719271e-05,
+          "peak": 0.11449972355560219,
+          "centroid_px": [
+            0.22039008225719897,
+            -0.32399820118461153
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7805065461320957,
+            "regularized": 1.0856911790009167,
+            "lucy5": 0.5466966948079233,
+            "segmented": 0.8791238198350604
+          },
+          "aperture_bias_pct": {
+            "single": 3.365005387324238,
+            "regularized": 3.6711334849699684,
+            "lucy5": -6.510872453311784,
+            "segmented": 2.3638306219420757
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 10.809397309162089,
+            "regularized": 11.32634475241644,
+            "lucy5": 6.809556806334371,
+            "segmented": 11.229812955487468
+          },
+          "p90_nrmse": {
+            "single": 0.810996301951006,
+            "regularized": 1.1326592389521464,
+            "lucy5": 0.5963207786595948,
+            "segmented": 0.9094725591306695
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.2908416126904646,
+            "regularized": 0.2532835882579436,
+            "lucy5": 0.15193491234713935,
+            "segmented": 0.18034020272035767
+          },
+          "aperture_bias_pct": {
+            "single": 0.19600397850439988,
+            "regularized": -0.019123519578911896,
+            "lucy5": 0.9509375995667368,
+            "segmented": 0.07616157330625484
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 2.1335900337134617,
+            "regularized": 1.9709921863722335,
+            "lucy5": 1.6081656260595323,
+            "segmented": 3.119070865249174
+          },
+          "p90_nrmse": {
+            "single": 0.3024412963507195,
+            "regularized": 0.2671315584154244,
+            "lucy5": 0.16584707967035406,
+            "segmented": 0.18841704947160962
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 24,
+            "lucy5": 24,
+            "segmented": 24
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 50/F1.4",
+      "mm": 50,
+      "target": "M31",
+      "region": "edge",
+      "span_um": 33734.117647058825,
+      "location": [
+        2940,
+        1960
+      ],
+      "seconds": 82.9,
+      "n": 11,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.23407378617467434,
+          "major_sigma_px": 1.4758962328980616,
+          "axis_ratio": 1.297778522633442,
+          "negative_flux_pct": -0.0,
+          "peak": 0.08633970880763558,
+          "centroid_px": [
+            -0.33751217625130414,
+            -1.8281169133680473
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.09308409774595389,
+          "major_sigma_px": 1.5584164016793272,
+          "axis_ratio": 1.320486839169198,
+          "negative_flux_pct": 2.877115291894083,
+          "peak": 0.10520345592022734,
+          "centroid_px": [
+            -0.33839269654259674,
+            -1.8274770414790849
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.06815223510444748,
+          "major_sigma_px": 1.1115831734249275,
+          "axis_ratio": 1.0510985738883445,
+          "negative_flux_pct": -0.0,
+          "peak": 0.12279595981722782,
+          "centroid_px": [
+            -0.3375570771216961,
+            -1.8282697470951579
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.033610414010297116,
+          "major_sigma_px": 1.142304941302982,
+          "axis_ratio": 1.0039384811845127,
+          "negative_flux_pct": 8.400574426698702e-05,
+          "peak": 0.11619047512035433,
+          "centroid_px": [
+            0.18525457832116837,
+            -0.2824749984205191
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7772989744976191,
+            "regularized": 1.0877858224436396,
+            "lucy5": 0.535026146639193,
+            "segmented": 0.880013914640296
+          },
+          "aperture_bias_pct": {
+            "single": -4.367316171043201,
+            "regularized": -6.090902395035747,
+            "lucy5": -7.468626974591408,
+            "segmented": -2.1297093510171616
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 14.266261821038807,
+            "regularized": 13.009452394673115,
+            "lucy5": 9.826946844572548,
+            "segmented": 13.011731826802265
+          },
+          "p90_nrmse": {
+            "single": 0.8100086871876014,
+            "regularized": 1.1592235204104686,
+            "lucy5": 0.5741085794277822,
+            "segmented": 0.9266670140575084
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.28136116911377507,
+            "regularized": 0.24695285746914958,
+            "lucy5": 0.15151556874318606,
+            "segmented": 0.18395910238670737
+          },
+          "aperture_bias_pct": {
+            "single": 0.5436508753393521,
+            "regularized": 0.1907756236540159,
+            "lucy5": 1.113001128583413,
+            "segmented": -0.5527420530280547
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 2.7347552512597018,
+            "regularized": 2.8413015772880468,
+            "lucy5": 1.7887328785891665,
+            "segmented": 3.41464593535723
+          },
+          "p90_nrmse": {
+            "single": 0.29871331845570787,
+            "regularized": 0.2653525820896782,
+            "lucy5": 0.16148036300863833,
+            "segmented": 0.191947407081408
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 24,
+            "lucy5": 24,
+            "segmented": 24
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 50/F1.4",
+      "mm": 50,
+      "target": "M31",
+      "region": "center",
+      "span_um": 34050.0,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 82.9,
+      "n": 11,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.005490626929477096,
+          "major_sigma_px": 1.1444794926707336,
+          "axis_ratio": 1.0063586392247956,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11725448181307513,
+          "centroid_px": [
+            0.30805375246968053,
+            -0.10249239762345216
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.005490626929477096,
+          "major_sigma_px": 1.1444794926707336,
+          "axis_ratio": 1.0063586392247956,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11725448181307513,
+          "centroid_px": [
+            0.30805375246968053,
+            -0.10249239762345216
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.005490626929477096,
+          "major_sigma_px": 1.1444794926707336,
+          "axis_ratio": 1.0063586392247956,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11725448181307513,
+          "centroid_px": [
+            0.30805375246968053,
+            -0.10249239762345216
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.005272198042311078,
+          "major_sigma_px": 1.1372207630847904,
+          "axis_ratio": 1.0000137871632484,
+          "negative_flux_pct": 0.0001802276506657107,
+          "peak": 0.11559668008225055,
+          "centroid_px": [
+            0.23213644459681818,
+            -0.309804492950536
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.747339107972083,
+            "regularized": 0.747339107972083,
+            "lucy5": 0.747339107972083,
+            "segmented": 0.9389285339117396
+          },
+          "aperture_bias_pct": {
+            "single": -3.278458675266865,
+            "regularized": -3.278458675266865,
+            "lucy5": -3.278458675266865,
+            "segmented": 0.48608000170285437
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 10.696750202462514,
+            "regularized": 10.696750202462514,
+            "lucy5": 10.696750202462514,
+            "segmented": 10.812068361835902
+          },
+          "p90_nrmse": {
+            "single": 0.7698767269462272,
+            "regularized": 0.7698767269462272,
+            "lucy5": 0.7698767269462272,
+            "segmented": 0.9862577073353124
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15582188035670108,
+            "regularized": 0.15582188035670108,
+            "lucy5": 0.15582188035670108,
+            "segmented": 0.19191144875444593
+          },
+          "aperture_bias_pct": {
+            "single": 0.7449944538369446,
+            "regularized": 0.7449944538369446,
+            "lucy5": 0.7449944538369446,
+            "segmented": 0.27027300803345033
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.4435174050919763,
+            "regularized": 1.4435174050919763,
+            "lucy5": 1.4435174050919763,
+            "segmented": 1.4406680481482304
+          },
+          "p90_nrmse": {
+            "single": 0.1608152540394632,
+            "regularized": 0.1608152540394632,
+            "lucy5": 0.1608152540394632,
+            "segmented": 0.19827773635206256
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    },
+    {
+      "lens": "Lumix S 50/F1.4",
+      "mm": 50,
+      "target": "M31",
+      "region": "center",
+      "span_um": 33734.117647058825,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 82.9,
+      "n": 11,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.004931490175761962,
+          "major_sigma_px": 1.1437421621228783,
+          "axis_ratio": 1.0057102929386552,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11716737918422465,
+          "centroid_px": [
+            0.30929006987821567,
+            -0.11552944055500101
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.004931490175761962,
+          "major_sigma_px": 1.1437421621228783,
+          "axis_ratio": 1.0057102929386552,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11716737918422465,
+          "centroid_px": [
+            0.30929006987821567,
+            -0.11552944055500101
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.004931490175761962,
+          "major_sigma_px": 1.1437421621228783,
+          "axis_ratio": 1.0057102929386552,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11716737918422465,
+          "centroid_px": [
+            0.30929006987821567,
+            -0.11552944055500101
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.008759732654006609,
+          "major_sigma_px": 1.1372355387989945,
+          "axis_ratio": 1.0000225349785237,
+          "negative_flux_pct": 0.0001893184907407823,
+          "peak": 0.1152230459439172,
+          "centroid_px": [
+            0.23337305946209214,
+            -0.32284108254534016
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7426725938359477,
+            "regularized": 0.7426725938359477,
+            "lucy5": 0.7426725938359477,
+            "segmented": 0.9394384203386192
+          },
+          "aperture_bias_pct": {
+            "single": 1.743916520057831,
+            "regularized": 1.743916520057831,
+            "lucy5": 1.743916520057831,
+            "segmented": 0.2638163771597313
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 10.137598615325427,
+            "regularized": 10.137598615325427,
+            "lucy5": 10.137598615325427,
+            "segmented": 12.513943578228936
+          },
+          "p90_nrmse": {
+            "single": 0.7681050601579386,
+            "regularized": 0.7681050601579386,
+            "lucy5": 0.7681050601579386,
+            "segmented": 0.9822315639117513
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15593494199187902,
+            "regularized": 0.15593494199187902,
+            "lucy5": 0.15593494199187902,
+            "segmented": 0.18942831759506923
+          },
+          "aperture_bias_pct": {
+            "single": 0.6398104325577081,
+            "regularized": 0.6398104325577081,
+            "lucy5": 0.6398104325577081,
+            "segmented": 0.3918913297533799
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.7368032059778993,
+            "regularized": 1.7368032059778993,
+            "lucy5": 1.7368032059778993,
+            "segmented": 3.3054130765550527
+          },
+          "p90_nrmse": {
+            "single": 0.16203891932522058,
+            "regularized": 0.16203891932522058,
+            "lucy5": 0.16203891932522058,
+            "segmented": 0.19965772702045154
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    },
+    {
+      "lens": "LUMIX S 28-200/F4-7.1",
+      "mm": 150,
+      "target": "M42",
+      "region": "edge",
+      "span_um": 34050.0,
+      "location": [
+        2940,
+        1960
+      ],
+      "seconds": 40.0,
+      "n": 20,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.5952039487188142,
+          "major_sigma_px": 2.3251758419295494,
+          "axis_ratio": 2.044558050556845,
+          "negative_flux_pct": -0.0,
+          "peak": 0.0489784475192319,
+          "centroid_px": [
+            2.7699672376144204,
+            2.058991019966087
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.30114850604073906,
+          "major_sigma_px": 5.71323391457069,
+          "axis_ratio": 4.767731208637143,
+          "negative_flux_pct": 24.637951998858853,
+          "peak": 0.0872693595537306,
+          "centroid_px": [
+            2.598762444924845,
+            1.9036288301795214
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.24246018776075803,
+          "major_sigma_px": 1.5240859081284668,
+          "axis_ratio": 1.43501484009362,
+          "negative_flux_pct": -0.0,
+          "peak": 0.09400278240041751,
+          "centroid_px": [
+            2.772106432920934,
+            2.0607782261318097
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.009770012330850463,
+          "major_sigma_px": 1.1385334870966144,
+          "axis_ratio": 1.0018460898525638,
+          "negative_flux_pct": 8.207397743769598e-05,
+          "peak": 0.11443564022181323,
+          "centroid_px": [
+            0.22544337345259713,
+            -0.31621121566236776
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.9644872861158351,
+            "regularized": 1.262069422345241,
+            "lucy5": 0.735861360196135,
+            "segmented": 1.0452939346711942
+          },
+          "aperture_bias_pct": {
+            "single": 3.2801476058509027,
+            "regularized": 7.500146995244439,
+            "lucy5": -4.407628390331942,
+            "segmented": 12.503629664630466
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 10.875164908131229,
+            "regularized": 14.858967822310298,
+            "lucy5": 7.638459434055116,
+            "segmented": 18.26431159449927
+          },
+          "p90_nrmse": {
+            "single": 0.9950168353700009,
+            "regularized": 1.3214850302283105,
+            "lucy5": 0.7852733799081181,
+            "segmented": 1.0661584106812034
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 1
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.6126335850186035,
+            "regularized": 0.3968047892749553,
+            "lucy5": 0.43428083029388037,
+            "segmented": 0.21429923877901452
+          },
+          "aperture_bias_pct": {
+            "single": 1.0229345448147353,
+            "regularized": 3.5220361007157086,
+            "lucy5": 3.3370873443317683,
+            "segmented": -0.9931417722308433
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 2.0938219166393823,
+            "regularized": 3.7869219671825602,
+            "lucy5": 3.3370873443317683,
+            "segmented": 2.637356942411251
+          },
+          "p90_nrmse": {
+            "single": 0.6306377264767279,
+            "regularized": 0.42294448467285906,
+            "lucy5": 0.4517019671247543,
+            "segmented": 0.2240289887360256
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 24,
+            "lucy5": 24,
+            "segmented": 24
+          }
+        }
+      }
+    },
+    {
+      "lens": "LUMIX S 28-200/F4-7.1",
+      "mm": 150,
+      "target": "M42",
+      "region": "edge",
+      "span_um": 33734.117647058825,
+      "location": [
+        2940,
+        1960
+      ],
+      "seconds": 40.0,
+      "n": 20,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.5951801867624974,
+          "major_sigma_px": 2.3250871551308796,
+          "axis_ratio": 2.044479991376375,
+          "negative_flux_pct": -0.0,
+          "peak": 0.04900939583540015,
+          "centroid_px": [
+            2.7723446482484686,
+            2.056177298312384
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.3011215624291308,
+          "major_sigma_px": 5.71309783906606,
+          "axis_ratio": 4.76730188414284,
+          "negative_flux_pct": 24.637969446332168,
+          "peak": 0.08731760820653595,
+          "centroid_px": [
+            2.60077897414069,
+            1.9006360236830062
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.24242725700359927,
+          "major_sigma_px": 1.5240219776081994,
+          "axis_ratio": 1.4349624925372704,
+          "negative_flux_pct": -0.0,
+          "peak": 0.09407067831595947,
+          "centroid_px": [
+            2.7744818879710023,
+            2.057963698342292
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.010281080811818322,
+          "major_sigma_px": 1.1385336020093646,
+          "axis_ratio": 1.0018431787647555,
+          "negative_flux_pct": 8.147640313744972e-05,
+          "peak": 0.11431225646444658,
+          "centroid_px": [
+            0.2278174489161745,
+            -0.31901728475852426
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.9603593882309901,
+            "regularized": 1.2440053384652123,
+            "lucy5": 0.7341277736133134,
+            "segmented": 1.0374357687054905
+          },
+          "aperture_bias_pct": {
+            "single": 2.0245133888714406,
+            "regularized": 7.905824294315544,
+            "lucy5": -7.321289024687316,
+            "segmented": 6.322121824672866
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 9.140511871403472,
+            "regularized": 14.135189174878148,
+            "lucy5": 8.107383718274004,
+            "segmented": 17.4046062582812
+          },
+          "p90_nrmse": {
+            "single": 0.995195755324483,
+            "regularized": 1.3068597964968771,
+            "lucy5": 0.7680929491781769,
+            "segmented": 1.0604415956981768
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 24,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.6196795479866772,
+            "regularized": 0.39830652938477507,
+            "lucy5": 0.44204574052587986,
+            "segmented": 0.2113110142710239
+          },
+          "aperture_bias_pct": {
+            "single": -0.30552433861243955,
+            "regularized": 2.8252782389209585,
+            "lucy5": 3.5524616888607197,
+            "segmented": -1.8384183357359196
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.9934443532472257,
+            "regularized": 2.9729971146025935,
+            "lucy5": 3.5524616888607197,
+            "segmented": 3.546646222847072
+          },
+          "p90_nrmse": {
+            "single": 0.6294096767216348,
+            "regularized": 0.42383406732361617,
+            "lucy5": 0.4553744822785522,
+            "segmented": 0.22058303068105672
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 24,
+            "lucy5": 24,
+            "segmented": 24
+          }
+        }
+      }
+    },
+    {
+      "lens": "LUMIX S 28-200/F4-7.1",
+      "mm": 150,
+      "target": "M42",
+      "region": "center",
+      "span_um": 34050.0,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 40.0,
+      "n": 20,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.005026515538516686,
+          "major_sigma_px": 1.143865765074171,
+          "axis_ratio": 1.0058164143607145,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11981640641748093,
+          "centroid_px": [
+            0.2003726566406957,
+            -0.10376362587296308
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.005026515538516686,
+          "major_sigma_px": 1.143865765074171,
+          "axis_ratio": 1.0058164143607145,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11981640641748093,
+          "centroid_px": [
+            0.2003726566406957,
+            -0.10376362587296308
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.005026515538516686,
+          "major_sigma_px": 1.143865765074171,
+          "axis_ratio": 1.0058164143607145,
+          "negative_flux_pct": -0.0,
+          "peak": 0.11981640641748093,
+          "centroid_px": [
+            0.2003726566406957,
+            -0.10376362587296308
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.004290301437753347,
+          "major_sigma_px": 1.137009397602009,
+          "axis_ratio": 1.0002100226581787,
+          "negative_flux_pct": 0.00014127882978262556,
+          "peak": 0.11582059675512964,
+          "centroid_px": [
+            0.2305705266075072,
+            -0.31129082839048483
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7360110638954299,
+            "regularized": 0.7360110638954299,
+            "lucy5": 0.7360110638954299,
+            "segmented": 1.1199290466806555
+          },
+          "aperture_bias_pct": {
+            "single": -0.05656043067444605,
+            "regularized": -0.05656043067444605,
+            "lucy5": -0.05656043067444605,
+            "segmented": 5.938847270488113
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 11.214753704165826,
+            "regularized": 11.214753704165826,
+            "lucy5": 11.214753704165826,
+            "segmented": 16.97425508699978
+          },
+          "p90_nrmse": {
+            "single": 0.7730217773110631,
+            "regularized": 0.7730217773110631,
+            "lucy5": 0.7730217773110631,
+            "segmented": 1.1695080574938503
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15356368985283736,
+            "regularized": 0.15356368985283736,
+            "lucy5": 0.15356368985283736,
+            "segmented": 0.2263784520855221
+          },
+          "aperture_bias_pct": {
+            "single": -0.1675491275467178,
+            "regularized": -0.1675491275467178,
+            "lucy5": -0.1675491275467178,
+            "segmented": 0.3561707994700236
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.380101985164589,
+            "regularized": 1.380101985164589,
+            "lucy5": 1.380101985164589,
+            "segmented": 4.378191200928539
+          },
+          "p90_nrmse": {
+            "single": 0.1642211852282904,
+            "regularized": 0.1642211852282904,
+            "lucy5": 0.1642211852282904,
+            "segmented": 0.23970911059476838
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    },
+    {
+      "lens": "LUMIX S 28-200/F4-7.1",
+      "mm": 150,
+      "target": "M42",
+      "region": "center",
+      "span_um": 33734.117647058825,
+      "location": [
+        0.0,
+        0.0
+      ],
+      "seconds": 40.0,
+      "n": 20,
+      "noiseless": {
+        "single": {
+          "nrmse": 0.005069200012747343,
+          "major_sigma_px": 1.14392203883505,
+          "axis_ratio": 1.0058658963383529,
+          "negative_flux_pct": -0.0,
+          "peak": 0.1198204337941784,
+          "centroid_px": [
+            0.20028775727896833,
+            -0.10288096040488305
+          ]
+        },
+        "regularized": {
+          "nrmse": 0.005069200012747343,
+          "major_sigma_px": 1.14392203883505,
+          "axis_ratio": 1.0058658963383529,
+          "negative_flux_pct": -0.0,
+          "peak": 0.1198204337941784,
+          "centroid_px": [
+            0.20028775727896833,
+            -0.10288096040488305
+          ]
+        },
+        "lucy5": {
+          "nrmse": 0.005069200012747343,
+          "major_sigma_px": 1.14392203883505,
+          "axis_ratio": 1.0058658963383529,
+          "negative_flux_pct": -0.0,
+          "peak": 0.1198204337941784,
+          "centroid_px": [
+            0.20028775727896833,
+            -0.10288096040488305
+          ]
+        },
+        "segmented": {
+          "nrmse": 0.0043603838985276176,
+          "major_sigma_px": 1.1370093339136094,
+          "axis_ratio": 1.0002100129480034,
+          "negative_flux_pct": 0.00014065821920720896,
+          "peak": 0.11584543376992515,
+          "centroid_px": [
+            0.23048557489675214,
+            -0.3104084410835352
+          ]
+        }
+      },
+      "noisy": {
+        "1200": {
+          "median_nrmse": {
+            "single": 0.7403723786185035,
+            "regularized": 0.7403723786185035,
+            "lucy5": 0.7403723786185035,
+            "segmented": 1.126243419139893
+          },
+          "aperture_bias_pct": {
+            "single": -0.19076130317751083,
+            "regularized": -0.19076130317751083,
+            "lucy5": -0.19076130317751083,
+            "segmented": 5.938557240532494
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 10.3928440676179,
+            "regularized": 10.3928440676179,
+            "lucy5": 10.3928440676179,
+            "segmented": 18.09768334212764
+          },
+          "p90_nrmse": {
+            "single": 0.7724279887564903,
+            "regularized": 0.7724279887564903,
+            "lucy5": 0.7724279887564903,
+            "segmented": 1.169824221683333
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        },
+        "6000": {
+          "median_nrmse": {
+            "single": 0.15364193334663603,
+            "regularized": 0.15364193334663603,
+            "lucy5": 0.15364193334663603,
+            "segmented": 0.22745668759308846
+          },
+          "aperture_bias_pct": {
+            "single": -0.259608295960545,
+            "regularized": -0.259608295960545,
+            "lucy5": -0.259608295960545,
+            "segmented": 0.37276987032242026
+          },
+          "aperture_median_abs_error_pct": {
+            "single": 1.3972487521307642,
+            "regularized": 1.3972487521307642,
+            "lucy5": 1.3972487521307642,
+            "segmented": 3.8361745401211174
+          },
+          "p90_nrmse": {
+            "single": 0.16449438207956954,
+            "regularized": 0.16449438207956954,
+            "lucy5": 0.16449438207956954,
+            "segmented": 0.23670870521320828
+          },
+          "wins_vs_raw": {
+            "single": 0,
+            "regularized": 0,
+            "lucy5": 0,
+            "segmented": 0
+          }
+        }
+      }
+    }
+  ]
+}

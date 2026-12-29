@@ -55,9 +55,15 @@ def detect(im,binning):
  # Pixel centers under digital box aggregation: x_raw=bin*(x+0.5)-0.5.
  out[:,:2]=binning*(out[:,:2]+.5)-.5-C
  return out
+def project(points,t,lens,params):
+ # Convert the input and output grid, keeping both focal length and distortion
+ # normalization in physical units. Existing profiles use the nominal grid.
+ ratio=lens.get('pixel_ratio',1.)
+ return predict(points*ratio,t,lens['abc'],params)/ratio
+
 def match(ref,det,l,prior,t,binning):
  if len(ref)==0 or len(det)==0:return {}
- guess=predict(ref[:,:2],[t],l['abc'],prior)[0]
+ guess=project(ref[:,:2],[t],l,prior)[0]
  kd=cKDTree(det[:,:2]);dist,j=kd.query(guess)
  reverse=cKDTree(guess).query(det[:,:2])[1]
  # Radius scales with preview pixel sampling but capped in raw coords.
