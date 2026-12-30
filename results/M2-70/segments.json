@@ -1,0 +1,60 @@
+{
+  "synthetic": true,
+  "hardware_approved": false,
+  "continuous_sensor_path": true,
+  "readout_gaps_s": 0,
+  "raw_capture_verified": false,
+  "simulated_star_coordinates_only": true,
+  "center_grid": 21,
+  "field_grid": 33,
+  "field_fraction": 0.99,
+  "target_px": 0.38,
+  "uniform_drift_diameter_um": 0.1,
+  "image_circle_um": 22500,
+  "project_radius_um": 1300,
+  "cases": 264,
+  "center_preserved": 264,
+  "passed": 262,
+  "ranges": {
+    "frames": {
+      "min": 4.0,
+      "median": 9.0,
+      "max": 20.0
+    },
+    "sub_s": {
+      "min": 1.4,
+      "median": 3.4444444444444446,
+      "max": 11.15
+    },
+    "edge_before_px": {
+      "min": 1.1945181197352908,
+      "median": 3.0596218439683263,
+      "max": 7.260914038422448
+    },
+    "edge_after_px": {
+      "min": 0.32181323611987905,
+      "median": 0.3728996393726699,
+      "max": 0.5132865095334942
+    },
+    "center_before_px": {
+      "min": 0.41159910977344033,
+      "median": 0.4620745129850883,
+      "max": 0.4761173574975898
+    },
+    "center_after_px": {
+      "min": 0.02758820146836084,
+      "median": 0.06889897798497466,
+      "max": 0.1387819092571533
+    },
+    "reduction_pct": {
+      "min": 72.46688337192467,
+      "median": 87.78341738517014,
+      "max": 94.797449273385
+    },
+    "edge_plus_drift_px": {
+      "min": 0.33864825295489587,
+      "median": 0.38973465620768666,
+      "max": 0.5301215263685111
+    }
+  }
+}

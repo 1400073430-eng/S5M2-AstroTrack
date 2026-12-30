@@ -1,0 +1,43 @@
+{
+  "90": {
+    "total": 14,
+    "paired": 14,
+    "stop_counts": {
+      "5": 11,
+      "4": 3
+    },
+    "mean_time_s": 83.57142857142857,
+    "mean_frames": 4.785714285714286,
+    "status": {
+      "pass": 14
+    },
+    "baseline": {
+      "pass": 14
+    },
+    "max_center_delta": 0.0009474782719421371,
+    "max_edge_delta": 0.0,
+    "max_center_px": 0.4637303482488095,
+    "max_full_px": 7.019727772169602
+  },
+  "180": {
+    "total": 14,
+    "paired": 14,
+    "stop_counts": {
+      "5": 9,
+      "4": 4,
+      "3": 1
+    },
+    "mean_time_s": 155.71428571428572,
+    "mean_frames": 4.571428571428571,
+    "status": {
+      "pass": 14
+    },
+    "baseline": {
+      "pass": 14
+    },
+    "max_center_delta": 0.0011149226587427452,
+    "max_edge_delta": 0.0002443328033265857,
+    "max_center_px": 0.46772672623226214,
+    "max_full_px": 7.318132444292558
+  }
+}

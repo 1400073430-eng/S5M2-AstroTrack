@@ -8,7 +8,7 @@ from astrotrack.rigid_limit import roi_grid,minimax,sensor_coordinates,pair_trai
 from astrotrack.joint_budget import support
 from scripts.run_star_feedback import field
 from scripts.run_lensfun_reference import forward,inverse
-DB=json.loads(pathlib.Path('evidence/lensfun-panasonic-l-profiles.json').read_text())
+DB=json.loads((pathlib.Path(__file__).resolve().parents[1]/'evidence/lensfun-panasonic-l-profiles.json').read_text(encoding='utf-8'))
 PROFILES=[]
 for m in DB['models']:
  for d in m['dist']:

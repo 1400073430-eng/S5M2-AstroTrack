@@ -1,0 +1,2 @@
+# Keep the hashed input to the field audit identical across platforms.
+results/M2-69/trials-*.jsonl text eol=lf

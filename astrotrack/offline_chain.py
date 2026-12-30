@@ -49,9 +49,9 @@ def catalog_scene(index,ra,dec,focal,seed):
     return dict(preview=preview,xy=xy,mag=m,truth=exact_wcs(ra,dec,focal,15),focal=focal,ra=ra,dec=dec)
 
 def blind(scene,files):
-    import astrometry
     pts=detect(scene['preview'])
     if len(pts)<10:return dict(status='blocked',reason='insufficient_stars')
+    import astrometry
     try:
         with astrometry.Solver(files) as solver:
             m,status=solve_local(solver,pts,scene['focal'])

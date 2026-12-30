@@ -2,7 +2,11 @@
 
 面向 LUMIX S5M2 机身防抖（IBIS）天体追踪可行性的**离线研究与仿真工具集**：建立星点运动和传感器位移的几何模型，评估清晰单帧曝光时长，研究多帧配准堆栈，并准备手机姿态/时钟、WCS 星图和相机姿态等可验证输入。
 
-> **研究状态：离线阶段，尚未在 S5M2 实机上验证。** 当前记录至 M2-53；项目只包含模型、合成/公开数据实验、分析脚本、Android 记录器与局域网演示端。**不包含**相机固件、密钥、刷机或越狱工具、设备写操作指令，也不宣称已达到宾得 ASTROTRACER 的实机曝光能力。
+> **目前仅完成离线研究，尚未在 S5M2 实机上验证。** 项目包含独立模型、合成及公开数据实验、分析脚本、Android 记录器和局域网演示端。不包含相机固件、密钥、刷机或越狱工具、设备写操作指令。1.30 mm 是模拟中的合平移上限，不能据此判断实机防撞能力。
+
+[焦段与姿态覆盖图](results/M2-72/sky-coverage.png) · [预拍时间对比](results/M2-71/preview-comparison.png) · [边缘星点模拟](results/M2-70/edge-stars.png) · [来源和数据许可](NOTICE.md)
+
+最新独立仿真覆盖 15 款镜头、32 个焦距和 24 个天区姿态组合，另有 432 对滚转对照。[M2-72 结果与复现步骤](docs/M2-72-sky.md)列出了拒绝原因、最坏样本和分段代价。[M2-71](docs/M2-71-preview.md) 保留五个预拍观测时刻作为默认，三帧方案用于对照。[M2-70](docs/M2-70-edge.md) 比较了单张复原和分段配准。分段总积分相同，但额外读出会影响暗星。
 
 [![Python tests](https://github.com/1400073430-eng/S5M2-AstroTrack/actions/workflows/python-tests.yml/badge.svg)](https://github.com/1400073430-eng/S5M2-AstroTrack/actions/workflows/python-tests.yml)
 [![Android recorder build](https://github.com/1400073430-eng/S5M2-AstroTrack/actions/workflows/android-recorder.yml/badge.svg)](https://github.com/1400073430-eng/S5M2-AstroTrack/actions/workflows/android-recorder.yml)
@@ -25,7 +29,7 @@ English overview: an offline research toolkit for modeling star-motion compensat
 
 | 项目 | 状态 |
 | --- | --- |
-| 离线几何与误差模型 | 已实现（M0–M2-53 多组合成/公开数据实验） |
+| 离线几何与误差模型 | M0–M2-53 基础实验及 M2-69–72 独立仿真 |
 | S5M2 实机天体追踪 | **未验证** |
 | 实机曝光时序/机内执行 | **未验证** |
 | G1 联合验收门禁 | **尚未通过** |
@@ -69,7 +73,7 @@ python -m unittest discover -s tests -v
 .
 ├─ astrotrack/         核心模型、规划器、测量与仿真模块
 ├─ docs/               研究计划、实验记录、结果文档
-│  └─ INDEX.md         全部实验记录索引（从 M0 到 M2-53）
+│  └─ INDEX.md         公开实验记录索引
 ├─ evidence/           紧凑的证据数据与参考输入（CSV/JSON/校验和）
 ├─ results/            已归档的实验输出快照（不要求每次测试重写）
 ├─ scripts/            复现实验矩阵、渲染和汇总的脚本

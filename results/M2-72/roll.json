@@ -1,0 +1,29 @@
+{
+  "synthetic": true,
+  "hardware_approved": false,
+  "total": 432,
+  "five": {
+    "counts": {
+      "pass": 414,
+      "model_drift": 18
+    },
+    "worst_center": 0.4634629845042535,
+    "worst_full": 7.475522763845089
+  },
+  "three": {
+    "counts": {
+      "pass": 414,
+      "model_drift": 18
+    },
+    "worst_center": 0.46395746470409777,
+    "worst_full": 7.475007034812718
+  },
+  "paired": 414,
+  "agree": 412,
+  "exceed_center": 2,
+  "exceed_full": 0,
+  "max_center_increase": 0.016647123908133332,
+  "max_full_increase": 0.01262471534925913,
+  "only_five": 0,
+  "only_three": 0
+}
